@@ -1,0 +1,881 @@
+<?xml version="1.0"?>
+<root>
+	<blocks>
+		<cms_item>
+			<title>Venuse - Footer 1 Content</title>
+			<identifier>footer-1-content</identifier>
+			<content>
+				<![CDATA[<div class="footer-top">
+	<div class="container">
+		<div class="row">
+			<div class="col-lg-4">
+				<div class="social-footer">
+					<ul>
+						<li>
+							<a class="icon-facebook" href="https://www.facebook.com/MagenTech" title="Facebook">
+								<span class="hidden">Facebook</span>
+							</a>
+						</li>
+						
+						<li>
+							<a class="icon-twitter" href="https://twitter.com/MagenTech" title="Twitter">
+								<span class="hidden">Twitter</span>
+							</a>
+						</li>
+						
+						<li>
+							<a class="icon-instagram2" href="#" title="Instagram">
+								<span class="hidden">Instagram</span>
+							</a>
+						</li>
+						
+						<li>
+							<a class="icon-youtube1" href="https://www.youtube.com/user/smartaddons" title="Youtube">
+								<span class="hidden">Youtube</span>
+							</a>
+						</li>
+						
+						<li>
+							<a class="icon-linkedin" href="https://www.linkedin.com/in/magentech/" title="Linkedin">
+								<span class="hidden">Linkedin</span>
+							</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+			
+			<div class="col-lg-8">
+				<div class="subcribe-footer-content">
+					<div class="subcribe-footer-title">
+						Sign Up For Newsletter & Get <span class="text-theme-color">20% Off</span>
+					</div>
+					
+					{{block class="Magento\Newsletter\Block\Subscribe" template="subscribe-footer.phtml"}}
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="footer-middle">
+	<div class="container">
+		<div class="row">
+			<div class="col-lg-4">
+				<div class="block-footer">
+					<div class="block-footer-title">Contact Us</div>
+					
+					<div class="block-footer-content footer-contact">
+						<ul>
+							<li class="address">5611 Wellington Road, Suite 115, Gainesville,<br/>VA 20155</li>
+							<li class="phone">888 9344 6000 - 888 1234 6789</li>
+							<li class="email">venuse-store@magentech.com</li>
+							<li class="time">7 Days a week from 10-00 am to 6-00 pm</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+			
+			<div class="col-lg-3">
+				<div class="block-footer">
+					<div class="block-footer-title">Store Location</div>
+					
+					<div class="block-footer-content">
+						<ul>
+							<li><a href="#">Los Angeles - USA</a></li>
+							<li><a href="#">New York - USA</a></li>
+							<li><a href="#">California - USA</a></li>
+							<li><a href="#">Bangkok - Thailand</a></li>
+							<li><a href="#">Paris - France</a></li>
+							<li><a href="#">London - England</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+			
+			<div class="col-lg-3">
+				<div class="block-footer block-service-footer">
+					<div class="block-footer-title">Customer Service</div>
+					
+					<div class="block-footer-content">
+						<ul>
+							<li><a href="#">Customer Service</a></li>
+							<li><a href="#">Shipping & Returns</a></li>
+							<li><a href="#">Track Your Order</a></li>
+							<li><a href="#">Help Center</a></li>
+							<li><a href="#">Store Location</a></li>
+							<li><a href="#">Customer Feedback</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+			
+			<div class="col-lg-2">
+				<div class="block-footer block-info-footer">
+					<div class="block-footer-title">Information</div>
+					
+					<div class="block-footer-content">
+						<ul>
+							<li><a href="#">Caps & Hats</a></li>
+							<li><a href="#">Hoodies & Sweatshirts</a></li>
+							<li><a href="#">Jacket & Coats</a></li>
+							<li><a href="#">Jumpers & Cardigans</a></li>
+							<li><a href="#">Shoes, Boots & Trainers</a></li>
+							<li><a href="#">Underwear & Socks</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>]]>
+			</content>
+			<is_active>1</is_active>
+			<store_id>0</store_id>
+		</cms_item>
+		<cms_item>
+			<title>Venuse - Footer Payments</title>
+			<identifier>footer-payments</identifier>
+			<content>
+				<![CDATA[<div class="footer-payments"><img class="mark-lazy" src="{{media url=&quot;wysiwyg/payments/payment-footer.png&quot;}}" alt="Payments" width="370" height="32" ></div>]]>
+			</content>
+			<is_active>1</is_active>
+			<store_id>0</store_id>
+		</cms_item>
+		<cms_item>
+			<title>Theme - Megamenu Vertical Config</title>
+			<identifier>megamenu-vertical</identifier>
+			<content>
+				<![CDATA[<div class="vertical-menu">{{block class="Sm\MegaMenu\Block\MegaMenu\View" template="Sm_MegaMenu::vertical.phtml" theme="2" group_id="2" title="All Categories"}}</div>]]>
+			</content>
+			<is_active>1</is_active>
+			<store_id>0</store_id>
+		</cms_item>
+		<cms_item>
+			<title>Theme - Megamenu Horizontal Config</title>
+			<identifier>megamenu-horizontal</identifier>
+			<content>
+				<![CDATA[<div class="horizontal-menu">{{block class="Sm\MegaMenu\Block\MegaMenu\View" template="Sm_MegaMenu::horizontal.phtml" theme="1" group_id="1"}}</div>]]>
+			</content>
+			<is_active>1</is_active>
+			<store_id>0</store_id>
+		</cms_item>
+		<cms_item>
+			<title>Theme - About Us Content</title>
+			<identifier>about-us-content</identifier>
+			<content>
+				<![CDATA[<div class="about-container">
+	<div class="page-title-wrapper">
+		<h1 class="page-title"><span>About Us</span></h1>
+	</div>
+	
+	<div class="about-image">
+		<img src="{{media url="wysiwyg/about-us/about-image.jpg"}}" alt="About Image" />
+	</div>
+	
+	<div class="row">
+		<div class="col-lg-8">
+			<div class="block-welcome">
+				<div class="bonus-title">
+					<strong>Welcome to Venuse</strong>
+				</div>
+				
+				<div class="bonus-content">
+					<p>Nulla auctor mauris ut dui luctus semper. In hac habitasse platea dictumst. Duis pellentesque ligula a risus suscipit dignissim. Nunc non nisl lacus. Integer pharetra lacinia dapibus. Donec eu dolor dui, vel posuere mauris. Nulla auctor mauris ut dui luctus semper.</p>
+					<p>Pellentesque semper congue sodales. In consequat, metus eget con sequat ornare, augue dolor blandit purus, vitae lacinia nisi tellus in erat. Nulla ac justo eget massa aliquet sodales. Maecenas mattis male suada sem, in fringilla massa dapibus quis. Suspendisse aliquam leo id neque auctor molestie. Etiam at nulla tellus.</p>
+					<p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.</p>
+				</div>
+			</div>
+		</div>
+		
+		<div class="col-lg-4">
+			<div class="block-whychoose">
+				<div class="bonus-title">
+					<strong>Why Choose Us</strong>
+				</div>
+				
+				<div class="bonus-content">
+					<div class="accordion" id="accordionExample">
+					  <div class="card">
+						<div class="card-header" id="headingOne">
+							<a class="title-collapse collapsed" data-toggle="collapse" data-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+								Shipping & Returns
+							</a>
+						</div>
+
+						<div id="collapseOne" class="collapse" aria-labelledby="headingOne" data-parent="#accordionExample">
+							<div class="card-body">
+								Nulla auctor mauris ut dui luctus semper. In hac habitasse platea dictumst. Duis pellentesque ligula a risus suscipit dignissim. Nunc non nisl lacus. Integer pharetra lacinia dapibus.
+							</div>
+						</div>
+					  </div>
+					  
+						<div class="card">
+							<div class="card-header" id="headingTwo">
+								<a class="title-collapse collapsed" data-toggle="collapse" data-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+									Secure Shopping
+								</a>
+							</div>
+							
+							<div id="collapseTwo" class="collapse" aria-labelledby="headingTwo" data-parent="#accordionExample">
+								<div class="card-body">
+									Nulla auctor mauris ut dui luctus semper. In hac habitasse platea dictumst. Duis pellentesque ligula a risus suscipit dignissim. Nunc non nisl lacus. Integer pharetra lacinia dapibus.
+								</div>
+							</div>
+						</div>
+					  
+						<div class="card">
+							<div class="card-header" id="headingThree">
+								<a class="title-collapse collapsed" data-toggle="collapse" data-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+									International Shipping
+								</a>
+							</div>
+							
+							<div id="collapseThree" class="collapse" aria-labelledby="headingThree" data-parent="#accordionExample">
+								<div class="card-body">
+									Nulla auctor mauris ut dui luctus semper. In hac habitasse platea dictumst. Duis pellentesque ligula a risus suscipit dignissim. Nunc non nisl lacus. Integer pharetra lacinia dapibus.
+								</div>
+							</div>
+						</div>
+						
+						<div class="card">
+							<div class="card-header" id="headingFour">
+								<a class="title-collapse collapsed" data-toggle="collapse" data-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+									Affiliates
+								</a>
+							</div>
+							
+							<div id="collapseFour" class="collapse" aria-labelledby="headingFour" data-parent="#accordionExample">
+								<div class="card-body">
+									Nulla auctor mauris ut dui luctus semper. In hac habitasse platea dictumst. Duis pellentesque ligula a risus suscipit dignissim. Nunc non nisl lacus. Integer pharetra lacinia dapibus.
+								</div>
+							</div>
+						</div>
+						
+						<div class="card">
+							<div class="card-header" id="headingFive">
+								<a class="title-collapse collapsed" data-toggle="collapse" data-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+									Group Sales
+								</a>
+							</div>
+							
+							<div id="collapseFive" class="collapse" aria-labelledby="headingFive" data-parent="#accordionExample">
+								<div class="card-body">
+									Nulla auctor mauris ut dui luctus semper. In hac habitasse platea dictumst. Duis pellentesque ligula a risus suscipit dignissim. Nunc non nisl lacus. Integer pharetra lacinia dapibus.
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	
+	<div class="our-member">
+		<div class="bonus-title">
+			<strong>Why Choose Us</strong>
+		</div>
+		
+		<div class="bonus-content">
+			<div class="nav-style-1 hover-to-show absolute-nav">
+				<div data-owl="owl-slider" data-autoplay="false" data-nav="true" data-dots="false" data-screen0="1" data-screen481="2" data-screen768="3" data-screen992="4" data-screen1200="4" data-screen1441="4" data-screen1681="4" data-screen1920="4" data-margin="30" data-autoplayhoverpause="true" data-loop="false" data-center="false" data-stagepadding="0" data-mousedrag="true" data-touchdrag="true">
+					<div class="owl-carousel owl-theme">
+						<div class="item">
+							<div class="member-image">
+								<div class="image-content">
+									<img class="mark-lazy" src="{{media url="wysiwyg/about-us/member/item-1.jpg"}}" alt="Member Image" />
+									
+									<ul class="member-social">
+										<li>
+											<a class="icon-facebook" href="#" title="Facebook">
+												<span class="hidden">Facebook</span>
+											</a>
+										</li>
+										
+										<li>
+											<a class="icon-twitter" href="#" title="Twitter">
+												<span class="hidden">Twitter</span>
+											</a>
+										</li>
+										
+										<li>
+											<a class="icon-instagram2" href="#" title="Instagram">
+												<span class="hidden">Instagram</span>
+											</a>
+										</li>
+									</ul>
+								</div>
+							</div>
+							
+							<div class="member-info">
+								<div class="member-name">Mark Levinson</div>
+								<div class="member-job">Founder & CEO</div>
+							</div>
+						</div>
+						
+						<div class="item">
+							<div class="member-image">
+								<div class="image-content">
+									<img class="mark-lazy" src="{{media url="wysiwyg/about-us/member/item-2.jpg"}}" alt="Member Image" />
+									
+									<ul class="member-social">
+										<li>
+											<a class="icon-facebook" href="#" title="Facebook">
+												<span class="hidden">Facebook</span>
+											</a>
+										</li>
+										
+										<li>
+											<a class="icon-twitter" href="#" title="Twitter">
+												<span class="hidden">Twitter</span>
+											</a>
+										</li>
+										
+										<li>
+											<a class="icon-instagram2" href="#" title="Instagram">
+												<span class="hidden">Instagram</span>
+											</a>
+										</li>
+									</ul>
+								</div>
+							</div>
+							
+							<div class="member-info">
+								<div class="member-name">Ria Sakurai</div>
+								<div class="member-job">Testing</div>
+							</div>
+						</div>
+						
+						<div class="item">
+							<div class="member-image">
+								<div class="image-content">
+									<img class="mark-lazy" src="{{media url="wysiwyg/about-us/member/item-3.jpg"}}" alt="Member Image" />
+									
+									<ul class="member-social">
+										<li>
+											<a class="icon-facebook" href="#" title="Facebook">
+												<span class="hidden">Facebook</span>
+											</a>
+										</li>
+										
+										<li>
+											<a class="icon-twitter" href="#" title="Twitter">
+												<span class="hidden">Twitter</span>
+											</a>
+										</li>
+										
+										<li>
+											<a class="icon-instagram2" href="#" title="Instagram">
+												<span class="hidden">Instagram</span>
+											</a>
+										</li>
+									</ul>
+								</div>
+							</div>
+							
+							<div class="member-info">
+								<div class="member-name">Shiego Tokuda</div>
+								<div class="member-job">Marketing</div>
+							</div>
+						</div>
+						
+						<div class="item">
+							<div class="member-image">
+								<div class="image-content">
+									<img class="mark-lazy" src="{{media url="wysiwyg/about-us/member/item-4.jpg"}}" alt="Member Image" />
+									
+									<ul class="member-social">
+										<li>
+											<a class="icon-facebook" href="#" title="Facebook">
+												<span class="hidden">Facebook</span>
+											</a>
+										</li>
+										
+										<li>
+											<a class="icon-twitter" href="#" title="Twitter">
+												<span class="hidden">Twitter</span>
+											</a>
+										</li>
+										
+										<li>
+											<a class="icon-instagram2" href="#" title="Instagram">
+												<span class="hidden">Instagram</span>
+											</a>
+										</li>
+									</ul>
+								</div>
+							</div>
+							
+							<div class="member-info">
+								<div class="member-name">Tom Lymaskira</div>
+								<div class="member-job">Designer</div>
+							</div>
+						</div>
+						
+						<div class="item">
+							<div class="member-image">
+								<div class="image-content">
+									<img class="mark-lazy" src="{{media url="wysiwyg/about-us/member/item-1.jpg"}}" alt="Member Image" />
+									
+									<ul class="member-social">
+										<li>
+											<a class="icon-facebook" href="#" title="Facebook">
+												<span class="hidden">Facebook</span>
+											</a>
+										</li>
+										
+										<li>
+											<a class="icon-twitter" href="#" title="Twitter">
+												<span class="hidden">Twitter</span>
+											</a>
+										</li>
+										
+										<li>
+											<a class="icon-instagram2" href="#" title="Instagram">
+												<span class="hidden">Instagram</span>
+											</a>
+										</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+						
+						<div class="item">
+							<div class="member-image">
+								<div class="image-content">
+									<img class="mark-lazy" src="{{media url="wysiwyg/about-us/member/item-2.jpg"}}" alt="Member Image" />
+									
+									<ul class="member-social">
+										<li>
+											<a class="icon-facebook" href="#" title="Facebook">
+												<span class="hidden">Facebook</span>
+											</a>
+										</li>
+										
+										<li>
+											<a class="icon-twitter" href="#" title="Twitter">
+												<span class="hidden">Twitter</span>
+											</a>
+										</li>
+										
+										<li>
+											<a class="icon-instagram2" href="#" title="Instagram">
+												<span class="hidden">Instagram</span>
+											</a>
+										</li>
+									</ul>
+								</div>
+							</div>
+							
+							<div class="member-info">
+								<div class="member-name">Tom Lymaskira</div>
+								<div class="member-job">Developer</div>
+							</div>
+						</div>
+						
+					</div>
+					
+					<div class="loading-content">
+						<span class="hidden">Loading...</span>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	
+	<div class="our-client-say">
+		<div class="nav-style-1 hover-to-show absolute-nav">
+				<div data-owl="owl-slider" data-autoplay="false" data-nav="true" data-dots="false" data-screen0="1" data-screen481="1" data-screen768="1" data-screen992="1" data-screen1200="1" data-screen1441="1" data-screen1681="1" data-screen1920="1" data-margin="30" data-autoplayhoverpause="true" data-loop="false" data-center="false" data-stagepadding="0" data-mousedrag="true" data-touchdrag="true">
+					<div class="owl-carousel owl-theme">
+						<div class="item">
+							<div class="client-image">
+								<img class="mark-lazy" src="{{media url="wysiwyg/about-us/client/item-1.png"}}" alt="Client Image" />
+							</div>
+							
+							<div class="client-info">
+								<div class="client-description">
+									Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+								</div>
+								<div class="client-name-localtion"><span>Amanda Cerny</span> San Francisco</div>
+							</div>
+						</div>
+						
+						<div class="item">
+							<div class="client-image">
+								<img class="mark-lazy" src="{{media url="wysiwyg/about-us/client/item-1.png"}}" alt="Client Image" />
+							</div>
+							
+							<div class="client-info">
+								<div class="client-description">
+									Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+								</div>
+								<div class="client-name-localtion"><span>Amanda Cerny</span> San Francisco</div>
+							</div>
+						</div>
+						
+						<div class="item">
+							<div class="client-image">
+								<img class="mark-lazy" src="{{media url="wysiwyg/about-us/client/item-1.png"}}" alt="Client Image" />
+							</div>
+							
+							<div class="client-info">
+								<div class="client-description">
+									Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+								</div>
+								<div class="client-name-localtion"><span>Amanda Cerny</span> San Francisco</div>
+							</div>
+						</div>
+					</div>
+					
+					<div class="loading-content">
+						<span class="hidden">Loading...</span>
+					</div>
+				</div>
+			</div>
+	</div>
+</div>]]>
+			</content>
+			<is_active>1</is_active>
+			<store_id>0</store_id>
+		</cms_item>
+		<cms_item>
+			<title>Theme - Google Map</title>
+			<identifier>google-map</identifier>
+			<content>
+				<![CDATA[<div class="map">
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.8352535722393!2d144.95373531573256!3d-37.8173276797518!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad65d4c2b349649%3A0xb6899234e561db11!2sEnvato!5e0!3m2!1svi!2s!4v1558405327045!5m2!1svi!2s" width="600" height="450" frameborder="0" style="border:0" allowfullscreen></iframe>
+</div>]]>
+			</content>
+			<is_active>1</is_active>
+			<store_id>0</store_id>
+		</cms_item>
+		<cms_item>
+			<title>Theme - Contact Us Info</title>
+			<identifier>contact-us-info</identifier>
+			<content>
+				<![CDATA[<div class="contact-us-info">
+<div class="bonus-title"><strong>Contact Us</strong></div>
+<div class="bonus-content">
+<ul class="info-contact">
+<li class="address">5611 Wellington Road, Suite 115, Gainesville,<br>VA 20155</li>
+<li class="phone">888 9344 6000 - 888 1234 6789</li>
+<li class="email">venuse-store@magentech.com</li>
+<li class="time">7 Days a week from 10-00 am to 6-00 pm</li>
+</ul>
+<ul class="contact-social">
+<li><a class="icon-facebook" title="Facebook" href="#"> <span class="hidden">Facebook</span> </a></li>
+<li><a class="icon-twitter" title="Twitter" href="#"> <span class="hidden">Twitter</span> </a></li>
+<li><a class="icon-instagram2" title="Instagram" href="#"> <span class="hidden">Instagram</span> </a></li>
+<li><a class="icon-youtube1" title="Youtube" href="#"> <span class="hidden">Youtube</span> </a></li>
+<li><a class="icon-linkedin" title="Linkedin" href="#"> <span class="hidden">Linkedin</span> </a></li>
+</ul>
+</div>
+</div>]]>
+			</content>
+			<is_active>1</is_active>
+			<store_id>0</store_id>
+		</cms_item>
+		<cms_item>
+			<title>Theme - Newsletter Popup Image</title>
+			<identifier>newsletter-popup-image</identifier>
+			<content>
+				<![CDATA[<div><a title="Image Newsletter" href="#"><img src="{{media url=&quot;wysiwyg/newsletter/image-newsletter-popup.jpg&quot;}}" alt="Image Newsletter" width="355" height="370" /></a></div>]]>
+			</content>
+			<is_active>1</is_active>
+			<store_id>0</store_id>
+		</cms_item>
+		<cms_item>
+			<title>Theme - Newsletter Popup Description</title>
+			<identifier>newsletter-popup-description</identifier>
+			<content>
+				<![CDATA[<div class="news-top-title text-theme-color">Daily Promotion</div>
+<div class="news-bottom-title">SIGN UP NEWSLETTER</div>]]>
+			</content>
+			<is_active>1</is_active>
+			<store_id>0</store_id>
+		</cms_item>
+		<cms_item>
+			<title>Venuse - Product List - Sidebar</title>
+			<identifier>product-sidebar</identifier>
+			<content>
+				<![CDATA[<div class="product-sidebar hidden-rating">{{block class="Sm\FilterProducts\Block\FilterProducts" template="Sm_FilterProducts::list.phtml" title_module="Bestsellers" product_source="best_sellers" select_category="" product_limitation="4" display_countdown="0" date_to=""}}</div>]]>
+			</content>
+			<is_active>1</is_active>
+			<store_id>0</store_id>
+		</cms_item>
+		<cms_item>
+			<title>Venuse - Banner - Sidebar</title>
+			<identifier>banner-sidebar</identifier>
+			<content>
+				<![CDATA[<div class="banner-image">
+						<a href="#" title="Banner Image"><img class="mark-lazy" src="{{media url="wysiwyg/banner/banner-sidebar.jpg"}}" alt="Banner Image" /></a>
+					</div>]]>
+			</content>
+			<is_active>1</is_active>
+			<store_id>0</store_id>
+		</cms_item>
+		<cms_item>
+			<title>Venuse - Product Vertical Megamenu</title>
+			<identifier>product-megamenu</identifier>
+			<content>
+				<![CDATA[<div class="product-megamenu hidden-block-title">{{block class="Sm\FilterProducts\Block\FilterProducts" template="Sm_FilterProducts::product-megamenu.phtml" title_module="Hot Products" product_source="best_sellers" select_category="4" product_limitation="1" display_countdown="0" date_to=""}}</div>]]>
+			</content>
+			<is_active>1</is_active>
+			<store_id>0</store_id>
+		</cms_item>
+		<cms_item>
+			<title>Venuse - Header Promotion</title>
+			<identifier>header-promotion</identifier>
+			<content>
+				<![CDATA[<div class="promotion-block">
+						<a href="#">Black Friday!</a>
+					</div>]]>
+			</content>
+			<is_active>1</is_active>
+			<store_id>0</store_id>
+		</cms_item>
+		<cms_item>
+			<title>Venuse - Footer 2 Content</title>
+			<identifier>footer-2-content</identifier>
+			<content>
+				<![CDATA[<div class="footer-top">
+	<div class="container">
+		<div class="service-top">
+			<ul>
+				<li>
+					<div class="sv-icon">
+						<img src="{{media url="wysiwyg/icon/icon-1.png"}}" alt="Service Icon" width="70" height="70" />
+					</div>
+					
+					<div class="sv-info">
+						<div class="sv-title">Free Shipping & Return</div>
+						<p>Free shipping on orders over $49</p>
+					</div>
+				</li>
+				
+				<li>
+					<div class="sv-icon">
+						<img src="{{media url="wysiwyg/icon/icon-2.png"}}" alt="Service Icon" width="70" height="70" />
+					</div>
+					
+					<div class="sv-info">
+						<div class="sv-title">Money Guarantee</div>
+						<p>30 days money back guarantee</p>
+					</div>
+				</li>
+				
+				<li>
+					<div class="sv-icon">
+						<img src="{{media url="wysiwyg/icon/icon-3.png"}}" alt="Service Icon" width="70" height="70" />
+					</div>
+					
+					<div class="sv-info">
+						<div class="sv-title">Online Support</div>
+						<p>We support online 24/24 on day</p>
+					</div>
+				</li>
+				
+				<li>
+					<div class="sv-icon">
+						<img src="{{media url="wysiwyg/icon/icon-4.png"}}" alt="Service Icon" width="70" height="70" />
+					</div>
+					
+					<div class="sv-info">
+						<div class="sv-title">Gift Promotion</div>
+						<p>30 days money back guarantee</p>
+					</div>
+				</li>
+				
+				<li>
+					<div class="sv-icon">
+						<img src="{{media url="wysiwyg/icon/icon-5.png"}}" alt="Service Icon" width="70" height="70" />
+					</div>
+					
+					<div class="sv-info">
+						<div class="sv-title">Payment Method</div>
+						<p>We support online 24/24 on day</p>
+					</div>
+				</li>
+			</ul>
+		</div>
+	</div>
+</div>
+
+<div class="footer-middle">
+	<div class="container">
+		<div class="row">
+			<div class="col-lg-4">
+				<div class="block-footer">
+					<div class="block-footer-title">Contact Us</div>
+					
+					<div class="block-footer-content footer-contact">
+						<ul>
+							<li class="address">5611 Wellington Road, Suite 115, Gainesville,<br/>VA 20155</li>
+							<li class="phone">888 9344 6000 - 888 1234 6789</li>
+							<li class="email">venuse-store@magentech.com</li>
+							<li class="time">7 Days a week from 10-00 am to 6-00 pm</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+			
+			<div class="col-lg-2">
+				<div class="block-footer">
+					<div class="block-footer-title">Store Location</div>
+					
+					<div class="block-footer-content">
+						<ul>
+							<li><a href="#">Los Angeles - USA</a></li>
+							<li><a href="#">New York - USA</a></li>
+							<li><a href="#">California - USA</a></li>
+							<li><a href="#">Bangkok - Thailand</a></li>
+							<li><a href="#">Paris - France</a></li>
+							<li><a href="#">London - England</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+			
+			<div class="col-lg-2">
+				<div class="block-footer block-service-footer">
+					<div class="block-footer-title">Customer Service</div>
+					
+					<div class="block-footer-content">
+						<ul>
+							<li><a href="#">Customer Service</a></li>
+							<li><a href="#">Shipping & Returns</a></li>
+							<li><a href="#">Track Your Order</a></li>
+							<li><a href="#">Help Center</a></li>
+							<li><a href="#">Store Location</a></li>
+							<li><a href="#">Customer Feedback</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+			
+			<div class="col-lg-4">
+				<div class="block-footer block-tag-footer">
+					<div class="block-footer-title">Popular Tags</div>
+					
+					<div class="block-footer-content">
+						<ul>
+							<li><a href="#">Iphone 6 Plus</a></li>
+							<li><a href="#">Washing Machine</a></li>
+							<li><a href="#">Galaxy S8+</a></li>
+							<li><a href="#">Bestsellers</a></li>
+							<li><a href="#">Ipad Mini 4</a></li>
+							<li><a href="#">Rice Cooker</a></li>
+							<li><a href="#">Sale Off</a></li>
+							<li><a href="#">Laptop Dell</a></li>
+							<li><a href="#">Camera Sony</a></li>
+							<li><a href="#">New Arrivals</a></li>
+							<li><a href="#">Computer</a></li>
+							<li><a href="#">Playstation 2</a></li>
+							<li><a href="#">Headphone</a></li>
+							<li><a href="#">Game</a></li>
+							<li><a href="#">Washing Machine</a></li>
+							<li><a href="#">Mackbook Air</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="social-newsletter">
+	<div class="container">
+		<div class="social-newsletter-content">
+			<div class="row">
+				<div class="col-lg-4">
+					<div class="social-footer">
+						<ul>
+							<li>
+								<a class="icon-facebook" href="https://www.facebook.com/MagenTech" title="Facebook">
+									<span class="hidden">Facebook</span>
+								</a>
+							</li>
+							
+							<li>
+								<a class="icon-twitter" href="https://twitter.com/MagenTech" title="Twitter">
+									<span class="hidden">Twitter</span>
+								</a>
+							</li>
+							
+							<li>
+								<a class="icon-instagram2" href="#" title="Instagram">
+									<span class="hidden">Instagram</span>
+								</a>
+							</li>
+							
+							<li>
+								<a class="icon-youtube1" href="https://www.youtube.com/user/smartaddons" title="Youtube">
+									<span class="hidden">Youtube</span>
+								</a>
+							</li>
+							
+							<li>
+								<a class="icon-linkedin" href="https://www.linkedin.com/in/magentech/" title="Linkedin">
+									<span class="hidden">Linkedin</span>
+								</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+				
+				<div class="col-lg-8">
+					<div class="subcribe-footer-content">
+						<div class="subcribe-footer-title">
+							Sign Up For Newsletter & Get 20% Off
+						</div>
+						
+						{{block class="Magento\Newsletter\Block\Subscribe" template="subscribe-footer.phtml"}}
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>]]>
+			</content>
+			<is_active>1</is_active>
+			<store_id>0</store_id>
+		</cms_item>
+		<cms_item>
+			<title>Venuse - Image Tab Listing - Smartphone &amp; Tablet</title>
+			<identifier>cms-tab-1</identifier>
+			<content>
+				<![CDATA[<div class="banner-image">
+			<a href="#" title="Banner Image"><img class="mark-lazy" src="{{media url="wysiwyg/banner/item-6.jpg"}}" alt="Banner Image" width="350" height="390" /></a>
+		</div>]]>
+			</content>
+			<is_active>1</is_active>
+			<store_id>0</store_id>
+		</cms_item>
+		<cms_item>
+			<title>Venuse - Image Tab Listing - Computer &amp; Laptop</title>
+			<identifier>cms-tab-2</identifier>
+			<content>
+				<![CDATA[<div class="banner-image"><a title="Banner Image" href="#"><img class="mark-lazy" src="{{media url=&quot;wysiwyg/banner/item-7.jpg&quot;}}" alt="Banner Image" width="350" height="390"></a></div>]]>
+			</content>
+			<is_active>1</is_active>
+			<store_id>0</store_id>
+		</cms_item>
+		<cms_item>
+			<title>Venuse - Image Tab Listing - Home &amp; Kitchens</title>
+			<identifier>cms-tab-3</identifier>
+			<content>
+				<![CDATA[<div class="banner-image"><a title="Banner Image" href="#"><img class="mark-lazy" src="{{media url=&quot;wysiwyg/banner/item-8.jpg&quot;}}" alt="Banner Image" width="350" height="390"></a></div>]]>
+			</content>
+			<is_active>1</is_active>
+			<store_id>0</store_id>
+		</cms_item>
+		<cms_item>
+			<title>Venuse - Deal Description</title>
+			<identifier>deal-description</identifier>
+			<content>
+				<![CDATA[<div>Special Offer!<br/> up to <span style="color: #ffd200; font-size: 48px;">50%</span> Off</div>]]>
+			</content>
+			<is_active>1</is_active>
+			<store_id>0</store_id>
+		</cms_item>
+	</blocks>
+</root>

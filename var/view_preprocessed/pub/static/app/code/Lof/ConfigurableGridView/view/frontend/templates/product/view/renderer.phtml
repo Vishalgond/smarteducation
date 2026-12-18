@@ -1,0 +1,17 @@
+<?php /** * renderer * @copyright Copyright © 2020 Landofcoder. All rights reserved. * @author landofcoder@gmail.com * @var \Lof\ConfigurableGridView\Block\Product\Renderer\Configurable $block * @var \Magento\Swatches\ViewModel\Product\Renderer\Configurable $configurableViewModel */ $configurableViewModel = $block->getConfigurableViewModel(); $products = $block->getAllowProducts(); $helperData = $this->helper('Lof\ConfigurableGridView\Helper\Data'); $swatchData = $block->getSwatchData(); $attributes = $this->getProductAttributeLabel(); ?> <div class="swatch-opt" data-role="swatch-options"><table id="lofcgv-product-attribute-table"><tr><?php foreach ($attributes as $_id => $_label) : ?> <th scope="col" class="item-<?= (int)$_id; ?>" title="<?= $block->escapeHtmlAttr($_label) ?>"><?= $block->escapeHtml($_label) ?></th><?php endforeach; ?> <!-- <th><?= $block->escapeHtml(__('Size')) ?></th><th><?= $block->escapeHtml(__('Color')) ?></th> --><th data-index="1"><?= $block->escapeHtml(__('SKU')) ?></th><th data-index="3"><?= $block->escapeHtml(__('Price')) ?></th><th data-index="0"><?= $block->escapeHtml(__('Stock Qty')) ?></th><th><?= $block->escapeHtml(__('Qty')) ?></th><th data-index="2"><?= $block->escapeHtml(__('Subtotal')) ?></th></tr><?php foreach ($products as $index => $productInfo) : ?> <?php $productId = $productInfo->getId() ?> <tr product-id="<?= $productId ?>"></tr><?php endforeach; ?></table></div><div id="lofcgv-product-attribute-inactive"></div><div id="lofcgv-summary" style="display: none"><div id="lofcgv-summary-title"><span class="lofcgv-label"><?= $block->escapeHtml(__('Total Summary')) ?></span> <div type="reset" class="lofcgv-icon-refresh"></div></div><div id="lofcgv-detail-product" style="overflow-x:auto"><table id="lofcgv-product-detail-table"><thead><tr><th><?= $block->escapeHtml(__('SKU')) ?></th><th><?= $block->escapeHtml(__('Attribute')) ?></th><th><?= $block->escapeHtml(__('Qty')) ?></th><th><?= $block->escapeHtml(__('Action')) ?></th></tr></thead><tbody></tbody><tfoot><tr><td colspan="3" class="lofcgv-label"><?= $block->escapeHtml(__('Total Qty')) ?></td><td colspan="1" class="lofcgv-summary-qty"></td></tr><tr><td colspan="3" class="lofcgv-label"><?= $block->escapeHtml(__('Total')) ?></td><td colspan="1" class="lofcgv-summary-sum"></td></tr></tfoot></table></div></div><?php if ($helperData->isEnabled()) : ?> <style> .swatch-opt { overflow-x: auto; margin: -20px 0; border-bottom: 1px solid #c1c1c1; margin-bottom: 20px; }</style><?php endif; ?> <script type="text/x-magento-init">
+    {
+        "[data-role=swatch-options]": {
+            "Lof_ConfigurableGridView/js/lof-swatch-renderer": {
+                "jsonConfig": <?= /* @noEscape */ $swatchOptions = $block->getJsonConfig() ?>,
+                "jsonSwatchConfig": <?= /* @noEscape */ $swatchOptions = $block->getJsonSwatchConfig() ?>,
+                "mediaCallback": "<?= $block->escapeJs($block->escapeUrl($block->getMediaCallback())) ?>",
+                "gallerySwitchStrategy": "<?= $block->escapeJs($block->getVar('gallery_switch_strategy', 'Magento_ConfigurableProduct')) ?: 'replace'; ?>",
+                "jsonSwatchImageSizeConfig": <?= /* @noEscape */ $block->getJsonSwatchSizeConfig() ?>,
+                "childData": <?= /* @noEscape */ $swatchData ?>,
+                "showTooltip": <?= $block->escapeJs($configurableViewModel->getShowSwatchTooltip()) ?>
+            }
+        },
+        "*" : {
+            "Magento_Swatches/js/catalog-add-to-cart": {}
+        }
+    }</script>

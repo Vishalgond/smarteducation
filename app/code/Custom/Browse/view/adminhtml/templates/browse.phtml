@@ -1,0 +1,17 @@
+<form id="uploadForm" action="<?php echo $block->getFormAction() ?>" method="post" enctype="multipart/form-data">
+    <input type="hidden" name="form_key" value="<?php echo $block->getFormKey(); ?>" />
+    <input type="file" id="zipFile" name="zip_file" />
+    <button id="uploadButton" type="submit" disabled>Upload ZIP</button>
+</form>
+
+<script>
+    document.getElementById("zipFile").addEventListener("change", function() {
+        var fileInput = document.getElementById("zipFile");
+        var uploadButton = document.getElementById("uploadButton");
+        if (fileInput.files.length > 0) {
+            uploadButton.disabled = false;
+        } else {
+            uploadButton.disabled = true;
+        }
+    });
+</script>

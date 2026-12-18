@@ -1,0 +1,46 @@
+<?php /** * Magiccart * @category Magiccart * @copyright Copyright (c) 2014 Magiccart (http://www.magiccart.net/) * @license http://www.magiccart.net/license-agreement.html * @Author: DOng NGuyen<nguyen@dvn.com> * @@Create Date: 2016-05-08 22:57:12 * @@Modify Date: 2018-03-15 00:53:41 * @@Function: */ ?> <?php if(!$this->getEnabled()) return; $selector = 'alo-content-'.uniqid(); $brands = $this->getBrands(); $numTabs = count($brands); if(!$numTabs) return; ?> <div class= "<?php /* @escapeNotVerified */ echo $selector?> magicproduct autoplay" style="padding-top:50px; margin-bottom:-87px;"><?php /* @escapeNotVerified */ <h3 style="text-align: center;font-weight: 600;padding-bottom: 5%;font-size: 171.428%;">Premium Brands</h3><div class="shopbrand-box"><div class="carousel-wrap"><div class="owl-carousel brand"><?php $activated = 'activated'; $single = ($numTabs ==1) ? 'single' : ''; foreach ($brands as $brand): $type = $brand->getData('option_id'); if($activated){ $status = "activated loaded $single"; $activated = ''; } else $status = ''; /* @escapeNotVerified */ echo '<div class="item '.$status.'" data-type ="'.$type.'"><a href="'.$this->getUrlBrand($brand).'" style="text-align:center;"><img class="brand img-responsive" id="shop-brand-image" src="' . $this->getImage($brand) .'" alt="' . __($brand->getTitle()) . '" title="' .__($brand->getTitle()) .'" style="width:65%; margin:0px auto;"/><p>'. __($brand->getTitle()) .'</p></a></div>'; endforeach; ?></div></div><div class="ajax_loading" style="display:none" data-url="<?php /* @escapeNotVerified */ echo $this->getUrl('shopbrand/index/product', array('_secure'=>$this->getRequest()->isSecure()))?>"></div><div class="content-products" style="display:none;" <?php foreach ($this->getFrontendProductCfg() as $opt) :?> data-<?php /* @escapeNotVerified */ echo $opt ?>='<?php /* @escapeNotVerified */ echo $this->getProductCfg($opt) ?>' <?php endforeach;?> ><?php echo $this->getContent('product/grid.phtml'); ?></div></div></div><script type="text/javascript">
+    require(['jquery', 'owlcarousel'], function($) {
+    $(document).ready(function() {
+        $('.owl-carousel.brand').owlCarousel({
+            autoPlay: true,
+            loop: true,
+            nav: true,
+            dots: true,
+            autoplayHoverPause: false,
+            margin: 10,
+            responsive: {
+                0: {
+                  items: 1
+                },
+                400:{
+                  items: 2
+                },
+                600: {
+                  items: 3
+                },
+                1000: {
+                  items: 5
+                }
+            }
+        });
+    });
+
+    
+
+    
+    
+
+    
+    
+    
+    
+    
+
+    
+    
+    
+    
+    
+
+    
+});</script><style> .owl-carousel.brand .owl-nav .owl-prev, .owl-carousel.brand .owl-nav .owl-next{ position: absolute; top: 21%; font-size: 20px; border-radius: 25px; width: 50px; height: 50px; background-color: #fff; border: 1px solid #ddd; color: #222; text-align: center; line-height: 50px; } .owl-carousel.brand .owl-nav .owl-prev.disabled, .owl-carousel.brand .owl-nav .owl-next.disabled{ background:lightgray; } .owl-carousel.brand .owl-nav .owl-next{ right: 0; } .owl-carousel.brand .owl-nav [class*="owl-"].owl-prev:before { content: '\e92f'; display: inline-block; font-family: 'icomoon' !important; speak: none; font-style: normal; font-weight: normal; font-variant: normal; text-transform: none; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-align: center; font-size: 20px; } .owl-carousel.brand .owl-nav [class*="owl-"].owl-next:before { content: '\e930'; display: inline-block; font-family: 'icomoon' !important; speak: none; font-style: normal; font-weight: normal; font-variant: normal; text-transform: none; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-align: center; font-size: 20px; } .owl-carousel.brand .owl-nav [class*="owl-"].owl-next:hover, .owl-carousel.brand .owl-nav [class*="owl-"].owl-prev:hover{ background:#a0eaf1; } .owl-carousel.brand .owl-nav [class*="owl-"] span { display: none; } #shop-brand-image{ height:128px !important; } @media (max-width:399px){ #shop-brand-image{ width:53% !important; height:140px !important; } } @media (min-width:400px) and (max-width:520px){ #shop-brand-image{ width:58% !important; height:105px !important; } } @media (min-width:520px) and (max-width:600px){ #shop-brand-image{ width:60% !important; height:115px !important; } } @media (min-width:600px) and (max-width:767px){ #shop-brand-image{ width:65% !important; height:110px !important; } }</style>

@@ -1,0 +1,26 @@
+{
+    "name": "landofcoder/module-configurable-product-grid-view",
+    "description": "Magento 2 Configurable Product Grid View displays children products of configurable product in a neat table to allow customers to add multiple simple products to cart at once.",
+    "type": "magento2-module",
+    "version": "1.0.1",
+    "authors": [{
+        "name": "landofcoder",
+        "homepage": "https://landofcoder.com",
+        "email": "landofcoder@gmail.com"
+    }],
+    "license": [
+        "OSL-3.0",
+        "AFL-3.0"
+    ],
+    "require": {
+        "landofcoder/module-all" : "1.*"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "Lof\\ConfigurableGridView\\": ""
+        }
+    }
+}

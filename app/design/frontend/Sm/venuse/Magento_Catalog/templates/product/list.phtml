@@ -1,0 +1,307 @@
+<?php
+/**
+ * Copyright © Magento, Inc. All rights reserved.
+ * See COPYING.txt for license details.
+ */
+
+use Magento\Framework\App\Action\Action;
+
+// @codingStandardsIgnoreFile
+$_config = $this->helper('Sm\Themecore\Helper\Data');
+?>
+<?php
+/**
+ * Product list template
+ *
+ * @var $block \Magento\Catalog\Block\Product\ListProduct
+ */
+?>
+<?php
+$_productCollection = $block->getLoadedProductCollection();
+$_helper            = $this->helper('Magento\Catalog\Helper\Output');
+?>
+<?php if (!$_productCollection->count()): ?>
+    <div class="message info empty">
+        <div><?= /* @escapeNotVerified */
+            __('We can\'t find products matching the selection.') ?></div>
+    </div>
+<?php else: ?>
+    <?= $block->getToolbarHtml() ?>
+    <div class="top-search">
+        <?= $block->getAdditionalHtml() ?>
+    </div>
+    <?php
+    if ($block->getMode() == 'grid') {
+        $viewMode         = 'list';
+        $imageDisplayArea = 'category_page_grid';
+        $showDescription  = false;
+        $templateType     = \Magento\Catalog\Block\Product\ReviewRendererInterface::SHORT_VIEW;
+    } else {
+        $viewMode         = 'list';
+        $imageDisplayArea = 'category_page_list';
+        $showDescription  = true;
+        $templateType     = \Magento\Catalog\Block\Product\ReviewRendererInterface::FULL_VIEW;
+    }
+    /**
+     * Position for actions regarding image size changing in vde if needed
+     */
+    $pos = $block->getPositioned();
+    ?>
+    <div class="products wrapper <?= /* @escapeNotVerified */
+    $viewMode ?> products-<?= /* @escapeNotVerified */
+    $viewMode ?>">
+        <ol class="products list items product-items">
+            <?php /** @var $_product \Magento\Catalog\Model\Product */ ?>
+            <?php foreach ($_productCollection as $_product): ?>
+                <li class="item product product-item">
+                    <div class="product-item-info" data-container="product-<?= /* @escapeNotVerified */
+                    $viewMode ?>">
+                        <?php
+                        $productImage = $block->getImage($_product, $imageDisplayArea);
+                        if ($pos != null) {
+                            $position = ' style="left:' . $productImage->getWidth() . 'px;'
+                                . 'top:' . $productImage->getHeight() . 'px;"';
+                        }
+                        ?>
+                        <?php // Product Image ?>
+                       
+                        <div class="image-product">
+                            <a href="<?= /* @escapeNotVerified */
+                            $_product->getProductUrl() ?>" class="product photo product-item-photo" tabindex="-1">
+                                <?= $productImage->toHtml() ?>
+                            </a>
+
+                            <?= $_config->getLabelProduct($_product); ?>
+                        </div>
+
+                        <div class="product details product-item-details">
+                            <?php
+                            $_productNameStripped = $block->stripTags($_product->getName(), null, true);
+                            ?>
+                            <strong class="product name product-item-name">
+                                <a class="product-item-link"
+                                   href="<?= /* @escapeNotVerified */
+                                   $_product->getProductUrl() ?>">
+                                    <?= /* @escapeNotVerified */
+                                    $_helper->productAttribute($_product, $_product->getName(), 'name') ?>
+                                </a>
+                            </strong>
+                                <?php if(!$block->getReviewsSummaryHtml($_product, $templateType)){ ?>
+                                        <!-- <a href="<?php //echo $_product->getProductUrl(); ?>#reviews"><span class="star"></span></a> -->
+                                <?php } ?>
+                            <!-- <a href="<?php //echo $_product->getProductUrl(); ?>#reviews"><?php //echo $block->getReviewsSummaryHtml($_product, $templateType) ?></a> -->
+                            <?= /* @escapeNotVerified */
+                            $block->getProductPrice($_product) ?>
+                            <div class="product-info-details d-flex">
+                                <?php if($_product->getResource()->getAttribute('sku')->getFrontend()->getValue($_product)){?>
+                                <div class="key">Catalog Number:</div>
+                                <div class="value"><?= $_product->getResource()->getAttribute('sku')->getFrontend()->getValue($_product);?></div>
+                                <?php }
+                                if($_product->getResource()->getAttribute('gene')->getFrontend()->getValue($_product)){?>
+                                <div class="key">Gene:</div>
+                                <div class="value"><?= $_product->getResource()->getAttribute('gene')->getFrontend()->getValue($_product);?></div>
+                                <?php }
+                                if($_product->getResource()->getAttribute('application')->getFrontend()->getValue($_product)){?>
+                                <div class="key">Application:</div>
+                                <div class="value"><?= $_product->getResource()->getAttribute('application')->getFrontend()->getValue($_product);?></div>
+                                <?php }
+                                if($_product->getResource()->getAttribute('reactivity')->getFrontend()->getValue($_product)){?>
+                                <div class="key">Reactivity:</div>
+                                <div class="value"><?= $_product->getResource()->getAttribute('reactivity')->getFrontend()->getValue($_product);?></div>
+                                <?php }
+                                if($_product->getResource()->getAttribute('host')->getFrontend()->getValue($_product)){?>
+                                <div class="key">Host:</div>
+                                <div class="value"><?= $_product->getResource()->getAttribute('host')->getFrontend()->getValue($_product);?></div>
+                                <?php }
+                                if($_product->getResource()->getAttribute('isotype')->getFrontend()->getValue($_product)){?>
+                                <div class="key">Isotype:</div>
+                                <div class="value"><?= $_product->getResource()->getAttribute('isotype')->getFrontend()->getValue($_product);?></div>
+                                <?php }?>
+                            </div>
+
+                            <!-- <div class="product-item-inner">
+                                <div class="product actions product-item-actions"<?php //echo strpos($pos??'', $viewMode . '-actions') ? $position : '' ?> style="display:<?php //if(!$_product->isAvailable()){?>inline-grid;<?php //}?>">
+                                    <div class="actions-primary"<?php //echo strpos($pos??'', $viewMode . '-primary') ? $position : '' ?>>
+                                        <?php //if ($_product->isSaleable()): ?>
+                                            <?php //if($_product->getTypeId()=='configurable'){?>
+                                                <?php
+                                                // $postDataHelper = $this->helper('Magento\Framework\Data\Helper\PostHelper');
+                                                // $postData       = $postDataHelper->getPostData($block->getAddToCartUrl($_product), ['product' => $_product->getEntityId()])
+                                                ?>
+                                                <button class="action tocart primary"
+                                                        data-post='<?php /* @escapeNotVerified */
+                                                        //echo $postData; ?>'
+                                                        type="button" title="<?php /* @escapeNotVerified */
+                                                //echo __('Add to Cart') ?>">
+                                                    <span><?php /* @escapeNotVerified */
+                                                        //echo __('Add to Cart') ?></span>
+                                                </button>
+                                            <?php //}else{?>
+                                                <?php //$postParams = $block->getAddToCartPostParams($_product); ?>
+                                                <form data-role="tocart-form"
+                                                    data-product-sku="<?php //echo $block->escapeHtml($_product->getSku()) ?>"
+                                                    action="<?php /* @NoEscape */
+                                                    //echo $postParams['action'] ?>" method="post">
+                                                    <input type="hidden" name="product" value="<?php /* @escapeNotVerified */
+                                                    //echo $postParams['data']['product'] ?>">
+                                                    <input type="hidden" name="<?php /* @escapeNotVerified */
+                                                    //echo Action::PARAM_NAME_URL_ENCODED ?>" value="<?php /* @escapeNotVerified */
+                                                    //echo $postParams['data'][Action::PARAM_NAME_URL_ENCODED] ?>">
+                                                    <?php //echo $block->getBlockHtml('formkey') ?>
+                                                    <button type="submit"
+                                                            title="<?php //echo $block->escapeHtml(__('Add to Cart')) ?>"
+                                                            class="action tocart primary">
+                                                        <span><?php /* @escapeNotVerified */
+                                                           //echo __('Add to Cart') ?></span>
+                                                    </button>
+                                                </form>
+                                            <?php //}?>
+                                        <?php //else: ?>
+                                            <?php //if ($_product->isAvailable()): ?>
+                                                <div class="stock available"><span><?php /* @escapeNotVerified */
+                                                       //echo __('In stock') ?></span></div>
+                                            <?php //else: ?>
+                                                <div class="stock unavailable"><span><?php /* @escapeNotVerified */
+                                                       //echo __('Out of stock') ?></span></div>
+                                            <?php //endif; ?>
+                                        <?php //endif; ?>
+                                    </div>
+                                    <div data-role="add-to-links"
+                                         class="actions-secondary"<?php //echo strpos($pos??'', $viewMode . '-secondary') ? $position : '' ?>>
+                                        <?php //if ($addToBlock = $block->getChildBlock('addto')): ?>
+                                            <?php //echo $addToBlock->setProduct($_product)->getChildHtml() ?>
+                                        <?php //endif; ?>
+                                    </div>
+                                </div>
+                            </div> -->
+                        </div>
+                    </div>
+                </li>
+            <?php endforeach; ?>
+        </ol>
+    </div>
+    <div class="bottom-search">
+        <?= $block->getAdditionalHtml() ?>
+    </div>
+    <?= $block->getToolbarHtml() ?>
+    <?php if (!$block->isRedirectToCartEnabled()) : ?>
+        <script type="text/x-magento-init">
+        {
+            "[data-role=tocart-form], .form.map.checkout": {
+                "catalogAddToCart": {
+                    "product_sku": "<?= /* @NoEscape */
+            $_product->getSku() ?>"
+                }
+            }
+        }
+        </script>
+    <?php endif; ?>
+<?php endif; ?>
+
+<style type="text/css">
+    a.product.photo.product-item-photo{
+        padding: 24px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .product-info-details {
+        font-size: 13px;
+        flex-wrap: wrap;
+        font-weight: 500;
+        color: var(--wp--preset--color--black);
+    }
+    .key {
+        width: 130px;
+        font-weight: 600;
+        color: var(--wp--preset--color--black);
+    }
+    .value {
+        width: calc(100% - 130px);
+        padding-left: 5px;
+        font-weight: 300;
+        color: var(--wp--preset--color--black);
+    }
+    .products-list .product-item-info{
+        margin-bottom:initial;
+    }
+    .products-list .product-item-info .product-item-details{
+        padding: 15px;
+    }
+    .products-list .product-item-info .product-item-details .price-box .price{
+        font-size: 1.3em;
+        font-weight: 600;
+        color:#638485;
+    }
+    .products-list .product-item-info .product-item-photo{
+        border:unset;
+    }
+    .products-list .product-item-info .image-product:hover .quickview-handler{
+        display:none;
+    }
+    .products-list .product-item-info .image-product:hover .product-item-photo{
+        border:unset;
+    }
+    .products-list .product-item-info .product-item-details .product-item-name a{
+        color: #638485;
+        padding-top: 0;
+        padding-bottom: 5px;
+        font-size: 22px;
+    }
+    .products.list.items.product-items .item.product.product-item{
+        border:1px solid #ccc;
+        border-radius:10px;
+        margin:15px;
+    }
+    .products-list .product-item-info .product-item-details .product-item-name{
+        margin:unset;
+    }
+    .products-list .product-item-info .product-item-details .price-box{
+        margin: 0px 0 15px;
+    }
+    #text-with-back{
+        position: absolute;
+        z-index: 10;
+        top: 5px;
+        left: 5px;
+        padding: 5px;
+    }
+    #for-text-back-div{
+        position: relative;
+    }
+    .star:before{
+            position: relative;
+            z-index: 2;
+            -webkit-font-smoothing: antialiased;
+            color: lightgray;
+            font-family: 'icomoon' !important;
+            /*font-size: 28px;*/
+            font-size: 18px;
+            height: 28px;
+            letter-spacing: 2px;
+            line-height: 23px;
+            /*content: '\e605' '\e605' '\e605' '\e605' '\e605';*/
+            display: block;
+            font-style: normal;
+            font-weight: normal;
+            speak: none;
+            content: '\2605' '\2605' '\2605' '\2605' '\2605';
+    }
+
+    .top-search .block:nth-child(2),.bottom-search .block:nth-child(1){
+        display:none;
+    }
+
+    .bottom-search .block:nth-child(2) dd{
+        padding: 6px 10px;
+        background:#f7f7f7;
+        border-radius:50px;
+        border: 1px solid #e9e9e9;
+        display: -webkit-inline-box;
+        margin-bottom: 1.5rem;
+        margin-right: 5px;
+    }
+    .bottom-search .block:nth-child(2) dd:hover{
+        background:#a0eaf1;
+    }
+</style>

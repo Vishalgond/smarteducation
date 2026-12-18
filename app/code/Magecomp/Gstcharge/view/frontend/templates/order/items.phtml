@@ -1,0 +1,214 @@
+<?php
+/**
+ * Copyright © 2013-2017 Magento, Inc. All rights reserved.
+ * See COPYING.txt for license details.
+ */
+
+// @codingStandardsIgnoreFile
+$objectManager = \Magento\Framework\App\ObjectManager::getInstance();
+$storeManager = $objectManager->get('\Magento\Store\Model\StoreManagerInterface');
+?>
+<?php $_order = $block->getOrder() ?>
+<?php $_giftMessage; ?>
+<div class="container store_logo" id="print-logo" style="text-align:center;position: absolute;top: 2%; display:none;">
+    <img src="<?php echo $storeManager->getStore()->getBaseUrl();?>/media/logo/stores/1/logo_2_.png"  width="157" height="35" class="print-page-logo"/>
+</div> 
+<div class="table-wrapper order-items">
+    <table class="data table table-order-items" id="my-orders-table" summary="<?php /* @escapeNotVerified */ echo __('Items Ordered') ?>">
+        <caption class="table-caption"><?php /* @escapeNotVerified */ echo __('Items Ordered') ?></caption>
+        <thead>
+            <tr>
+                <th class="col name"><?php /* @escapeNotVerified */ echo __('Product Name') ?></th>
+                <th class="col sku"><?php /* @escapeNotVerified */ echo __('SKU') ?></th>
+                <th class="col price"><?php /* @escapeNotVerified */ echo __('Price') ?></th>
+                <th class="col qty"><?php /* @escapeNotVerified */ echo __('Qty') ?></th>
+                <th class="col discount"><?php /* @escapeNotVerified */ echo __('Discount') ?></th>
+                <th class="col cgst">
+					<table class="gsttable">
+                      <tbody style="background:none;text-align:center">
+                    	<tr>
+                        	<td colspan="2"><?php /* @escapeNotVerified */ echo __('CGST') ?></span></td>
+                        </tr>
+                        <tr>
+                        	<td><?php echo __('Rate') ?></span></td>
+                            <td id="amount"><?php echo __('Amount') ?></span></td>
+                        </tr>
+                       </tbody>
+                    </table>
+				</th>
+                <th class="col sgst">
+                	<table class="gsttable">
+                      <tbody style="background:none;text-align:center">
+                    	<tr>
+                        	<td colspan="2"><?php /* @escapeNotVerified */ echo __('SGST') ?></span></td>
+                        </tr>
+                        <tr>
+                        	<td><?php echo __('Rate') ?></span></td>
+                            <td id="amount1"><?php echo __('Amount') ?></span></td>
+                        </tr>
+                       </tbody>
+                    </table>
+                </th>
+                <th class="col igst">
+                	<table class="gsttable">
+                      <tbody style="background:none;text-align:center">
+                    	<tr>
+                        	<td colspan="2"><?php /* @escapeNotVerified */ echo __('IGST') ?></span></td>
+                        </tr>
+                        <tr>
+                        	<td><?php echo __('Rate') ?></span></td>
+                            <td id="amount2"><?php echo __('Amount') ?></span></td>
+                        </tr>
+                       </tbody>
+                    </table>
+                </th>
+                
+                <th class="col subtotal" id="subtotal"><?php /* @escapeNotVerified */ echo __('Row Total') ?></th>
+            </tr>
+        </thead>
+        <?php $_items = $_order->getItemsCollection(); ?>
+        <?php $_index = 0; ?>
+        <?php $_count = $_items->count(); ?>
+        <?php $_giftMessage = ''?>
+        <?php foreach ($_items as $_item): ?>
+            <?php if ($_item->getParentItem()) {
+    continue;
+} ?>
+            <tbody>
+                <?php echo $block->getItemHtml($_item) ?>
+                <?php if ($this->helper('Magento\GiftMessage\Helper\Message')->isMessagesAllowed('order_item', $_item) && $_item->getGiftMessageId()): ?>
+                    <?php $_giftMessage = $this->helper('Magento\GiftMessage\Helper\Message')->getGiftMessageForEntity($_item); ?>
+                    <tr>
+                        <td class="col options" colspan="5">
+                            <a href="#"
+                               id="order-item-gift-message-link-<?php /* @escapeNotVerified */ echo $_item->getId() ?>"
+                               class="action show"
+                               aria-controls="order-item-gift-message-<?php /* @escapeNotVerified */ echo $_item->getId() ?>"
+                               data-item-id="<?php /* @escapeNotVerified */ echo $_item->getId() ?>">
+                                <?php /* @escapeNotVerified */ echo __('Gift Message') ?>
+                            </a>
+                            <?php $_giftMessage = $this->helper('Magento\GiftMessage\Helper\Message')->getGiftMessageForEntity($_item); ?>
+                            <div class="order-gift-message" id="order-item-gift-message-<?php /* @escapeNotVerified */ echo $_item->getId() ?>" role="region" aria-expanded="false" tabindex="-1">
+                                <a href="#"
+                                   title="<?php /* @escapeNotVerified */ echo __('Close') ?>"
+                                   aria-controls="order-item-gift-message-<?php /* @escapeNotVerified */ echo $_item->getId()?>"
+                                   data-item-id="<?php /* @escapeNotVerified */ echo $_item->getId()?>"
+                                   class="action close">
+                                    <?php /* @escapeNotVerified */ echo __('Close') ?>
+                                </a>
+                                <dl class="item-options">
+                                    <dt class="item-sender"><strong class="label"><?php /* @escapeNotVerified */ echo __('From') ?></strong><?php echo $block->escapeHtml($_giftMessage->getSender()) ?></dt>
+                                    <dt class="item-recipient"><strong class="label"><?php /* @escapeNotVerified */ echo __('To') ?></strong><?php echo $block->escapeHtml($_giftMessage->getRecipient()) ?></dt>
+                                    <dd class="item-message"><?php /* @escapeNotVerified */ echo $this->helper('Magento\GiftMessage\Helper\Message')->getEscapedGiftMessage($_item) ?></dd>
+                                </dl>
+                            </div>
+                        </td>
+                    </tr>
+                <?php endif ?>
+            </tbody>
+        <?php endforeach; ?>
+        <tfoot class="order-totals">
+            <tr class="subtotal" style="border: none;">
+                <th align="right" colspan="8" scope="row">
+                    <?= /* @escapeNotVerified */  __('Subtotal') ?> 
+                </th>
+                <td>
+                   <span class="price">₹<?= /* @escapeNotVerified */  number_format($_order->getSubtotal()-($_order->getCgstCharge()+$_order->getSgstCharge()+$_order->getIgstCharge()-$_order->getDiscountAmount()),2); ?></span> 
+                </td>
+            </tr>
+            <?php if($_order->getCgstCharge()>0){?>
+            <tr class="tax" style="border: none;">
+                <th align="right" colspan="8" scope="row">
+                    <?= /* @escapeNotVerified */  __('Excl. of CGST') ?> 
+                </th>
+                <td>
+                   <span class="price">₹<?= /* @escapeNotVerified */  number_format(($_order->getCgstCharge()), 2); ?></span> 
+                </td>
+            </tr>
+            <?php }?>
+            <?php if($_order->getSgstCharge()>0){?>
+            <tr class="tax" style="border: none;">
+                <th align="right" class="tfoot" colspan="8" scope="row">
+                    <?= /* @escapeNotVerified */  __('Excl. of SGST') ?> 
+                </th>
+                <td>
+                   <span class="price">₹<?= /* @escapeNotVerified */  number_format(($_order->getSgstCharge()), 2); ?></span> 
+                </td>
+            </tr>
+            <?php }if($_order->getIgstCharge() >0){?>
+            <tr class="tax" style="border: none;">
+                <th align="right" class="tfoot" colspan="8" scope="row">
+                    <?= /* @escapeNotVerified */  __('Excl. of IGST') ?> 
+                </th>
+                <td>
+                   <span class="price">₹<?= /* @escapeNotVerified */  number_format(($_order->getIgstCharge()), 2); ?></span> 
+                </td>
+            </tr>
+            <?php }?>
+            <tr class="shipping" style="border: none;">
+                <th align="right" class="tfoot" colspan="8" scope="row">
+                    <?= /* @escapeNotVerified */  __('Shipping & Handling') ?> 
+                </th>
+                <td>
+                   <span class="price">₹<?= /* @escapeNotVerified */  number_format($_order->getShippingAmount(),2); ?></span> 
+                </td>
+            </tr>
+            <tr class="grand-total" style="border: none;">
+                <th align="right" class="tfoot" colspan="8" scope="row">
+                    <strong><?= /* @escapeNotVerified */  __('Grant total') ?> </strong>
+                </th>
+                <td>
+                   <strong><span class="price">₹<?= /* @escapeNotVerified */  number_format($_order->getGrandTotal(),2); ?></span> </strong>
+                </td>
+            </tr>
+        </tfoot>
+    </table>
+</div>
+<?php if ($_giftMessage): ?>
+<script type="text/x-magento-init">
+    {
+        "a.action.show, a.action.close": {
+            "giftMessage": {}
+        }
+    }
+</script>
+<?php endif; ?>
+<script>
+    var array = window.location.pathname.split('/');
+    var lastsegment = array[array.length-2];
+    if(window.location.pathname == "/sales/order/print/order_id/"+lastsegment+"/"){
+        var studentList = document.querySelectorAll('.page-header');
+        studentList.forEach(function(li){
+            li.style.display = 'none';
+        });
+        document.getElementById("contentarea").style.display = 'block';
+        document.getElementById("contentarea").style.marginTop = '10%';
+        document.getElementById('print-logo').style.display="block";
+        document.getElementById('amount').style.padding="8px 1px";
+        document.getElementById('amount1').style.padding="8px 1px";
+        document.getElementById('amount2').style.padding="8px 1px";
+        document.getElementById('subtotal').style.textAlign="center";
+        document.getElementById('my-orders-table').style.borderCollapse = "inherit"
+        var discount = document.querySelectorAll('.table th, .table td');
+        var price = document.querySelectorAll('.item-price');
+        for (var i = 0; i < discount.length; i++) {
+            discount[i].style.borderTop = "none !important";
+        }
+        for (var i = 0; i < price.length; i++) {
+            price[i].style.textAlign = "center";
+            price[i].style.borderTop = "none !important";
+        }
+    }
+</script>
+<style>
+    @media (max-width:660px){
+        #print-logo .print-page-logo{
+            width:140px;
+        }
+    }
+    @media (max-width:638px){
+        .table-wrapper.order-items #my-orders-table .item-price{
+            text-align:unset !important;
+        }
+    }
+</style>

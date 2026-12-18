@@ -1,0 +1,339 @@
+<?php
+/**
+ * Copyright © Magento, Inc. All rights reserved.
+ * See COPYING.txt for license details.
+ */
+
+// @codingStandardsIgnoreFile
+?>
+<?php
+/** @var $block \Magento\Framework\View\Element\Template */
+/** @var $helper \Magento\Search\Helper\Data */
+$helper = $this->helper(\Magento\Search\Helper\Data::class);
+$yourBlock = $block->getLayout()->getBlock('search-auto-complete-wrapper');
+
+?>
+<div class="block-search-mobile">
+    <div class="block-content">
+        <form class="form minisearch" id="search_mini_form_mobile_nav" action="<?= /* @escapeNotVerified */
+        $helper->getResultUrl() ?>" method="get">
+            <div class="field search">
+                <div class="control">
+                    <input id="search-mobile-nav"
+                           data-mage-init='{"quickSearch":{
+                                "formSelector":"#search_mini_form_mobile_nav",
+                                "url":"<?= /* @escapeNotVerified */
+                           $helper->getSuggestUrl() ?>",
+                                "destinationSelector":"#search_autocomplete_mobile_nav"}
+                           }'
+                           type="text"
+                           onkeyup="inputMobFunc();"
+                           name="<?= /* @escapeNotVerified */
+                           $helper->getQueryParamName() ?>"
+                           value="<?= /* @escapeNotVerified */
+                           $helper->getEscapedQueryText() ?>"
+                           placeholder="<?= /* @escapeNotVerified */
+                           __('Search entire store here...') ?>"
+                           class="input-text"
+                           maxlength="<?= /* @escapeNotVerified */
+                           $helper->getMaxQueryLength() ?>"
+                           role="combobox"
+                           aria-haspopup="false"
+                           aria-autocomplete="both"
+                           autocomplete="off"/>
+                           <span class="clear-mobile-nav btn" onclick="clearMobfunc();" id="clear-mobile-nav">&times;</span>
+                    <!-- <div id="search_autocomplete_mobile_nav" class="search-autocomplete"></div> -->
+                    <div id="search-auto-complete-mobile-nav" class="sparsh-search-auto-complete" style="display:none">
+                        <div class="product-data" style="display:none">
+                            <div class="sparsh-search-auto-complete-product" style="display:none">
+                                <div class="title">
+                                    <?php echo __('Products') ?>
+                                    <a class="sparsh-search-auto-complete-product-see-all">
+                                        <?php echo __('See All') ?>
+                                        <span class="sparsh-search-auto-complete-product-see-all-size"></span>
+                                    </a>
+                                </div>
+                                <ul id="sparsh-search-auto-complete-product-mobile-nav" role="listbox">
+
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="no-result" style="display: none;"><?php echo $yourBlock->escapeHtml($yourBlock->getSearchNoResultFoundText()) ?></div>
+                    </div>
+                    <?= $block->getChildHtml() ?>
+                </div>
+            </div>
+            <div class="actions">
+                <button type="submit"
+                        title="<?= $block->escapeHtml(__('Search')) ?>"
+                        class="action search">
+                    <span><?= /* @escapeNotVerified */
+                        __('Search') ?></span>
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+<script>
+    require(
+        [
+            'jquery',
+            'uiComponent'
+        ],
+        function(
+            $,
+            Component
+        ) {
+
+            if ($(window).width() < 768) {
+                $("#search_mini_form_mobile_nav .search .label").click(function(){
+                  $("#search-mobile-nav").toggle();
+                });
+            }
+
+            $("#search_mini_form_mobile_nav .control").append('<div class="icon-container <?php if ($block->getTheme() == 'Magento/blank') {?>blank-theme-loader<?php } ?>" style="display:none;"><i class="loader"></i></div>');
+
+            var minCharacters = "<?php echo $block->escapeHtml($yourBlock->getSearchMinCharactersAutoComplete()) ?>";
+
+            var timeLapse = "<?php echo $yourBlock->getSearchDelayAutoComplete() ? $block->escapeHtml($yourBlock->getSearchDelayAutoComplete()) : 0 ?>";
+
+            $("#search_mini_form_mobile_nav").unbind('input');
+
+            var timer = null;
+            $("#search-mobile-nav").keyup(function(){
+                    clearTimeout(timer);
+                    if($("#search-mobile-nav").val().length >= minCharacters){
+                        $("#search_mini_form_mobile_nav .icon-container").show();
+                    }else{
+                        $("#search_mini_form_mobile_nav .icon-container").hide();
+                        $("#search-auto-complete-mobile-nav").hide();
+                    }
+                    timer = setTimeout(doneTyping, timeLapse)
+            });
+
+            $("#search-mobile-nav").focus(function(){
+                if($("#search-mobile-nav").val().length >= minCharacters){
+                    $("#search-auto-complete-mobile-nav").show();
+                }
+            });
+
+            function doneTyping () {
+                if($("#search-mobile-nav").val().length < minCharacters){
+                    $("#search-auto-complete-mobile-nav").hide();
+                    return false;
+                }
+
+                if($("#search-mobile-nav").val().length >= minCharacters){
+                    $.ajax({
+                        url: "<?php echo $yourBlock->escapeUrl($yourBlock->getSearchPageUrl()) ?>",
+                        data: {q: $("#search-mobile-nav").val()},
+                        dataType: "json",
+                        type: 'GET',
+                        success: function (response) {
+                            if(typeof response.result != 'undefined' && response.result.length > 0){
+                                SparshSearchAutoCompleteParseData(response.result);
+                            }else{
+                                $("#search_mini_form_mobile_nav .icon-container").hide();
+                            }
+                        }
+                    });
+                    return false;
+                }else{
+                    $("#search-auto-complete-mobile-nav").hide();
+                }
+            }
+
+            $(document).on("focusout","#search-mobile-nav",function(){
+                if(!jQuery("#search-auto-complete-mobile-nav").is(":hover")){
+                    $("#search-auto-complete-mobile-nav").hide();
+                }
+            });
+
+            $(document).on("click",".autocompleteAddToCart",function(){
+                $(this).html('<span>Processing...</span>');
+                $.ajax({
+                    url: $(this).attr('data-form-url'),
+                    data: {product: $(this).attr('data-product-id'), uenc: $(this).attr('data-url-encoded'), form_key: $(this).attr('data-form-key')},
+                    dataType: "json",
+                    type: 'post',
+                    success: function (response) {
+                        $(this).html('<span>Add to Cart</span>');
+                        $("#search-auto-complete-mobile-nav").hide();
+                        if(typeof response.backUrl != 'undefined'){
+                            window.location.href = response.backUrl;
+                        }
+                    }
+                });
+                return false;
+            });
+
+            function SparshSearchAutoCompleteParseData(result) {
+                var suggestCount = 0;
+                var productCount = 0;
+                var categoryCount = 0;
+                var cmsCount = 0;
+
+                var htmlSuggest = '';
+                var htmlProduct = '';
+                var htmlCategory = '';
+                var htmlCms = '';
+
+                $("#sparsh-search-auto-complete-suggest").html('');
+                $("#sparsh-search-auto-complete-product-mobile-nav").html('');
+                $("#sparsh-search-auto-complete-category").html('');
+                $("#sparsh-search-auto-complete-cms-pages").html('');
+
+                $(".sparsh-search-auto-complete-suggest").hide();
+                $(".sparsh-search-auto-complete-product-mobile-nav").hide();
+                $(".sparsh-search-auto-complete-category").hide();
+                $(".sparsh-search-auto-complete-cms-pages").hide();
+
+                result.forEach(function(res){
+                    if(res.code == 'product'){
+                        productCount = productCount + res.data.length;
+                        if(res.data.length > 0){
+                            $(".sparsh-search-auto-complete-product-see-all").attr("href",res.url);
+                            $(".sparsh-search-auto-complete-product-see-all-size").text(res.size);
+                            $(".sparsh-search-auto-complete-product-see-all").show();
+                            res.data.forEach(function(productRes){
+                                htmlProduct += '<li><a href="'+productRes.url+'">';
+                                // htmlProduct += '<a href="'+productRes.url+'" title="'+productRes.name+'">';
+                                if(productRes.image){
+                                    htmlProduct += '<div class="qs-option-image">';
+                                    htmlProduct += '<img src="'+productRes.image+'" title="'+productRes.name+'" />';
+                                    htmlProduct += '</div>';
+                                }
+                                htmlProduct += '<div class="qs-option-info">';
+                                if(productRes.name){
+                                    htmlProduct += '<div class="qs-option-title">';
+                                    if(productRes.name.toLowerCase().indexOf($("#search-mobile-nav").val().toLowerCase()) != -1){
+                                        var res = productRes.name.replace(eval("/"+$("#search-mobile-nav").val()+"/i"), '<strong>'+$("#search-mobile-nav").val()+'</strong>');
+                                        htmlProduct += '<span title="'+productRes.name+'">'+res+'</span>';
+                                    }else{
+                                        htmlProduct += '<span title="'+productRes.name+'">'+productRes.name+'</span>';
+                                    }
+                                    htmlProduct += '</div>';
+                                }
+                                if(productRes.reviews_rating){
+                                    htmlProduct += '<div class="qs-option-reviews">'+productRes.reviews_rating+'</div>';
+                                }
+                                htmlProduct += '<div class="sku-brand" style="display:flex">';
+                                if(productRes.manufacturer_name){
+                                    htmlProduct += '<span class="qs-option-sku">Brand : '+productRes.manufacturer_name+' |</span>';
+                                }
+                                
+                                if(productRes.sku){
+                                    if(productRes.sku.toLowerCase().indexOf($("#search-mobile-nav").val().toLowerCase()) != -1){
+                                        var res = productRes.sku.replace(eval("/"+$("#search-mobile-nav").val()+"/i"), '<strong>'+$("#search-mobile").val()+'</strong>');
+                                        htmlProduct += '<span class="qs-option-sku">SKU: '+res+'</span>';
+                                    }else{
+                                        htmlProduct += '<span class="qs-option-sku">SKU: '+productRes.sku+'</span>';
+                                    }
+                                }
+                                htmlProduct += '</div>';
+                                if(productRes.short_description){
+                                    if(productRes.short_description.toLowerCase().indexOf($("#search-mobile-nav").val().toLowerCase()) != -1){
+                                        var res = productRes.short_description.replace(eval("/"+$("#search-mobile-nav").val()+"/i"), '<strong>'+$("#search-mobile-nav").val()+'</strong>');
+                                        htmlProduct += '<div class="qs-option-shortdescription">'+res+'</div>';
+                                    }else{
+                                        htmlProduct += '<div class="qs-option-shortdescription">'+productRes.short_description+'</div>';
+                                    }
+                                }
+                                if(productRes.description){
+                                    if(productRes.description.toLowerCase().indexOf($("#search-mobile-nav").val().toLowerCase()) != -1){
+                                        var res = productRes.description.replace(eval("/"+$("#search-mobile-nav").val()+"/i"), '<strong>'+$("#search-mobile-nav").val()+'</strong>');
+                                        htmlProduct += '<div class="qs-option-description">'+res+'</div>';
+                                    }else{
+                                        htmlProduct += '<div class="qs-option-description">'+productRes.description+'</div>';
+                                    }
+                                }
+                                if(productRes.price){
+                                    htmlProduct += '<div class="qs-option-price">'+productRes.price+'</div>';
+                                }
+
+                                if(productRes.add_to_cart){
+                                    htmlProduct += '<div class="qs-option-addtocart">';
+                                    htmlProduct += '<button type="button" title="Add to Cart" data-product-id="'+productRes.add_to_cart.productId+'" data-url-encoded="'+productRes.add_to_cart.urlEncoded+'" data-form-key="'+productRes.add_to_cart.formKey+'" data-form-url="'+productRes.add_to_cart.formUrl+'" class="action tocart primary autocompleteAddToCart">';
+                                    htmlProduct += '<span>Add to Cart</span>';
+                                    htmlProduct += '</button>';
+                                    htmlProduct += '</div>';
+                                }
+                                htmlProduct += '</div>';
+                                htmlProduct += '</a>';
+                                htmlProduct += '</li>';
+                            });
+                            $("#sparsh-search-auto-complete-product-mobile-nav").append(htmlProduct);
+                        }else{
+                            $(".sparsh-search-auto-complete-product-see-all").hide();
+                            htmlProduct += '<li>';
+                            htmlProduct += '<span><?php echo $block->escapeHtml($yourBlock->getSearchNoResultFoundText()) ?></span>';
+                            htmlProduct += '</li>';
+                            $("#sparsh-search-auto-complete-product-mobile-nav").append(htmlProduct);
+                        }
+                        $(".sparsh-search-auto-complete-product").show();
+                    }
+                });
+                var sum = suggestCount + productCount + categoryCount + cmsCount;
+                if (sum > 0)
+                {
+                    $(".product-data").show();
+                    // $(".no-result").hide();
+
+                }else{
+                    // $(".no-result").show();
+                    $(".product-data").hide();
+                }
+
+                $("#search_mini_form_mobile_nav .icon-container").hide();
+                $("#search-auto-complete-mobile-nav").show();
+            }
+
+        }
+    );
+
+</script>
+<style type="text/css">
+    .clear-mobile-nav{
+        position: absolute;
+        top: 10px;
+        right: 34px;
+        font-size: 14px;
+        font-weight: bold;
+        border-radius: 100%;
+        padding: 0px 7px;
+        background: #dee1e6;
+        display: none;
+    }
+    .clear-mobile-nav:hover{
+        background: #a0eaf1;
+    }
+
+    #search_autocomplete_mobile{
+        z-index: 1000;
+    }
+
+    #search_autocomplete_mobile ul li{
+          padding: 8.75px 46px 5.75px 11.5px;
+    }
+</style>
+<script type="text/javascript">
+    
+    function inputMobFunc(){
+        var inputVal = document.getElementById('search-mobile-nav').value;
+        if(inputVal.length > 0){
+            document.getElementById('clear-mobile-nav').style.display='block';
+        }else{
+            document.getElementById('clear-mobile-nav').style.display='none';
+        }
+    }
+    
+    function clearMobfunc(){
+        document.getElementById('search-mobile-nav').value='';
+        document.getElementById('clear-mobile-nav').style.display='none'
+    }
+
+    // document.onclick = function () {
+    //     document.getElementById('search_autocomplete_mobile').style.display='none'
+    // };
+
+</script>

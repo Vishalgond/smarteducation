@@ -1,0 +1,191 @@
+table tbody tr th, #lofcgv-product-detail-table thead tr th {
+    text-transform: uppercase;
+}
+
+
+.lofcgv-icon-refresh {
+    float: right;
+}
+
+#lofcgv-product-detail-table tbody tr:last-child {
+    border-bottom: 1px solid #c1c1c1;
+}
+
+.lofcgv-summary-qty, .lofcgv-summary-sum {
+    text-align: right;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+
+.lofcgv-label {
+    font-weight: 600;
+    font-size: 18px;
+}
+
+#lofcgv-summary-title {
+    position: relative;
+    height: 45px;
+}
+
+.lofcgv-icon-refresh {
+    position: absolute;
+    right: 0;
+}
+
+#lofcgv-product-attribute-table {
+    display: none;
+    text-align: left;
+    padding: 10px 0;
+    max-height: 500px;
+    overflow-y: auto;
+    min-width: 460px;
+    margin-bottom: 30px;
+}
+
+#lofcgv-product-attribute-table>thead>tr {
+    font-weight: bold;
+}
+
+#lofcgv-product-attribute-inactive>div {
+    display: grid;
+}
+
+#lofcgv-number-box {
+    display: inline-grid;
+    position: absolute;
+    right: 8px;
+    cursor: pointer;
+    height: 32px;
+}
+
+.lofcgv-number-input {
+    width: 100%;
+    min-width: 50px;
+    max-height: 32px;
+}
+#lofcgv-number-box>div {
+    background: white;
+    text-align: center;
+    line-height: 15px;
+    width: 20px;
+    height: 14px;
+    border-radius: 3px;
+    border: 1px solid #c2c2c2;
+}
+.lofcgv-number-min {
+    height: 15px;
+    border-bottom: none;
+}
+.lofcgv-number-min:before {
+    content: '';
+    height: 15px;
+    width: 15px;
+    position: absolute;
+    left: 33%;
+    background: url(../images/up-icon.svg) no-repeat;
+}
+.lofcgv-number-max:before {
+    content: '';
+    height: 15px;
+    width: 15px;
+    position: absolute;
+    left: 33%;
+    background: url(../images/down-icon.svg) no-repeat;
+}
+
+.lofcgv-qty {
+    position: relative;
+    width: 50px;
+    min-width: 50px;
+}
+
+#lofcgv-product-detail-table {
+    margin: 3% 0;
+    max-height: 300px;
+    overflow-y: scroll;
+}
+
+#lofcgv-product-attribute-table td {
+    padding: 11px 8px;
+}
+
+#lofcgv-product-detail-table thead {
+    font-weight: bold;
+}
+
+.lofcgv-child-product>.attributes>div {
+    pointer-events: none;
+}
+
+.lofcgv-icon-remove {
+    cursor: pointer;
+    text-align: center;
+}
+
+#lofcgv-summary {
+    display: none;
+}
+
+.lofcgv-icon-remove {
+    content: '';
+    height: 20px;
+    width: 20px;
+    background-size: 100%;
+    color: #c1c1c1;
+    position: relative;
+    background: url('../images/trash-solid.svg') no-repeat;
+}
+
+.lofcgv-icon-refresh {
+    content: '';
+    height: 20px;
+    background-size: 100%;
+    top: 3px;
+    left: 25px;
+    width: 50px;
+    position: relative;
+    cursor: pointer;
+    background: url('../images/redo-solid.svg') no-repeat;
+}
+
+.lofcgv-price {
+    position: relative;
+}
+
+.lofcgv-icon-refresh span {
+    margin-left: 10px;
+    margin-right: 1px;
+}
+
+.lofcgv-special-price {
+    text-decoration: line-through;
+}
+
+.lofcpv-tooltip{
+    position: absolute;
+    background-color: white;
+    z-index: 6;
+    top: 16%;
+    left: -100%;
+    border: 1px groove #c2c2c2;
+    border-radius: 6px;
+    text-align: center;
+    padding: 5px;
+    min-width: 290px;
+}
+
+.lofcgv-icon-hot-price {
+    height: 40px;
+    width: 40px;
+    display: unset;
+}
+
+.lofcgv-icon-hot-price:after {
+    content: '';
+    height: 25px;
+    width: 30px;
+    top: -10px;
+    position: absolute;
+    background: url('../images/comment-dollar-solid.svg') no-repeat;
+}

@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Backend:etc/menu.xsd">
+    <menu>
+		<update id="MageArray_Core::core" title="MageArray Extensions" module="MageArray_MatrixRates" sortOrder="40" resource="MageArray_MatrixRates::matrixrates"/>
+		<add id="MageArray_MatrixRates::matrixrates" title="Matrix Rates" module="MageArray_MatrixRates" sortOrder="20" parent="MageArray_Core::core" dependsOnModule="MageArray_MatrixRates" resource="MageArray_Core::core"/>	
+		<add id="MageArray_MatrixRates::settings" title="Settings" module="MageArray_MatrixRates" sortOrder="40" resource="MageArray_MatrixRates::settings" action="adminhtml/system_config/edit/section/carriers" parent="MageArray_MatrixRates::matrixrates"/> 
+    </menu>
+</config>

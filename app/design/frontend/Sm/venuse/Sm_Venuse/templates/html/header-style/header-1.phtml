@@ -1,0 +1,559 @@
+<?php
+$_config = $this->helper('Sm\Themecore\Helper\Data');
+?>
+
+<div class="header-container header-style-1">
+    <div class="header-top" style="background:#638285; color:white; font-weight:600;">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="customer-action">
+                        <p>Learn about our comprehensive antibody validation methods to ensure monospecificity.&nbsp; <a href="/monoclonal-antibody-validation/">Antibody Validation&gt;&gt;</a></p>
+                    </div>
+                </div>
+
+                <!--<div class="col-lg-6">
+                    <div class="language-currency">
+                        <?php //echo $this->getChildHtml("store_language"); ?>
+                        <?php //echo $this->getChildHtml("currency"); ?>
+                    </div>
+                </div>-->
+            </div>
+        </div>
+    </div>
+    <header id="header" class="header-second">
+        <div class="container-fluid">
+            <div class="row align-items-center">
+                <div class="col-lg-3 col-auto">
+                    <div class="c-branding">
+                        <?php echo $this->getChildHtml("logo"); ?>
+                    </div>
+                </div>
+                <div class="col-lg-9 col pr-0 pl-lg-2 pt-lg-3 pb-lg-3 justify-content-end">
+                    <button type="button" class="c-navbar__toggle">
+                        <svg class="svg-inline--fa fa-bars fa-w-14" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="bars" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg="">
+                            <path fill="currentColor" d="M16 132h416c8.837 0 16-7.163 16-16V76c0-8.837-7.163-16-16-16H16C7.163 60 0 67.163 0 76v40c0 8.837 7.163 16 16 16zm0 160h416c8.837 0 16-7.163 16-16v-40c0-8.837-7.163-16-16-16H16c-8.837 0-16 7.163-16 16v40c0 8.837 7.163 16 16 16zm0 160h416c8.837 0 16-7.163 16-16v-40c0-8.837-7.163-16-16-16H16c-8.837 0-16 7.163-16 16v40c0 8.837 7.163 16 16 16z"></path>
+                        </svg> Menu
+                    </button>                    
+                    <div class="header-menus">
+                        <div class="customer-care">
+                            <?php echo $this->getChildHtml("search-header"); ?>
+                            <a href="https://neobiodev.wpenginepowered.com/why-choose-us/">Why Choose Us</a>
+                            <a href="https://neobiodev.wpenginepowered.com/contact-us/">Contact Us</a>
+                            <a class="header-cart" href="/customer/account/login/referer/aHR0cDovL3N0YWdpbmcuaG95ZWFzeS5jb20v/">
+                                <svg xmlns="http://www.w3.org/2000/svg" height="1em" viewBox="0 0 448 512"><path d="M224 256A128 128 0 1 0 224 0a128 128 0 1 0 0 256zm-45.7 48C79.8 304 0 383.8 0 482.3C0 498.7 13.3 512 29.7 512H418.3c16.4 0 29.7-13.3 29.7-29.7C448 383.8 368.2 304 269.7 304H178.3z"></path></svg>
+                                <?php //echo $this->getChildHtml("authorization"); ?>
+                            </a>
+                            <?php echo $this->getChildHtml("minicart"); ?>
+                        </div>
+                        <div class="c-navigation">
+                            <div class="c-navbar">
+                                <?php echo $block->getLayout()->createBlock('Magento\Cms\Block\Block')->setBlockId('megamenu-horizontal')->toHtml(); ?>
+
+                                <!-- <nav role="navigation" itemscope="" itemtype="http://schema.org/SiteNavigationElement">
+                                    <ul id="menu-primary-menu" class="c-navbar__menu">
+                                        <li id="menu-item-138382" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-138382">
+                                            <a href="https://neobiodev.wpenginepowered.com/primary-antibodies/">Primary Antibodies</a>
+                                        </li>
+                                        <li id="menu-item-136978" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-136978">
+                                            <a href="#">About Us</a>
+                                            <ul class="sub-menu">
+                                                <li id="menu-item-138370" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-138370">
+                                                    <a href="https://neobiodev.wpenginepowered.com/why-choose-us/">Why Choose Us</a>
+                                                </li>
+                                                <li id="menu-item-137373" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-137373">
+                                                    <a href="https://neobiodev.wpenginepowered.com/our-company/">Our Company</a>
+                                                </li>
+                                                <li id="menu-item-137341" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-137341">
+                                                    <a href="https://neobiodev.wpenginepowered.com/about-mabman-dr-atul-k-tandon-phd/">About MAbMan – Dr. Atul K. Tandon, PhD</a>
+                                                </li>
+                                                <li id="menu-item-136983" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-136983">
+                                                    <a href="https://neobiodev.wpenginepowered.com/why-work-with-an-antibody-manufacturer/">Why work with an Antibody Manufacturer</a>
+                                                </li>
+                                                <li id="menu-item-136986" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-136986">
+                                                    <a href="https://neobiodev.wpenginepowered.com/bulk-orders/">Bulk Orders</a>
+                                                </li>
+                                                <li id="menu-item-136985" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-136985">
+                                                    <a href="https://neobiodev.wpenginepowered.com/licensing-opportunities/">Licensing Opportunities</a>
+                                                </li>
+                                                <li id="menu-item-136984" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-136984">
+                                                    <a href="https://neobiodev.wpenginepowered.com/warranty/">Warranty</a>
+                                                </li>
+                                            </ul>
+                                            <button class="menu-item__toggle" aria-label="open sub menu">
+                                                <svg xmlns="http://www.w3.org/2000/svg" height="16" width="16" viewBox="0 0 512 512">
+                                                    <path d="M233.4 406.6c12.5 12.5 32.8 12.5 45.3 0l192-192c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 338.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l192 192z"></path>
+                                                </svg>
+                                            </button>
+                                        </li>
+                                        <li id="menu-item-136563" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-136563">
+                                            <a href="https://neobiodev.wpenginepowered.com/monoclonal-antibody-validation/">Antibody Validation</a>
+                                            <ul class="sub-menu">
+                                                <li id="menu-item-137271" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-137271">
+                                                    <a href="https://neobiodev.wpenginepowered.com/monoclonal-antibody-validation/why-all-monoclonals-are-not-monospecific/">Why All Monoclonals Are Not Monospecific</a>
+                                                </li>
+                                                <li id="menu-item-137272" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-137272">
+                                                    <a href="https://neobiodev.wpenginepowered.com/monoclonal-antibody-validation/human-protein-arrays-for-antibody-validation/">Human Protein Arrays (HuProtTM) for Antibody Validation</a>
+                                                    <ul class="sub-menu">
+                                                        <li id="menu-item-137273" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-137273">
+                                                            <a href="https://neobiodev.wpenginepowered.com/monoclonal-antibody-validation/how-to-read-huprot-antibody-validation-results/">How to read HuProtTM Antibody Validation Results</a>
+                                                        </li>
+                                                    </ul>
+                                                    <button class="menu-item__toggle" aria-label="open sub menu">
+                                                        <svg xmlns="http://www.w3.org/2000/svg" height="16" width="16" viewBox="0 0 512 512">
+                                                            <path d="M233.4 406.6c12.5 12.5 32.8 12.5 45.3 0l192-192c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 338.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l192 192z"></path>
+                                                        </svg>
+                                                    </button>
+                                                </li>
+                                                <li id="menu-item-136560" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-136560">
+                                                    <a href="https://neobiodev.wpenginepowered.com/monoclonal-antibody-validation/tissue-array-antibody-validation/">Tissue Microarray Antibody Validation</a>
+                                                </li>
+                                                <li id="menu-item-136555" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-136555">
+                                                    <a href="https://neobiodev.wpenginepowered.com/monoclonal-antibody-validation/ihc-validation-on-ffpe-tissue/">Immunohistochemistry (IHC) Validation on FFPE Tissue</a>
+                                                </li>
+                                                <li id="menu-item-136556" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-136556">
+                                                    <a href="https://neobiodev.wpenginepowered.com/monoclonal-antibody-validation/sds-page-validation/">SDS-PAGE Analysis Validation</a>
+                                                </li>
+                                                <li id="menu-item-137381" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-137381">
+                                                    <a href="https://neobiodev.wpenginepowered.com/monoclonal-antibody-validation/flow-cytometry-validation/">Flow Cytometry Antibody Validation</a>
+                                                </li>
+                                                <li id="menu-item-137382" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-137382">
+                                                    <a href="https://neobiodev.wpenginepowered.com/monoclonal-antibody-validation/immunofluorescence-validation/">Immunofluorescence Antibody Validation</a>
+                                                </li>
+                                                <li id="menu-item-136565" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-136565">
+                                                    <a href="https://neobiodev.wpenginepowered.com/monoclonal-antibody-validation/western-blot-antibody-validation/">Western Blot Antibody Validation</a>
+                                                </li>
+                                                <li id="menu-item-136969" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-136969">
+                                                    <a href="https://neobiodev.wpenginepowered.com/monoclonal-antibody-validation/purity-and-sequencing/">Purity and Sequencing</a>
+                                                </li>
+                                            </ul>
+                                            <button class="menu-item__toggle" aria-label="open sub menu">
+                                                <svg xmlns="http://www.w3.org/2000/svg" height="16" width="16" viewBox="0 0 512 512">
+                                                    <path d="M233.4 406.6c12.5 12.5 32.8 12.5 45.3 0l192-192c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 338.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l192 192z"></path>
+                                                </svg>
+                                            </button>
+                                        </li>
+                                        <li id="menu-item-136181" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-136181">
+                                            <a href="#">Knowledge Base</a>
+                                            <ul class="sub-menu">
+                                                <li id="menu-item-136393" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-136393">
+                                                    <a href="https://neobiodev.wpenginepowered.com/research-area/cancer-markers/">Cancer Markers</a>
+                                                    <ul class="sub-menu">
+                                                        <li id="menu-item-136385" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-136385">
+                                                            <a href="https://neobiodev.wpenginepowered.com/research-area/breast-cancer-markers/">Breast Cancer Markers</a>
+                                                        </li>
+                                                        <li id="menu-item-136388" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-136388">
+                                                            <a href="https://neobiodev.wpenginepowered.com/research-area/colorectal-cancer-markers/">Colorectal Cancer Markers</a>
+                                                        </li>
+                                                        <li id="menu-item-136389" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-136389">
+                                                            <a href="https://neobiodev.wpenginepowered.com/research-area/lung-cancer-markers/">Lung Cancer Markers</a>
+                                                        </li>
+                                                        <li id="menu-item-136390" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-136390">
+                                                            <a href="https://neobiodev.wpenginepowered.com/research-area/ovarian-cancer-markers/">Ovarian Cancer Markers</a>
+                                                        </li>
+                                                        <li id="menu-item-136391" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-136391">
+                                                            <a href="https://neobiodev.wpenginepowered.com/research-area/pancreatic-cancer-markers/">Pancreatic Cancer Markers</a>
+                                                        </li>
+                                                        <li id="menu-item-136386" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-136386">
+                                                            <a href="https://neobiodev.wpenginepowered.com/research-area/colon-cancer-markers/">Colon Cancer Markers</a>
+                                                        </li>
+                                                        <li id="menu-item-136392" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-136392">
+                                                            <a href="https://neobiodev.wpenginepowered.com/research-area/prostate-cancer-markers/">Prostate Cancer Markers</a>
+                                                        </li>
+                                                    </ul>
+                                                    <button class="menu-item__toggle" aria-label="open sub menu">
+                                                        <svg xmlns="http://www.w3.org/2000/svg" height="16" width="16" viewBox="0 0 512 512">
+                                                            <path d="M233.4 406.6c12.5 12.5 32.8 12.5 45.3 0l192-192c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 338.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l192 192z"></path>
+                                                        </svg>
+                                                    </button>
+                                                </li>
+                                                <li id="menu-item-136394" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-136394">
+                                                    <a href="#">Cell Markers</a>
+                                                    <ul class="sub-menu">
+                                                        <li id="menu-item-136237" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-136237"><a href="https://neobiodev.wpenginepowered.com/cell-markers/b-cell-markers/">B Cell Markers</a></li>
+                                                        <li id="menu-item-136251" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-136251"><a href="https://neobiodev.wpenginepowered.com/cell-markers/dendritic-cell-markers/">Dendritic Cell Markers</a></li>
+                                                        <li id="menu-item-136250" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-136250"><a href="https://neobiodev.wpenginepowered.com/cell-markers/macrophage-markers/">Macrophage Markers</a></li>
+                                                        <li id="menu-item-136249" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-136249"><a href="https://neobiodev.wpenginepowered.com/cell-markers/mast-cell-markers/">Mast Cell Markers</a></li>
+                                                        <li id="menu-item-136248" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-136248"><a href="https://neobiodev.wpenginepowered.com/cell-markers/monocyte-markers/">Monocyte Markers</a></li>
+                                                        <li id="menu-item-136247" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-136247"><a href="https://neobiodev.wpenginepowered.com/cell-markers/natural-killer-cell-markers/">Natural Killer Cell Markers</a></li>
+                                                        <li id="menu-item-136246" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-136246"><a href="https://neobiodev.wpenginepowered.com/cell-markers/neuron-markers/">Neuron Markers</a></li>
+                                                    </ul>
+                                                    <button class="menu-item__toggle" aria-label="open sub menu">
+                                                        <svg xmlns="http://www.w3.org/2000/svg" height="16" width="16" viewBox="0 0 512 512">
+                                                            <path d="M233.4 406.6c12.5 12.5 32.8 12.5 45.3 0l192-192c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 338.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l192 192z"></path>
+                                                        </svg>
+                                                    </button>
+                                                </li>
+                                                <li id="menu-item-136971" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-136971">
+                                                    <a href="https://neobiodev.wpenginepowered.com/conjugated-and-oligo-tagged-antibodies/">Conjugated and Oligo Tagged Antibodies</a>
+                                                </li>
+                                            </ul>
+                                            <button class="menu-item__toggle" aria-label="open sub menu">
+                                                <svg xmlns="http://www.w3.org/2000/svg" height="16" width="16" viewBox="0 0 512 512">
+                                                    <path d="M233.4 406.6c12.5 12.5 32.8 12.5 45.3 0l192-192c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 338.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l192 192z"></path>
+                                                </svg>
+                                            </button>
+                                        </li>
+                                        <li id="menu-item-126708" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-126708">
+                                            <a href="https://neobiodev.wpenginepowered.com/category/resources/">Resources</a>
+                                            <ul class="sub-menu">
+                                                <li id="menu-item-136283" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-136283"><a href="#">Protocol</a>
+                                                    <ul class="sub-menu">
+                                                        <li id="menu-item-136281" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-136281"><a href="https://neobiodev.wpenginepowered.com/protocol/sds-page-protocol/">SDS Page Protocol</a></li>
+                                                        <li id="menu-item-136282" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-136282"><a href="https://neobiodev.wpenginepowered.com/protocol/western-blot-protocol/">Western Blot Protocol</a></li>
+                                                        <li id="menu-item-136280" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-136280"><a href="https://neobiodev.wpenginepowered.com/protocol/flow-cytometry-protocol/">Flow Cytometry Protocol</a></li>
+                                                        <li id="menu-item-136279" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-136279"><a href="https://neobiodev.wpenginepowered.com/protocol/immunohistochemistry-protocol/">Immunohistochemistry Protocol</a></li>
+                                                    </ul>
+                                                    <button class="menu-item__toggle" aria-label="open sub menu">
+                                                        <svg xmlns="http://www.w3.org/2000/svg" height="16" width="16" viewBox="0 0 512 512">
+                                                            <path d="M233.4 406.6c12.5 12.5 32.8 12.5 45.3 0l192-192c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 338.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l192 192z"></path>
+                                                        </svg>
+                                                    </button>
+                                                </li>
+                                            </ul>
+                                            <button class="menu-item__toggle" aria-label="open sub menu">
+                                                <svg xmlns="http://www.w3.org/2000/svg" height="16" width="16" viewBox="0 0 512 512">
+                                                    <path d="M233.4 406.6c12.5 12.5 32.8 12.5 45.3 0l192-192c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 338.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l192 192z"></path>
+                                                </svg>
+                                            </button>
+                                        </li>
+                                        <li id="menu-item-79339" class="shop-button menu-item menu-item-type-post_type menu-item-object-page menu-item-79339">
+                                            <a href="https://neobiodev.wpenginepowered.com/shop/">Shop Antibodies</a>
+                                        </li>
+                                    </ul>                                
+                                </nav> -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- <div class="header-second" id="desktop-header">
+        <div class="header-middle" style="padding-bottom: 0px;">
+            <div class="container">
+                <div class="middle-content">
+                    <div class="logo-container">
+                        <?php //echo $this->getChildHtml("logo"); ?>
+                    </div>
+
+                    <div class="right-container">
+                        <div class="right-content">
+                            <?php //echo $this->getChildHtml("search-header"); ?>
+
+                            <div class="minicart-header" data-move="minicart-mobile">
+                                <?php //echo $this->getChildHtml("minicart"); ?>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="header-bottom">
+            <div class="container">
+                <div class="desktop-menu">
+                    <div class="vertical-block">
+                        <?php
+                        // if ($_config->getGeneral('navigation_group/menu_style') == 'megamenu') {
+                        //     echo $block->getLayout()->createBlock('Magento\Cms\Block\Block')->setBlockId('megamenu-vertical')->toHtml();
+                        // } else {
+                        //     echo $this->getChildHtml("vertical-css");
+                        // }
+                        ?>
+                    </div>
+
+                    <div class="horizontal-block">
+                        <?php //echo $block->getLayout()->createBlock('Magento\Cms\Block\Block')->setBlockId('megamenu-horizontal')->toHtml(); ?>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div> -->
+</div>
+
+<style type="text/css">
+    .sticky-fix {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 900;
+    }
+    .header-container .minicart-wrapper .action.showcart:after{
+        display:none;
+    }
+    .header-container .minicart-wrapper .action.showcart{
+        border:none;
+        height:unset;
+        padding-left:unset;
+        padding-right:unset;
+    }
+    .header-container .minicart-wrapper .action.showcart .counter.qty{
+        left:unset;
+        top:-18px;
+    }
+    .header-container .minicart-wrapper .action.showcart .text{
+        line-height:0;
+    }
+    .header-top{
+        border-bottom:none;
+        margin-top:unset;
+    }
+    #header {
+        box-shadow: none;
+        z-index: 999;
+        position: sticky;
+        transition: top .3s ease-in-out;
+        min-height: 90px;
+    }
+    .cms-index-index .header-style-1 .horizontal-megamenu-block .sm_megamenu_menu > li.home-item > a, .header-style-1 .horizontal-megamenu-block .sm_megamenu_menu a:hover
+    .sm_megamenu_wrapper_horizontal_menu .sm_megamenu_menu li:hover a.sm_megamenu_head,.header-style-1 .horizontal-megamenu-block .sm_megamenu_menu > li:hover > a {
+        transition: all .3s ease-out;
+        background-color:unset;
+        box-shadow: 0 -1px 0 0 white inset, 0 -2px 0 0 white inset;
+    }
+    .cms-index-index .header-style-1 .horizontal-megamenu-block .sm_megamenu_menu > li.home-item > a, .header-style-1 .horizontal-megamenu-block .sm_megamenu_menu > li:hover > a,
+    .sm_megamenu_wrapper_horizontal_menu .sm_megamenu_menu li:hover a.sm_megamenu_head,.sm_megamenu_wrapper_horizontal_menu .sm_megamenu_menu li a.sm_megamenu_head{
+        color:white;
+    }
+    .c-branding {
+        padding: 10px 0;
+        display: flex;
+        align-items: center;
+    }
+    .c-branding__link {
+        text-decoration: none;
+        display: block;
+    }
+    .c-brand {
+        display: flex;
+        font-size: 2.8rem;
+        justify-content: flex-start;
+        align-items: center;
+    }
+    .c-branding img {
+        min-width: 100px;
+        max-width: 350px;
+    }
+    .c-navbar__toggle {
+        background: #4b676a;
+        position: static;
+        margin-left: auto;
+        padding: 5px 10px;
+    }
+    @media only screen and (min-width: 992px){
+        .c-navbar__toggle {
+            display: none;
+        }
+    }
+    .customer-care {
+        color: white;
+        font-weight: 600;
+        font-size: 15px;
+        padding-bottom: 15px;
+        padding-right: 20px;
+        gap: 20px;
+        align-items: center;
+        justify-content: flex-end;
+        display: flex;
+        line-height: 1.2;
+    }
+    .header__searchform {
+        margin-bottom: 0;
+    }
+    .screen-reader-text {
+        border: 0;
+        clip: rect(1px, 1px, 1px, 1px);
+        clip-path: inset(50%);
+        height: 1px;
+        margin: -1px;
+        overflow: hidden;
+        padding: 0;
+        position: absolute !important;
+        width: 1px;
+        word-wrap: normal !important;
+    }
+    .header__searchform-inputs {
+        display: flex;
+        align-items: center;
+    }
+    @media only screen and (min-width: 1400px){
+        .header__searchform-inputs .searchform__input {
+            min-width: 370px;
+            min-height: 40px;
+        }
+    }
+    .header__searchform-inputs .searchform__input {
+        background: lightgray;
+        border: none;
+        min-height: 38px;
+        padding: 5px 50px 5px 20px;
+        border-radius: 0;
+        font-size: 1rem;
+        min-width: 300px;
+        color: gray;
+    }
+    .searchform__submit {
+        background: none;
+        border: none;
+        margin-left: -40px;
+    }
+    .searchform__submit svg {
+        fill: #4b676a;
+        width: 22px;
+        height: 24px;
+        color:#b6b6b6;
+    }
+    .customer-care a {
+        font-weight: 300;
+        padding-left: 10px;
+        color: lightgray;
+        display: flex;
+        align-items: center;
+    }
+    .header-cart {
+        display: flex;
+        line-height: 1.2;
+    }
+    .cart-icon {
+        position: relative;
+    }
+    .customer-care svg {
+        height: 16px;
+        color:lightgray;
+        fill: lightgray;
+    }
+    .c-navigation {
+        align-items: center;
+        justify-content: flex-end;
+        display: flex;
+    }
+    .header-style-1 .horizontal-megamenu-block .sm_megamenu_menu > li.sm_megamenu_actived > a{
+        background:unset;
+        color:white;
+    }
+    li.other-toggle.sm_megamenu_lv1.sm_megamenu_drop.parent.Shop.Antibodies{
+        background: #4b676a;
+    }
+    li.other-toggle.sm_megamenu_lv1.sm_megamenu_drop.parent.Shop.Antibodies a{
+        height:40px;
+        line-height:35px;
+        padding:5px 22px;
+    }
+
+    @media only screen and (min-width: 992px){
+        .c-navbar {
+            height: auto;
+            position: static;
+            display: flex;
+            /* flex-grow: 1; */
+            opacity: 1;
+        }
+
+    }
+    /* .c-navbar{
+        width: 100%;
+    } */
+    
+    .c-navbar__menu {
+        list-style: none;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        margin: 0;
+        padding: 0 20px 0 0;
+        height: 100%;
+    }
+    .c-navbar__menu li {
+        padding: 10px;
+        margin: 0;
+        text-align: center;
+    }
+    .c-navbar__menu a {
+        font-size: 14px;
+        text-transform: uppercase;
+    }
+
+    .c-navbar__menu a {
+        display: block;
+        padding: 6px 0;
+        font-size: 16px;
+        line-height: 1;
+        font-weight: 300;
+        color:white;
+        text-decoration: none;
+        transition: all .3s ease-in;
+    }
+
+    .c-navbar .sub-menu {
+        box-shadow: 0 1px 1px rgba(0,0,0,.05), 0 2px 2px rgba(0,0,0,.05), 0 4px 4px rgba(0,0,0,.05), 0 8px 8px rgba(0,0,0,.05), 0 16px 16px rgba(0,0,0,.05);
+        border-radius: 0;
+    }
+    .c-navbar__menu ul {
+        list-style-type: none;
+    }
+    @media only screen and (min-width: 992px){
+        .sub-menu {
+            visibility: hidden;
+            opacity: 0;
+            padding: 25px;
+            position: absolute;
+            top: 100%;
+            z-index: -99;
+            background: var(--wp--preset--color--primary);
+            min-width: 100%;
+            transition: background .25s ease-in-out;
+        }
+    }
+    .c-navbar .sub-menu li {
+        border: none;
+    }
+    @media only screen and (min-width: 992px){
+        .sub-menu li {
+            margin: 0;
+            padding: 8px 10px;
+        }
+    }
+    .c-navbar .sub-menu a {
+        text-decoration: none;
+        border: none;
+        box-shadow: none;
+        padding: 10px 10px;
+    }
+    @media (min-width: 1024px){
+        .page-header {
+            height: 170px
+        }
+    }
+    .header-top p {
+    margin:unset;
+    font-weight: 600;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    }
+    .header-top a {
+        display: inline-block;
+        color: white;
+        padding: 12px 12px;
+        background: #4b676a;
+        border-radius: 0;
+        margin-left: 10px;
+    }
+
+    .header-top .customer-action .customer-links > .header.links > li:not(.customer-welcome) > a,
+    .header-top .customer-action .greet.welcome, .header-top .customer-action .customer-links > .header.links > .customer-welcome .dashboard{
+        color:white !important;
+    }
+
+    .header-top .customer-action .customer-links > .header.links > li:not(.customer-welcome):nth-child(3):after {
+        margin: unset;
+        content: "";
+    }
+    /* .header-top .customer-action .customer-links > .header.links > li:not(.customer-welcome):not(:last-child):after {
+        margin: unset;
+    } */
+</style>                

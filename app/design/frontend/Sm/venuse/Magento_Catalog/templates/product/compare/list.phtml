@@ -1,0 +1,235 @@
+<?php
+/**
+ * Copyright © Magento, Inc. All rights reserved.
+ * See COPYING.txt for license details.
+ */
+
+// phpcs:disable Magento2.Templates.ThisInTemplate.FoundThis
+// phpcs:disable PSR2.ControlStructures.SwitchDeclaration
+// phpcs:disable Generic.WhiteSpace.ScopeIndent
+
+/* @var $block \Magento\Catalog\Block\Product\Compare\ListCompare */
+?>
+<?php $total = $block->getItems()->getSize() ?>
+<?php if ($total) :?>
+    <button class="back-button" style="top:0;" onclick="goBack()" title="<?= $block->escapeHtmlAttr(__('Back')) ?>">
+        <span><i class="fa fa-arrow-left" aria-hidden="true" style="padding-right:6px;"></i><?= $block->escapeHtml(__('Back')) ?></span>
+    </button>
+        <div class="table-wrapper comparison">
+            <table class="data table table-comparison" id="product-comparison"
+                data-mage-init='{"compareList":{
+                    "windowPrintSelector":".action.print",
+                    "productsInRow":"5",
+                    "selectors":{
+                        "productAddToCartSelector":"button.action.tocart"}
+                }}'>
+                <caption class="table-caption"><?= $block->escapeHtml(__('Compare Products')) ?></caption>
+                <thead>
+                <tr>
+                    <?php $index = 0 ?>
+                    <?php foreach ($block->getItems() as $item) :?>
+                        <?php if ($index++ == 0) :?>
+                            <th scope="row" class="cell label remove" style="border-bottom: none;"><span><?= $block->escapeHtml(__('Remove Product')) ?></span></th>
+                        <?php endif; ?>
+                        <td class="cell remove product hidden-print" style="border-bottom: none;">
+                            <?php $compareHelper = $this->helper(Magento\Catalog\Helper\Product\Compare::class);?>
+                            <a href="#" onMouseOver="this.style.background='#a0eaf1'" onMouseOut="this.style.background='#f7f7f7'" style="background: #f7f7f7;border-radius: 15px;padding: 4px 2px;" data-post='<?= /* @noEscape */ $compareHelper->getPostDataRemove($item) ?>'
+                               class="action delete" title="<?= $block->escapeHtmlAttr(__('Remove Product')) ?>">
+                                <span><?= $block->escapeHtml(__('Remove Product')) ?></span>
+                            </a>
+                        </td>
+                    <?php endforeach; ?>
+                </tr>
+                <tr>
+                    <?php $index = 0; ?>
+                    <?php $helper = $this->helper(Magento\Catalog\Helper\Output::class); ?>
+                    <?php /** @var $item \Magento\Catalog\Model\Product */ ?>
+                    <?php foreach ($block->getItems() as $item) :?>
+                        <?php if ($index++ == 0) :?>
+                            <th scope="row" class="cell label product">
+                                <span><?= $block->escapeHtml(__('Product')) ?></span>
+                            </th>
+                        <?php endif; ?>
+                        <td style="text-align: center;">
+                            <a class="product-item-photo"
+                               href="<?= $block->escapeUrl($block->getProductUrl($item)) ?>"
+                               title="<?= /* @noEscape */ $block->stripTags($item->getName(), null, true) ?>" id="compare-photo">
+                                <?= $block->getImage($item, 'product_comparison_list')->toHtml() ?>
+                            </a>
+                            <strong class="product-item-name" style="margin:5.75px 0;">
+                                <a href="<?= $block->escapeUrl($block->getProductUrl($item)) ?>"
+                                   title="<?= /* @noEscape */ $block->stripTags($item->getName(), null, true) ?>">
+                                    <?= /* @noEscape */ $helper->productAttribute($item, $item->getName(), 'name') ?>
+                                </a>
+                            </strong>
+                        </td>
+                    <?php endforeach; ?>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td class="cell product attribute" style="background:#e7e7e7;border-left:2px solid #cdcdcd;">
+                        <strong class="attribute label compare-heading">
+                            Review
+                        </strong>
+                    </td>
+                    <?php foreach ($block->getItems() as $item) :?>
+                    <td class="cell product attribute rating-compare">
+                        <?php if(!$block->getReviewsSummaryHtml($item, 'short')){ ?>
+                                    <span>Not Available</span>
+                                <?php } ?>
+                        <?= $block->getReviewsSummaryHtml($item, 'short') ?>
+                    </td>
+                    <?php endforeach; ?>
+                </tr>
+                <tr>
+                    <td class="cell product attribute" style="background:#e7e7e7;border-left:2px solid #cdcdcd;">
+                        <strong class="attribute label compare-heading">
+                            Price
+                        </strong>
+                    </td>
+                    <?php foreach ($block->getItems() as $item) :?>
+                    <td class="cell product attribute price-compare">
+                        <?= /* @noEscape */ $block->getProductPrice($item, '-compare-list-top') ?>
+                    </td>
+                    <?php endforeach; ?>
+                </tr> 
+                <tr>
+                    <td class="cell product attribute" style="background:#e7e7e7;border-left:2px solid #cdcdcd;">
+                        <strong class="attribute label compare-heading">
+                            Sold By
+                        </strong>
+                    </td>
+                    <?php foreach ($block->getItems() as $item) :?>
+                    <td class="cell product attribute price-compare">
+                        Hoyeasy
+                    </td>
+                    <?php endforeach; ?>
+                </tr>    
+                <?php foreach ($block->getAttributes() as $attribute) :?>
+                    <?php $index = 0; ?>
+                    <?php if ($block->hasAttributeValueForProducts($attribute)) :?>
+                         <tr>
+                         <td class="cell product attribute" style="background:#e7e7e7;border-left:2px solid #cdcdcd;">
+                            <strong class="attribute label compare-heading">
+                                <?= $block->escapeHtml($attribute->getStoreLabel() ? $attribute->getStoreLabel() : __($attribute->getFrontendLabel())) ?>
+                            </strong>
+                        </td>
+                            <?php foreach ($block->getItems() as $item) :?>
+                                <?php if ($index++ == 0) :?>
+                                    <!-- <th scope="row" class="cell label">
+                                        <span class="attribute label">
+                                            <?= $block->escapeHtml($attribute->getStoreLabel() ? $attribute->getStoreLabel() : __($attribute->getFrontendLabel())) ?>
+                                        </span>
+                                    </th> -->
+                                <?php endif; ?>
+                                <td class="cell product attribute">
+                                    <div class="attribute value">
+                                        <?php switch ($attribute->getAttributeCode()) {
+                                            case "price": ?>
+                                                <?=
+                                                /* @noEscape */ $block->getProductPrice(
+                                                    $item,
+                                                    '-compare-list-' . $attribute->getCode()
+                                                )
+                                                ?>
+                                                <?php break;
+                                            case "small_image": ?>
+                                                <?php $block->getImage($item, 'product_small_image')->toHtml(); ?>
+                                                <?php break;
+                                            default :?>
+                                                <?php if (is_string($block->getProductAttributeValue($item, $attribute))) :?>
+                                                    <?= /* @noEscape */ $helper->productAttribute($item, $block->getProductAttributeValue($item, $attribute), $attribute->getAttributeCode()) ?>
+                                                <?php else : ?>
+                                                    <?=  $block->escapeHtml($helper->productAttribute($item, $block->getProductAttributeValue($item, $attribute), $attribute->getAttributeCode())) ?>
+                                                <?php endif; ?>
+                                                <?php break;
+                                        } ?>
+                                    </div>
+                                </td>
+                            <?php endforeach; ?>
+                        </tr>
+                    <?php endif; ?>
+                <?php endforeach; ?>
+                </tbody>
+                
+            </table>
+        </div>
+        <script type="text/x-magento-init">
+        {
+            "[data-role=tocart-form]": {
+                "catalogAddToCart": {}
+            }
+        }
+        </script>
+<?php else :?>
+    <div class="message info empty"><div><?= $block->escapeHtml(__('You have no items to compare.')) ?></div></div>
+<?php endif; ?>
+<style type="text/css">
+    @media (min-width: 767px){
+        #compare-photo .product-image-container {
+            width: 65% !important;
+        }
+    }
+    #compare-photo .product-image-wrapper{
+        padding-bottom: 90% !important;
+    }
+    .compare-heading{
+        font-size:15px;
+    }
+    .price-compare .price-final_price{
+        margin:unset;
+    }
+
+    .back-button{
+        border: 1px solid #ddd;
+        border-radius: 50px;
+        padding: 10px 30px;
+        background: #f7f7f7;
+        color: black;
+        position: relative;
+    }
+    .back-button:hover{
+        background:#a0eaf1;
+    }
+
+    .rating-compare .rating-summary{
+        text-align:left !important;
+    }
+    .star:before{
+            position: relative;
+            z-index: 2;
+            -webkit-font-smoothing: antialiased;
+            color: lightgray;
+            font-family: 'icomoon' !important;
+            /*font-size: 28px;*/
+            font-size: 18px;
+            height: 28px;
+            letter-spacing: 2px;
+            line-height: 23px;
+            /*content: '\e605' '\e605' '\e605' '\e605' '\e605';*/
+            display: block;
+            font-style: normal;
+            font-weight: normal;
+            speak: none;
+            content: '\2605' '\2605' '\2605' '\2605' '\2605';
+    }
+
+    .table-comparison .cell.product.attribute {
+        border-top: 1px solid #cdcdcd;
+        border-right: 2px solid #cdcdcd;
+        border-bottom: 1px solid #cdcdcd;
+    }
+
+    @media (max-width: 400px){
+        .table-wrapper.comparison .table-comparison .secondary-addto-links{
+            margin-top: 5px;
+        }
+    }
+</style>
+<script>
+    function goBack(){
+      window.history.back()
+    }
+</script>
+

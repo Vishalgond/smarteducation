@@ -1,0 +1,131 @@
+sku,store_view_code,attribute_set_code,product_type,categories,product_websites,name,description,short_description,weight,product_online,tax_class_name,visibility,price,special_price,special_price_from_date,special_price_to_date,url_key,meta_title,meta_keywords,meta_description,base_image,base_image_label,small_image,small_image_label,thumbnail_image,thumbnail_image_label,swatch_image,swatch_image_label,created_at,updated_at,new_from_date,new_to_date,display_product_options_in,map_price,msrp_price,map_enabled,gift_message_available,custom_design,custom_design_from,custom_design_to,custom_layout_update,page_layout,product_options_container,msrp_display_actual_price_type,country_of_manufacture,additional_attributes,qty,out_of_stock_qty,use_config_min_qty,is_qty_decimal,allow_backorders,use_config_backorders,min_cart_qty,use_config_min_sale_qty,max_cart_qty,use_config_max_sale_qty,is_in_stock,notify_on_stock_below,use_config_notify_stock_qty,manage_stock,use_config_manage_stock,use_config_qty_increments,qty_increments,use_config_enable_qty_inc,enable_qty_increments,is_decimal_divided,website_id,related_skus,related_position,crosssell_skus,crosssell_position,upsell_skus,upsell_position,additional_images,additional_image_labels,hide_from_product_page,custom_options,bundle_price_type,bundle_sku_type,bundle_price_view,bundle_weight_type,bundle_values,bundle_shipment_type,associated_skus,downloadable_links,downloadable_samples,configurable_variations,configurable_variation_labels
+1000-MSM2,,Default,configurable,"Default Category/Clothing & Fashion/Pahadi Topi,Default Category/Clothing & Fashion,Default Category/Best Seller,Default Category/Best Seasonal",base,N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody,,"Recognizes a protein of ~140kDa, identified as N-Cadherin (NCAD), also known as CD325. NCAD is a member of the Cadherin superfamily, and consists of five extracellular repeats, a transmembrane domain and a cytoplasmic domain. CD325 deficient mice die at day 10 of gestation and embryos display major heart defects and malformed neural tubes and somites. Consistent with this, CD325 has been implicated in several aspects of cardiac development including the precardiac mesoderm, establishment of left-right symmetry and cardiac looping morphogenesis. Furthermore, CD325 is normally involved in inducing cell cycle arrest and its expression is frequently deregulated in cancer cells.Studies have linked N-cadherin to cancer metastasis by showing the aggressive tumor cells had preferentially turned on N-cadherin as opposed to E- or P-cadherin.",,1,Taxable Goods,"Catalog, Search",,,,,n-cadherin-cadherin-2-cd325-ncad-antibody-1,N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody,N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody,N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody,/t/o/topi.jpg,,/t/o/topi.jpg,,/t/o/topi.jpg,,/t/o/topi.jpg,,"2/4/22, 10:02 PM","4/3/24, 5:17 AM",,,Block after Info Column,,,,Use config,,,,,,,Use config,India,"additional_information=<div class=""product-details"">
+                                    <h3>Additional Information</h3>
+                                    <div class=""details__row"">
+                                        <div class=""details__label"">
+                                            Clone
+                                        </div>
+                                        <div class=""details__data"">
+                                            
+8C11                        
+                                        </div>
+                                    </div>
+                                    <div class=""details__row"">
+                                        <div class=""details__label"">
+                                            Chromosome Location
+                                        </div>
+                                        <div class=""details__data"">
+                                            18q11.2                        
+                                        </div>
+                                    </div>
+                                    <div class=""details__row"">
+                                        <div class=""details__label"">
+                                            Mol. Weight of Antigen
+                                        </div>
+                                        <div class=""details__data"">
+                                            130-140kDa                        
+                                        </div>
+                                    </div>
+                                </div>,application=Flow Cytometry (Flow),check_delivery_enable=Enabled,closure=zippers,custom_details=Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book,Custom_Stock_Color=Red,Custom_Stock_Status=BEST SELLER,database_links=<div class=""product-details"">
+                                    <h3>Database Links</h3>
+                                    <div class=""details__row"">
+                                        <div class=""details__label"">
+                                            Entrez Gene ID
+                                        </div>
+                                        <div class=""details__data"">
+                                            <a href=""http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?db=gene&cmd=Retrieve&dopt=Graphics&list_uids=5443"" target=""_blank"" rel=""noopener"">1000</a>
+                                        </div>
+                                    </div>
+                                    <div class=""details__row"">
+                                        <div class=""details__label"">
+                                            SwissProt
+                                        </div>
+                                        <div class=""details__data"">
+                                            <a href=""http://www.uniprot.org/uniprot/P01189"" target=""_blank"" rel=""noopener"">P19022</a>
+                                        </div>
+                                    </div>
+                                </div>,gst_source=None,gst_source_after_minprice=None,is_featured=No,manufacturer_image=/n/i/nike-logo.png,manufacturer_name=Denim,manufacturer_url=http://staging.hoyeasy.com/,mp_exclude_sitemap=No,note=30 min at RT. Staining of formalin-fixed tissues requires heating tissue sections in 10mM Tris with 1mM EDTA, pH 9.0, for 45 min at 95°C followed by cooling at RT for 20 minutes,product_properties_targets=<div class=""product-details"">
+        <h3>Product Properties & Targets</h3>
+        <div class=""details__row"">
+                  <div class=""details__label"">
+                           Antibody Type
+                   </div>
+                    <div class=""details__data"">
+                              <a href=""https://neobiodev.wpenginepowered.com/antibody-type/primary- 
+                                  antibodies/monoclonals/mouse-monoclonals/"">Mouse Monoclonals</a>      
+                     </div>
+          </div>
+          <div class=""details__row"">
+                  <div class=""details__label"">
+                           Host
+                  </div>
+                  <div class=""details__data"">
+                           <span>Mouse</span> 
+                   </div>
+          </div>
+          <div class=""details__row"">
+                   <div class=""details__label"">
+                              Applications
+                    </div>
+                    <div class=""details__data"">
+                            <a href=""https://neobiodev.wpenginepowered.com/application/flow-cytometry/"" class="""">Flow Cytometry</a>, <a href=""https://neobiodev.wpenginepowered.com/application/immunofluorescence/"" class="""">Immunofluorescence</a>, <a href=""https://neobiodev.wpenginepowered.com/application/immunohistochemistry/"" class="""">Immunohistochemistry</a>, <a href=""https://neobiodev.wpenginepowered.com/application/western-blot/"" class="""">Western Blot</a>                        </div>
+             </div>
+                                    <div class=""details__row"">
+                                        <div class=""details__label"">
+                                            Species Reactivity
+                                        </div>
+                                        <div class=""details__data"">
+                            <a href=""https://neobiodev.wpenginepowered.com/species-reactivity/human/"" class="""">Human</a>, <a href=""https://neobiodev.wpenginepowered.com/species-reactivity/mouse/"" class="""">Mouse</a>                        </div>
+                                    </div>
+                                    <div class=""details__row"">
+                                        <div class=""details__label"">
+                                            Research Areas
+                                        </div>
+                                        <div class=""details__data"">
+                            <a href=""https://neobiodev.wpenginepowered.com/research-area/cardiovascular/"" class="""">Cardiovascular</a>, <a href=""https://neobiodev.wpenginepowered.com/research-area/developmental-biology/"" class="""">Developmental Biology</a>, <a href=""https://neobiodev.wpenginepowered.com/research-area/mesenchymal-stem-cell-differentiation/"" class="""">Mesenchymal Stem Cell Differentiation</a>                        </div>
+                                    </div>
+                                    <div class=""details__row"">
+                                        <div class=""details__label"">
+                                            Isotype / Light Chain
+                                        </div>
+                                        <div class=""details__data"">
+                                            <span>IgG1</span> / 
+                                            <span>Kappa</span>                        
+                                        </div>
+                                    </div>
+                                    <div class=""details__row"">
+                                        <div class=""details__label"">
+                                            Cellular Localization
+                                        </div>
+                                        <div class=""details__data"">
+                                            <span>Cell junction, Cell membrane, Cell surface, Sarcolemma</span>                        
+                                        </div>
+                                    </div>
+                                    <div class=""details__row"">
+                                        <div class=""details__label"">
+                                            Gene Name
+                                        </div>
+                                        <div class=""details__data"">
+                                           <a href=""https://neobiodev.wpenginepowered.com/gene-name/cdh2/"" class="""">CDH2</a>                        
+                                        </div>
+                                    </div>                                    <div class=""details__row"">
+                                        <div class=""details__label"">
+                                            Immunogen
+                                        </div>
+                                        <div class=""details__data"">
+                                            Recombinant human N-cadherin extracellular domain                
+                                        </div>
+                                    </div>
+                                    <div class=""details__row"">
+                                        <div class=""details__label"">
+                                            Alternate Names
+                                        </div>
+                                        <div class=""details__data"">
+                                            Cadherin-2, CDw325, Neural cadherin, CDHN , NCAD                   
+                                        </div>
+                                    </div>
+                                </div>,protocol= Flow Cytometry Protocol,sm_featured=No,stripe_sub_enabled=No,stripe_sub_interval=Months,tested_dillution=
+1-2ug/million cells",0,0,1,0,0,1,1,1,10000,1,1,1,1,1,1,1,1,1,0,0,0,"HE-GP-003,HE-GP-004,HE-GP-005,HE-GP-006,HE-GP-007,HE-GF-12,HE-GS-16,HE-GS-17,HE-GS-21,HE-GP-001,HE-GP-002,HE-GF-11,HE-GF-13,HE-GS-15,HE-GS-18,HE-GS-19,HE-GS-20,HE-GS-22,Coffee and tea,Soft Drink,Kahawa,Pigeon Pea,Pea Lentils,24-WG086-dry-beans,24-WG086-yellow-split,23-red-lentils,HE-20-Bhang,HE-21-haldi,HE-22-chili-powder","1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29",,,,,"/n/i/nike-logo.png,/t/o/topi.jpg",",",/n/i/nike-logo.png,,,,,,,,,,,"sku=1000-MSM2-P0,size=XS|sku=1000-MSM2-P1,size=M|sku=1000-MSM2-P1ABX,size=L",size=Size
+1000-MSM2-P0,,Default,simple,"Default Category/Clothing & Fashion,Default Category/Best Seller,Default Category/Clothing & Fashion/Pahadi Topi,Default Category/Best Seasonal",base,N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM2-P0,,Pahadi topi wearable for farming.,,1,Taxable Goods,Not Visible Individually,229,,,,,N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM2-P0,N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM2-P0,N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM2-P0,/t/o/topi_1__1.jpg,,/t/o/topi_1__1.jpg,,/t/o/topi_1__1.jpg,,/t/o/topi_1__1.jpg,,"7/27/23, 7:22 AM","8/12/23, 6:30 AM",,,Block after Info Column,,,,No,,,,,,,Use config,,"custom_details=Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book,gst_source=None,gst_source_after_minprice=None,manufacturer_name=Denim,manufacturer_url=http://staging.hoyeasy.com/,mp_exclude_sitemap=No,size=XL,sm_featured=No,stripe_sub_enabled=No,stripe_sub_interval=Months",300,0,1,0,0,1,1,1,10000,1,1,1,1,1,1,1,1,1,0,0,0,,,,,,,/t/o/topi_1__1.jpg,,,,,,,,,,,,,,
+1000-MSM2-P1,,Default,simple,"Default Category/Clothing & Fashion,Default Category/Best Seller,Default Category/Clothing & Fashion/Pahadi Topi,Default Category/Best Seasonal",base,N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM2-P1,,Pahadi topi wearable for farming.,,1,Taxable Goods,Not Visible Individually,519,,,,,N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM2-P1,N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM2-P1,N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM2-P1,/t/o/topi_1__2.jpg,,/t/o/topi_1__2.jpg,,/t/o/topi_1__2.jpg,,/t/o/topi_1__2.jpg,,"7/27/23, 7:23 AM","8/12/23, 6:30 AM",,,Block after Info Column,,,,No,,,,,,,Use config,,"custom_details=Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book,gst_source=None,gst_source_after_minprice=None,manufacturer_name=Denim,manufacturer_url=http://staging.hoyeasy.com/,mp_exclude_sitemap=No,size=L,sm_featured=No,stripe_sub_enabled=No,stripe_sub_interval=Months",300,0,1,0,0,1,1,1,10000,1,1,1,1,1,1,1,1,1,0,0,0,,,,,,,/t/o/topi_1__2.jpg,,,,,,,,,,,,,,
+1000-MSM2-P1ABX,,Default,simple,"Default Category/Clothing & Fashion,Default Category/Best Seller,Default Category/Clothing & Fashion/Pahadi Topi,Default Category/Best Seasonal",base,N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM2-P1ABX,,Pahadi topi wearable for farming.,,1,Taxable Goods,Not Visible Individually,519,,,,,N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM2-P1ABX,N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM2-P1ABX,N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM2-P1ABX,/t/o/topi_1__3.jpg,,/t/o/topi_1__3.jpg,,/t/o/topi_1__3.jpg,,/t/o/topi_1__3.jpg,,"7/27/23, 7:23 AM","8/12/23, 6:30 AM",,,Block after Info Column,,,,No,,,,,,,Use config,,"custom_details=Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book,gst_source=None,gst_source_after_minprice=None,manufacturer_name=Denim,manufacturer_url=http://staging.hoyeasy.com/,mp_exclude_sitemap=No,size=M,sm_featured=No,stripe_sub_enabled=No,stripe_sub_interval=Months",300,0,1,0,0,1,1,1,10000,1,1,1,1,1,1,1,1,1,0,0,0,,,,,,,/t/o/topi_1__3.jpg,,,,,,,,,,,,,,

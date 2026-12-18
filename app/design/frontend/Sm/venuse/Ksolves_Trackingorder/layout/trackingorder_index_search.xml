@@ -1,0 +1,52 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Ksolves
+ *
+ * @category  Ksolves
+ * @package   Ksolves_Trackingorder
+ * @author    Ksolves Team
+ * @copyright Copyright (c) Ksolves India Limited (https://www.ksolves.com/)
+ * @license   https://store.ksolves.com/magento-license
+ */
+-->
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" layout="1column" xsi:noNamespaceSchemaLocation="../../../../../../../lib/internal/Magento/Framework/View/Layout/etc/page_configuration.xsd">
+	<head>
+  		<css src="Ksolves_Trackingorder::css/bt.css"/>  
+   		<css src="Ksolves_Trackingorder::css/style.css"/>  
+	</head>
+    <body>
+        <referenceContainer name="content">
+            <block class="Ksolves\Trackingorder\Block\OrderStatus" name="trackingorder_search" template="Ksolves_Trackingorder::ks-track-order-details.phtml">
+                <block class="Ksolves\Trackingorder\Block\OrderStatus" name="ks-order-items" template="Ksolves_Trackingorder::items/ks-order-items.phtml">
+                    <block class="Ksolves\Trackingorder\Block\KsOrderTotals" name="ks_order_totals" template="Magento_Sales::order/total_track.phtml">
+                        <arguments>
+                            <argument name="label_properties" xsi:type="string">colspan="5" class="mark"</argument>
+                            <argument name="value_properties" xsi:type="string">class="amount"</argument>
+                        </arguments>
+                        <block class="Magento\Tax\Block\Sales\Order\Tax" name="tax" template="Magento_Tax::order/tax.phtml"/>
+                    </block>
+                </block>
+                <block class="Ksolves\Trackingorder\Block\OrderStatus" name="ks-invoice-items" template="Ksolves_Trackingorder::items/ks-invoice-items.phtml">
+                    <block class="Magento\Sales\Block\Order\Invoice\Totals" name="ks_invoice_totals" template="Magento_Sales::order/totals.phtml" cacheable="false">
+                        <arguments>
+                            <argument name="label_properties" xsi:type="string">colspan="5" class="mark"</argument>
+                            <argument name="value_properties" xsi:type="string">class="amount"</argument>
+                        </arguments>
+                        <block class="Magento\Tax\Block\Sales\Order\Tax" name="invoice.tax" template="Magento_Tax::order/tax.phtml"/>
+                    </block>
+                </block>
+                <block class="Ksolves\Trackingorder\Block\OrderStatus" name="ks-shipment-items" template="Ksolves_Trackingorder::items/ks-shipment-items.phtml"/>
+                <block class="Ksolves\Trackingorder\Block\OrderStatus" name="ks-creditmemo-items" template="Ksolves_Trackingorder::items/ks-creditmemo-items.phtml">
+                    <block class="Magento\Sales\Block\Order\Creditmemo\Totals" name="ks_creditmemo_totals" template="Magento_Sales::order/total_track.phtml" cacheable="false">
+                        <arguments>
+                            <argument name="label_properties" xsi:type="string">colspan="7" class="mark"</argument>
+                            <argument name="value_properties" xsi:type="string">class="amount"</argument>
+                        </arguments>
+                        <block class="Magento\Tax\Block\Sales\Order\Tax" name="creditmemo.tax" template="Magento_Tax::order/tax.phtml"/>
+                    </block>
+                </block>
+            </block>
+        </referenceContainer>
+    </body>
+</page>

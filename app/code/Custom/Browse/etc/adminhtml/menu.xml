@@ -1,0 +1,6 @@
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Backend:etc/menu.xsd">
+    <menu>
+        <add id="Custom_Browse::browse" title="File Upload Unzip" module="Custom_Browse" sortOrder="100" resource="Custom_Browse::browse"/>
+        <add id="Custom_Browse::upload" title="Upload ZIP" module="Custom_Browse" sortOrder="10" action="custom_browse/index/index" parent="Custom_Browse::browse" resource="Custom_Browse::upload"/>
+    </menu>
+</config>

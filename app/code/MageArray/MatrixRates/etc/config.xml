@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <carriers>
+            <matrixrates>
+                <active>0</active>
+				<title>Matrix Rate</title>
+				<model>MageArray\MatrixRates\Model\Carrier\Matrixrate</model>
+                <sallowspecific>0</sallowspecific>
+                <specificerrmsg>This shipping method is not available. To use this shipping method, please contact us.</specificerrmsg>
+            </matrixrates>
+        </carriers>
+    </default>
+</config>

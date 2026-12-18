@@ -1,0 +1,33 @@
+
+
+
+<?php 
+$order = $block->getOrder();
+?>
+<div class="checkout-success" style="text-align: center; margin:25px 125px;">
+ <?php
+if ($order->getIncrementId()) {  
+	 
+	 if ($block->getCustomerId()){ ?>
+  <p><?= __('Your order number is: %1.', sprintf('<a href="%s" class="order-number"><strong># %s</strong></a>', $block->getViewUrl($order->getIncrementId()), $order->getIncrementId())); ?></p>
+	 <?php }else{ ?>
+	 	 <p><?php echo __('Your order # is: <span>%1</span>.',$order->getIncrementId()) ?></p>
+	<?php  }
+
+ }
+
+ ?>
+</div>
+<div class="dummy-text">
+	<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</p>
+	<img src="<?php echo $block->getBaseUrl() . 'media/wysiwyg/banner/item-4.jpg' ?>" width="1170" height="130" alt="Banner Image" style="margin: 40px 0px;">
+</div>
+<script>
+     require([
+         'Magento_Customer/js/customer-data'
+     ], function (customerData) {
+         var sections = ['cart'];
+         customerData.invalidate(sections);
+         customerData.reload(sections, true);
+     });
+ </script>

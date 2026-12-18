@@ -1,0 +1,197 @@
+<?php
+$objectManager = \Magento\Framework\App\ObjectManager::getInstance();
+$product = $objectManager->get('Magento\Framework\Registry')->registry('current_product');
+$gene = $product->getResource()->getAttribute('gene')->getFrontend()->getValue($product);
+?>
+<div class="related-all text-center mb-5">
+    <a class="button" id="all-view-antibodies" href="https://neobiodev.wpenginepowered.com/gene-name/pomc/">View All <?php echo $gene;?> Antibodies</a>
+</div>
+
+<div class="single-product__tabs">
+    <div class="single-product__content-block">
+        <h3 class="toggle-trigger">Functions</h3>
+        <div class="content-block__text">
+            <ul>
+                <li><?php echo $product->getFunctions();?></li>
+            </ul>
+        </div>
+    </div>
+    <div class="single-product__content-block">
+        <h3 class="toggle-trigger">Key References</h3>
+        <div class="content-block__text">
+            <ul>
+                <li><?php echo $product->getKeyReferences();?></li>
+            </ul>
+        </div>
+    </div>
+    <div class="single-product__content-block">
+        <h3 class="toggle-trigger">PubMed Links</h3>
+        <div class="content-block__text content-block__text--max">
+            <?php echo $product->getPubmedLinks();?>
+        </div>
+    </div>
+    <div class="single-product__content-block">
+        <h3 class="toggle-trigger">Storage &amp; Stability</h3>
+        <div class="content-block__text"><?php echo $product->getStorageStability();?></div>
+    </div>
+    <div class="single-product__content-block">
+        <h3 class="toggle-trigger">Limitations</h3>
+        <div class="content-block__text"><?php echo $product->getLimitations();?></div>
+    </div>
+    <div class="single-product__content-block">
+        <h3 class="toggle-trigger">Supplied as</h3>
+        <div class="content-block__text"><?php echo $product->getSuppliedAs();?></div>
+    </div>
+    <div class="single-product__content-block">
+        <h3 class="toggle-trigger">Warranty</h3>
+        <div class="content-block__text"><?php echo $product->getWarranty();?></div>
+    </div>
+    <div id="reviews" class="woocommerce-Reviews single-product__content-block">
+        <h3 class="toggle-trigger">Reviews</h3>
+        <div class="content-block__text">
+            <div id="comments">
+                <p class="woocommerce-noreviews">There are no reviews yet.</p>
+            </div>
+            <div id="review_form_wrapper">
+                <div id="review_form">
+                    <div id="respond" class="comment-respond">
+                        <span id="reply-title" class="comment-reply-title">Be the first to review “Actin, Muscle Specific (Muscle Cell Marker) Antibody” 
+                            <small> 
+                                <a id="cancel-comment-reply-link" style="display: none;" href="/product/actin-muscle-specific-muscle-cell-marker-3/#respond" rel="nofollow">Cancel reply</a> 
+                            </small> 
+                        </span>
+                        <form id="commentform" class="comment-form" action="https://neobiodev.wpenginepowered.com/wp-comments-post.php?wpe-comment-post=neobiodev" method="post" data-hs-cf-bound="true">
+                            <p class="comment-notes">
+                                <span id="email-notes">Your email address will not be published.</span> 
+                                <span class="required-field-message">Required fields are marked 
+                                    <span class="required">*</span> 
+                                </span>
+                            </p>
+                            <div class="comment-form-rating">
+                                <label for="rating">Your rating&nbsp; 
+                                    <span class="required">*</span> 
+                                </label>
+                                <p class="stars">
+                                    <a class="star-1" href="#">1</a> 
+                                    <a class="star-2" href="#">2</a> 
+                                    <a class="star-3" href="#">3</a> 
+                                    <a class="star-4" href="#">4</a> 
+                                    <a class="star-5" href="#">5</a>
+                                </p>
+                                <select id="rating" style="display: none;" name="rating" required="">
+                                    <option value="">Rate…</option>
+                                    <option value="5">Perfect</option>
+                                    <option value="4">Good</option>
+                                    <option value="3">Average</option>
+                                    <option value="2">Not that bad</option>
+                                    <option value="1">Very poor</option>
+                                </select>
+                            </div>
+                            <p class="comment-form-comment">
+                                <label for="comment">Your review&nbsp; 
+                                    <span class="required">*</span> 
+                                </label> 
+                                <textarea id="comment" cols="45" name="comment" required="" rows="8"></textarea>
+                            </p>
+                            <p class="comment-form-author">
+                                <label for="author">Name&nbsp; 
+                                    <span class="required">*</span> 
+                                </label> 
+                                <input id="author" name="author" required="" size="30" type="text" value="">
+                            </p>
+                            <p class="comment-form-email">
+                                <label for="email">Email&nbsp; 
+                                    <span class="required">*</span> 
+                                </label> 
+                                <input id="email" name="email" required="" size="30" type="email" value="">
+                            </p>
+                            <p class="comment-form-cookies-consent">
+                                <input id="wp-comment-cookies-consent" name="wp-comment-cookies-consent" type="checkbox" value="yes"> 
+                                <label for="wp-comment-cookies-consent">Save my name, email, and website in this browser for the next time I comment.</label>
+                            </p>
+                            <p class="form-submit">
+                                <input class="submit" type="submit" value="Submit"> 
+                                <input id="comment_post_ID" name="comment_post_ID" type="hidden" value="125945"> 
+                                <input id="comment_parent" name="comment_parent" type="hidden" value="0">
+                            </p>
+                            <p style="display: none;">
+                                <input id="akismet_comment_nonce" name="akismet_comment_nonce" type="hidden" value="00d6cbf22f">
+                            </p>
+                            <p class="akismet-fields-container" style="display: none !important;" data-prefix="ak_">
+                                <label>Δ 
+                                    <textarea cols="45" maxlength="100" name="ak_hp_textarea" rows="8"></textarea> 
+                                </label> 
+                                <input id="ak_js_1" name="ak_js" type="hidden" value="1712141724976">
+                            </p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script rel="type/javascript">
+    require(['jquery'], function($) {
+        $(document).ready(function() {
+            $('.toggle-trigger').click(function() {
+                $(this).toggleClass('open').next('.content-block__text').toggleClass('show');
+            });
+        });
+    });
+</script>
+<style>
+    .show{
+        display: block !important;
+    }
+    .single-product__tabs {
+    display: flex;
+    width: 100%;
+    flex-wrap: wrap;
+    margin-top: 50px;
+    margin-bottom: 80px;
+}
+.single-product__content-block {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.single-product__content-block h3 {
+    width: 100%;
+    padding: 15px 30px;
+    margin: 0;
+    font-size: 22px;
+    color: black;
+    background:white;
+    border-radius: 4px;
+    border: 1px solid gray;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+}
+.single-product__content-block h3:after {
+    content: "";
+    width: 20px;
+    height: 20px;
+    display: block;
+    background: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NDggNTEyIj48IS0tISBGb250IEF3ZXNvbWUgUHJvIDYuNC4yIGJ5IEBmb250YXdlc29tZSAtIGh0dHBzOi8vZm9udGF3ZXNvbWUuY29tIExpY2Vuc2UgLSBodHRwczovL2ZvbnRhd2Vzb21lLmNvbS9saWNlbnNlIChDb21tZXJjaWFsIExpY2Vuc2UpIENvcHlyaWdodCAyMDIzIEZvbnRpY29ucywgSW5jLiAtLT48cGF0aCBkPSJNMjAxLjQgMzQyLjZjMTIuNSAxMi41IDMyLjggMTIuNSA0NS4zIDBsMTYwLTE2MGMxMi41LTEyLjUgMTIuNS0zMi44IDAtNDUuM3MtMzIuOC0xMi41LTQ1LjMgMEwyMjQgMjc0LjcgODYuNiAxMzcuNGMtMTIuNS0xMi41LTMyLjgtMTIuNS00NS4zIDBzLTEyLjUgMzIuOCAwIDQ1LjNsMTYwIDE2MHoiLz48L3N2Zz4=) no-repeat;
+}
+.single-product__content-block .content-block__text {
+    display: none;
+    border: 1px solid gray;
+    border-top: 1px solid white;
+    border-radius: 0 0 4px 4px;
+    margin-top: -1px;
+    padding: 0 30px 20px;
+}
+.single-product__content-block .content-block__text.content-block__text--max {
+    max-height: 400px;
+    overflow-y: auto;
+}
+.single-product__content-block .link-table {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+</style>

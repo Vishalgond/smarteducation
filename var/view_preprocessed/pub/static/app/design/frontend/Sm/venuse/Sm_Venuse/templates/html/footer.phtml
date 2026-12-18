@@ -1,0 +1,1 @@
+<?php /** * Copyright © 2016 Magento. All rights reserved. * See COPYING.txt for license details. */ /** * @var \Magento\Theme\Block\Html\Header $block */ $_config = $this->helper('Sm\Venuse\Helper\Data'); $footerStyle = $_config->getThemeLayout('footer_style'); include($block->getTemplateFile("Sm_Venuse::html/footer-style/" . $footerStyle . ".phtml")); ?>

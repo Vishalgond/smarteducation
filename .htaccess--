@@ -1,0 +1,29 @@
+#Protect Directory
+RewriteEngine On
+
+AuthName "Dialog prompt"
+AuthType Basic
+AuthUserFile /home/hoyeasy.com/.htpasswd
+require valid-user
+
+RewriteCond %{REQUEST_URI} !^/pub/
+RewriteCond %{REQUEST_URI} !^/setup/
+RewriteCond %{REQUEST_URI} !^/update/
+RewriteCond %{REQUEST_URI} !^/dev/
+RewriteRule .* /pub/$0 [L]
+DirectoryIndex index.php
+
+#Redirect /index.php https://31.220.62.55/
+#Redirect 301 / https://31.220.62.55/
+
+<IfModule Litespeed> 
+    RewriteEngine On
+    RewriteRule .* - [E=noabort:1, E=noconntimeout:1]
+</IfModule>
+
+RewriteEngine On
+RewriteBase /wp/
+RewriteRule ^index\.php$ - [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /wp/index.php [L]

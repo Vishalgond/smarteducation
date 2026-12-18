@@ -1,0 +1,107 @@
+<?php
+/**
+ * Copyright © Magento, Inc. All rights reserved.
+ * See COPYING.txt for license details.
+ */
+
+use Magento\Framework\Escaper;
+use Magento\Framework\View\Helper\SecureHtmlRenderer;
+use Magento\Review\Block\Product\View\ListView;
+
+/**
+ * @var ListView $block
+ * @var SecureHtmlRenderer $secureRenderer
+ * @var Escaper $escaper
+ */
+
+$_items = $block->getReviewsCollection()->getItems();
+$format = $block->getDateFormat() ?: \IntlDateFormatter::SHORT;
+?>
+<?php if (count($_items)): ?>
+    <div class="block review-list" id="customer-reviews">
+        <?php if (!$block->getHideTitle()): ?>
+            <div class="block-title">
+                <strong><?= $escaper->escapeHtml(__('Customer Reviews')) ?></strong>
+            </div>
+        <?php endif ?>
+        <div class="block-content">
+            <div class="toolbar review-toolbar">
+                <?= $block->getChildHtml('toolbar') ?>
+            </div>
+            <ol class="items review-items">
+                <?php foreach ($_items as $_review): ?>
+                    <li class="item review-item" itemscope itemprop="review" itemtype="http://schema.org/Review" style="padding:10px 0px;">
+                        <?php if (count($_review->getRatingVotes())): ?>
+                            <div class="review-ratings" style="margin-bottom:unset;">
+                                <?php foreach ($_review->getRatingVotes() as $_vote): ?>
+                                    <div class="rating-summary item"
+                                         itemprop="reviewRating" itemscope itemtype="http://schema.org/Rating">
+                                         <p class="review-author">
+                                            <span class="review-details-label fa fa-user" style="border: 1px solid lightgray;border-radius: 35px;padding: 8px 10px;font-size: 20px;color: #f5f5f5;background: lightgray;">
+                                            </span>
+                                            <strong class="review-details-value" itemprop="author" style="padding-left:6px;font-size:16px;">
+                                                <?= $escaper->escapeHtml(ucFirst($_review->getNickname())) ?>
+                                            </strong>
+                                        </p><br/>
+                                        <!-- <span class="label rating-label">
+                                            <span><?= $escaper->escapeHtml($_vote->getRatingCode()) ?></span>
+                                        </span> -->
+                                        <div class="rating-result"
+                                             id="review_<?= /* @noEscape */ $_review->getReviewId()
+                                                . '_vote_'
+                                                . $_vote->getVoteId() ?>"
+                                             title="<?= $escaper->escapeHtmlAttr($_vote->getPercent()) ?>%">
+                                            <meta itemprop="worstRating" content="1"/>
+                                            <meta itemprop="bestRating" content="100"/>
+                                            <span>
+                                                <span itemprop="ratingValue">
+                                                    <?= $escaper->escapeHtml($_vote->getPercent()) ?>%
+                                                </span>
+                                            </span>
+                                        </div>
+                                        <div class="review-title" itemprop="name" style="font-size:1.7rem;font-weight:700;margin:unset;margin-bottom:0.5rem;">
+                                            <?= $escaper->escapeHtml($_review->getTitle()) ?>
+                                        </div>
+                                        <p class="review-date" style="margin:unset;">
+                                            <span class="review-details-label">
+                                                <?= $escaper->escapeHtml(__('Reviewed on')) ?>
+                                            </span>
+                                            <time class="review-details-value" itemprop="datePublished"
+                                                datetime="<?= $escaper->escapeHtmlAttr($block->formatDate(
+                                                    $_review->getCreatedAt(),
+                                                    $format
+                                                )) ?>">
+                                                <?= $escaper->escapeHtml(
+                                                    $block->formatDate(
+                                                        $_review->getCreatedAt(),
+                                                        $format
+                                                    )
+                                                ) ?>
+                                            </time>
+                                        </p>
+                                        <?= /* @noEscape */ $secureRenderer->renderStyleAsTag(
+                                            'width:' . $_vote->getPercent() . '%',
+                                            'div#review_' . $_review->getReviewId()
+                                            . '_vote_' . $_vote->getVoteId() . ' span'
+                                        ) ?>
+                                    </div>
+                                <?php endforeach; ?>
+                            </div>
+                        <?php endif; ?>
+                        <div class="review-content-container">
+                            <div class="review-content" itemprop="description">
+                                <?= /* @noEscape */ nl2br($escaper->escapeHtml($_review->getDetail())) ?>
+                            </div>
+                            <div class="review-details">
+                                
+                            </div>
+                        </div>
+                    </li>
+                <?php endforeach; ?>
+            </ol>
+            <div class="toolbar review-toolbar">
+                <?= $block->getChildHtml('toolbar') ?>
+            </div>
+        </div>
+    </div>
+<?php endif; ?>

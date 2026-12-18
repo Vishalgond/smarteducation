@@ -1,0 +1,576 @@
+<?php
+/**------------------------------------------------------------------------
+ * SM Search Box - Version 2.0.0
+ * Copyright (c) 2015 YouTech Company. All Rights Reserved.
+ * @license - Copyrighted Commercial Software
+ * Author: YouTech Company
+ * Websites: http://www.magentech.com
+ * -------------------------------------------------------------------------*/
+
+if (!$this->_getConfig('isenabled', 1)) return;
+
+/** @var $block \Magento\Framework\View\Element\Template */
+/** @var $helper \Sm\SearchBox\Helper\Data */
+/** @var $helperSearch \Magento\Search\Helper\Data */
+$newBlock = $block->getLayout()->getBlock('search-auto-complete-wrapper');
+$helperSearch = $this->helper('Magento\Search\Helper\Data');
+$helper       = $this->helper('Sm\SearchBox\Helper\Data');
+$tag_id       = 'sm_searchbox' . rand() . time();
+$cat_list     = $this->getCategories();
+
+$limit_popular = $this->_getConfig('limit_popular');
+
+
+?>
+
+<div id="<?php echo $tag_id; ?>" class="block block-search search-pro">
+    <div class="block block-content">
+        <form class="form minisearch sparsh-minisearch" id="searchbox_mini_form" action="<?php /* @escapeNotVerified */
+        echo $helperSearch->getResultUrl() ?>" method="get">
+            <div class="field search">
+                <div class="control">   
+                    <input id="searchbox"
+                           data-mage-init='{"quickSearch":{
+									"formSelector":"#searchbox_mini_form",
+									"url":"<?php /* @escapeNotVerified */
+                           echo $block->getUrl('search/ajax/suggest'); ?>",
+									"destinationSelector":"#searchbox_autocomplete"}
+							   }'
+                           type="text"
+                           name="<?php /* @escapeNotVerified */
+                           echo $helperSearch->getQueryParamName() ?>"
+                           value="<?php if(isset($_GET['q'])){echo $_GET['q'];} else{echo '';} ?>"
+                           onkeyup="inputFunc()"
+                           placeholder="<?php echo __('search gene, clone or catalog number') ?>"
+                           class="input-text input-searchbox"
+                           maxlength="<?php /* @escapeNotVerified */
+                           echo $helperSearch->getMaxQueryLength(); ?>"
+                           role="combobox"
+                           aria-haspopup="false"
+                           aria-expanded="true"
+                           aria-autocomplete="both"
+                           autocomplete="off"
+                            />
+                           <span class="clear btn" id="clear" onclick="clearfunc();">&times;</span>
+                    <!-- <div id="searchbox_autocomplete" class="search-autocomplete"></div> -->
+                    <div id="search-auto-complete" class="sparsh-search-auto-complete" style="display:none">
+                        <div class="product-data" style="display:none">
+                            <div class="sparsh-search-auto-complete-category" style="display:none">
+                                <div class="title">
+                                    <?php echo __('Categories') ?>
+                                </div>
+                                <ul id="sparsh-search-auto-complete-category" role="listbox">
+
+                                </ul>
+                            </div>
+                            <div class="sparsh-search-auto-complete-product" style="display:none">
+                                <div class="title">
+                                    <?php echo __('Products') ?>
+                                    <a class="sparsh-search-auto-complete-product-see-all">
+                                        <?php echo __('See All') ?>
+                                        <span class="sparsh-search-auto-complete-product-see-all-size"></span>
+                                    </a>
+                                </div>
+                                <ul id="sparsh-search-auto-complete-product" role="listbox">
+
+                                </ul>
+                            </div>
+                            <div class="sparsh-search-auto-complete-cms-pages" style="display:none">
+                                <div class="title">
+                                    <?php echo __('CMS Pages') ?>
+                                </div>
+                                <ul id="sparsh-search-auto-complete-cms-pages" role="listbox">
+
+                                </ul>
+                            </div>
+                            <div class="sparsh-search-auto-complete-suggest" style="display:none">
+                                <div class="title"><?php echo __('Popular Suggestions') ?></div>
+                                <ul id="sparsh-search-auto-complete-suggest" role="listbox">
+
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="no-result" style="display: none;"><?php echo $block->escapeHtml($newBlock->getSearchNoResultFoundText()) ?></div>
+                    </div>
+                    <?php echo $block->getChildHtml() ?>
+
+                </div>
+            </div>
+            <div class="actions">
+                <button type="submit" title="<?php echo $block->escapeHtml(__('Search')) ?>" class="btn-searchbox" id="btn-search">
+						<span><?php /* @escapeNotVerified */
+                            echo __('Search'); ?></span>
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+<script>
+    require(
+        [
+            'jquery',
+            'uiComponent'
+        ],
+        function(
+            $,
+            Component
+        ) {
+
+            if ($(window).width() < 768) {
+                $("#searchbox_mini_form .search .label").click(function(){
+                  $("#searchbox").toggle();
+                });
+            }
+
+            $("#searchbox_mini_form .control").append('<div class="icon-container <?php if ($newBlock->getTheme() == 'Sm/venuse') {?>blank-theme-loader<?php } ?>" style="display:none;"><i class="loader"></i></div>');
+
+            var minCharacters = "<?php echo $block->escapeHtml($newBlock->getSearchMinCharactersAutoComplete()) ?>";
+
+            var timeLapse = "<?php echo $newBlock->getSearchDelayAutoComplete() ? $block->escapeHtml($newBlock->getSearchDelayAutoComplete()) : 0 ?>";
+
+            $("#searchbox_mini_form").unbind('input');
+
+            var timer = null;
+            $("#searchbox").keyup(function(){
+                    clearTimeout(timer);
+                    if($("#searchbox").val().length >= minCharacters){
+                        $("#searchbox_mini_form .icon-container").show();
+                    }else{
+                        $("#search_mini_form .icon-container").hide();
+                        $("#search-auto-complete").hide();
+                    }
+                    timer = setTimeout(doneTyping, timeLapse)
+            });
+
+            $("#searchbox").focus(function(){
+                console.log($("#searchbox").val().length )
+                clearTimeout(timer);
+                if($("#searchbox").val().length >= minCharacters){
+                    $("#search-auto-complete").show();
+                    $("#searchbox_mini_form .icon-container").show();
+                }else{
+                    $("#search_mini_form .icon-container").hide();
+                    $("#search-auto-complete").hide();
+                }
+                timer = setTimeout(doneTyping, timeLapse)
+            });
+
+            function doneTyping () {
+                if($("#searchbox").val().length < minCharacters){
+                    $("#search-auto-complete").hide();
+                    return false;
+                }
+
+                if($("#searchbox").val().length >= minCharacters){
+                    $.ajax({
+                        url: "<?php echo $block->escapeUrl($block->getSearchPageUrl()) ?>",
+                        data: {q: $("#searchbox").val()},
+                        dataType: "json",
+                        type: 'GET',
+                        success: function (response) {
+                            if(typeof response.result != 'undefined' && response.result.length > 0){
+                                SparshSearchAutoCompleteParseData(response.result);
+                            }else{
+                                $("#searchbox_mini_form .icon-container").hide();
+                            }
+                        }
+                    });
+                    return false;
+                }else{
+                    $("#search-auto-complete").hide();
+                }
+            }
+
+            $(document).on("focusout","#searchbox",function(){
+                if(!jQuery("#search-auto-complete").is(":hover")){
+                    $("#search-auto-complete").hide();
+                }
+            });
+
+            $(document).on("click",".autocompleteAddToCart",function(){
+                $(this).html('<span>Processing...</span>');
+                $.ajax({
+                    url: $(this).attr('data-form-url'),
+                    data: {product: $(this).attr('data-product-id'), uenc: $(this).attr('data-url-encoded'), form_key: $(this).attr('data-form-key')},
+                    dataType: "json",
+                    type: 'post',
+                    success: function (response) {
+                        $(this).html('<span>Add to Cart</span>');
+                        $("#search-auto-complete").hide();
+                        if(typeof response.backUrl != 'undefined'){
+                            window.location.href = response.backUrl;
+                        }
+                    }
+                });
+                return false;
+            });
+
+            function SparshSearchAutoCompleteParseData(result) {
+                var suggestCount = 0;
+                var productCount = 0;
+                var categoryCount = 0;
+                var cmsCount = 0;
+
+                var htmlSuggest = '';
+                var htmlProduct = '';
+                var htmlCategory = '';
+                var htmlCms = '';
+
+                $("#sparsh-search-auto-complete-suggest").html('');
+                $("#sparsh-search-auto-complete-product").html('');
+                $("#sparsh-search-auto-complete-category").html('');
+                $("#sparsh-search-auto-complete-cms-pages").html('');
+
+                $(".sparsh-search-auto-complete-suggest").hide();
+                $(".sparsh-search-auto-complete-product").hide();
+                $(".sparsh-search-auto-complete-category").hide();
+                $(".sparsh-search-auto-complete-cms-pages").hide();
+
+                result.forEach(function(res){
+                    if(res.code == 'suggest'){
+                        suggestCount = suggestCount + res.data.length;
+                        if(res.data.length > 0){
+                            res.data.forEach(function(suggestRes){
+                                htmlSuggest += '<li>';
+                                htmlSuggest += '<a href="'+suggestRes.url+'" title="'+suggestRes.title+'">';
+                                if(suggestRes.title.toLowerCase().indexOf($("#searchbox").val().toLowerCase()) != -1){
+                                    var res = suggestRes.title.replace(eval("/"+$("#searchbox").val()+"/i"), '<strong>'+$("#searchbox").val()+'</strong>');
+                                    htmlSuggest += res+ '(<span>'+suggestRes.num_results+'</span>)';
+                                }else{
+                                    htmlSuggest += '<span>'+suggestRes.title+'</span> (<span>'+suggestRes.num_results+'</span>)';
+                                }
+
+                                htmlSuggest += '</a>';
+                                htmlSuggest += '</li>';
+                            });
+                            $("#sparsh-search-auto-complete-suggest").append(htmlSuggest);
+                        }else{
+                            htmlSuggest += '<li>';
+                            htmlSuggest += '<span><?php echo $block->escapeHtml($newBlock->getSearchNoResultFoundText()) ?></span>';
+                            htmlSuggest += '</li>';
+                            $("#sparsh-search-auto-complete-suggest").append(htmlSuggest);
+                        }
+                        $(".sparsh-search-auto-complete-suggest").show();
+                    }
+                    if(res.code == 'category'){
+                        categoryCount = categoryCount + res.size;
+                        if(res.size > 0){
+                            Object.values(res.data).forEach(function(categoryRes){
+                                htmlCategory += '<li>';
+                                if(typeof categoryRes.parent_name != 'undefined' && categoryRes.parent_name != ''){
+                                    htmlCategory += '<span class="parent_name">'+categoryRes.parent_name+' > </span>';
+                                }
+                                htmlCategory += '<a href="'+categoryRes.path+'" title="'+categoryRes.name+'">';
+                                if(categoryRes.name.toLowerCase().indexOf($("#searchbox").val().toLowerCase()) != -1){
+                                    var res = categoryRes.name.replace(eval("/"+$("#searchbox").val()+"/i"), '<strong>'+$("#searchbox").val()+'</strong>');
+                                    htmlCategory += res;
+                                }else{
+                                    htmlCategory += '<span>'+categoryRes.name+'</span>';
+                                }
+                                htmlCategory += '</a>';
+                                htmlCategory += '</li>';
+                            });
+                            $("#sparsh-search-auto-complete-category").append(htmlCategory);
+                        }else{
+                            htmlCategory += '<li>';
+                            htmlCategory += '<span><?php echo $block->escapeHtml($newBlock->getSearchNoResultFoundText()) ?></span>';
+                            htmlCategory += '</li>';
+                            $("#sparsh-search-auto-complete-category").append(htmlCategory);
+                        }
+                        $(".sparsh-search-auto-complete-category").show();
+                    }
+                    if(res.code == 'cms'){
+                        cmsCount = cmsCount + res.size;
+                        if(res.size > 0){
+                            Object.values(res.data).forEach(function(cmsRes){
+                                htmlCms += '<li>';
+                                htmlCms += '<a href="'+cmsRes.url+'" title="'+cmsRes.title+'">';
+                                if(cmsRes.title.toLowerCase().indexOf($("#searchbox").val().toLowerCase()) != -1){
+                                    var res = cmsRes.title.replace(eval("/"+$("#searchbox").val()+"/i"), '<strong>'+$("#searchbox").val()+'</strong>');
+                                    htmlCms += res;
+                                }else{
+                                    htmlCms += '<span>'+cmsRes.title+'</span>';
+                                }
+                                htmlCms += '</a>';
+                                htmlCms += '</li>';
+                            });
+                            $("#sparsh-search-auto-complete-cms-pages").append(htmlCms);
+                        }else{
+                            htmlCms += '<li>';
+                            htmlCms += '<span><?php echo $block->escapeHtml($newBlock->getSearchNoResultFoundText()) ?></span>';
+                            htmlCms += '</li>';
+                            $("#sparsh-search-auto-complete-cms-pages").append(htmlCms);
+                        }
+                        $(".sparsh-search-auto-complete-cms-pages").show();
+                    }
+                    if(res.code == 'product'){
+                        productCount = productCount + res.data.length;
+                        if(res.data.length > 0){
+                            $(".sparsh-search-auto-complete-product-see-all").attr("href",res.url);
+                            $(".sparsh-search-auto-complete-product-see-all-size").text(res.size);
+                            $(".sparsh-search-auto-complete-product-see-all").show();
+                            res.data.forEach(function(productRes){
+                                htmlProduct += '<li><a href="'+productRes.url+'">';
+                                if(productRes.image){
+                                    htmlProduct += '<div class="qs-option-image">';
+                                    // htmlProduct += '<a href="'+productRes.url+'" title="'+productRes.name+'">';
+                                    htmlProduct += '<img src="'+productRes.image+'" title="'+productRes.name+'" />';
+                                    // htmlProduct += '</a>';
+                                    htmlProduct += '</div>';
+                                }
+                                htmlProduct += '<div class="qs-option-info">';
+                                if(productRes.name){
+                                    htmlProduct += '<div class="qs-option-title">';
+                                    if(productRes.name.toLowerCase().indexOf($("#searchbox").val().toLowerCase()) != -1){
+                                        var res = productRes.name.replace(eval("/"+$("#searchbox").val()+"/i"), '<strong>'+$("#searchbox").val()+'</strong>');
+                                        htmlProduct += '<span title="'+productRes.name+'">'+res+'</span>';
+                                    }else{
+                                        htmlProduct += '<span title="'+productRes.name+'">'+productRes.name+'</span>';
+                                    }
+                                    htmlProduct += '</div>';
+                                }
+                                htmlProduct += '<div class="sku-brand" style="display:flex">';
+                                if(productRes.manufacturer_name){
+                                    htmlProduct += '<span class="qs-option-sku">Brand : '+productRes.manufacturer_name+' |</span>';
+                                }
+                                
+                                if(productRes.sku){
+                                    if(productRes.sku.toLowerCase().indexOf($("#searchbox").val().toLowerCase()) != -1){
+                                        var res = productRes.sku.replace(eval("/"+$("#searchbox").val()+"/i"), '<strong>'+$("#searchbox").val()+'</strong>');
+                                        htmlProduct += '<span class="qs-option-sku">SKU: '+res+'</span>';
+                                    }else{
+                                        htmlProduct += '<span class="qs-option-sku">SKU: '+productRes.sku+'</span>';
+                                    }
+                                }
+                                htmlProduct += '</div>';
+                                if(productRes.reviews_rating){
+                                    htmlProduct += '<div class="qs-option-reviews">'+productRes.reviews_rating+'</div>';
+                                }
+                                if(productRes.short_description){
+                                    if(productRes.short_description.toLowerCase().indexOf($("#searchbox").val().toLowerCase()) != -1){
+                                        var res = productRes.short_description.replace(eval("/"+$("#searchbox").val()+"/i"), '<strong>'+$("#searchbox").val()+'</strong>');
+                                        htmlProduct += '<div class="qs-option-shortdescription">'+res+'</div>';
+                                    }else{
+                                        htmlProduct += '<div class="qs-option-shortdescription">'+productRes.short_description+'</div>';
+                                    }
+                                }
+                                if(productRes.description){
+                                    if(productRes.description.toLowerCase().indexOf($("#searchbox").val().toLowerCase()) != -1){
+                                        var res = productRes.description.replace(eval("/"+$("#searchbox").val()+"/i"), '<strong>'+$("#searchbox").val()+'</strong>');
+                                        htmlProduct += '<div class="qs-option-description">'+res+'</div>';
+                                    }else{
+                                        htmlProduct += '<div class="qs-option-description">'+productRes.description+'</div>';
+                                    }
+                                }
+                                if(productRes.price){
+                                    htmlProduct += '<div class="qs-option-price">'+productRes.price+'</div>';
+                                }
+
+                                if(productRes.add_to_cart){
+                                    htmlProduct += '<div class="qs-option-addtocart">';
+                                    htmlProduct += '<button type="button" title="Add to Cart" data-product-id="'+productRes.add_to_cart.productId+'" data-url-encoded="'+productRes.add_to_cart.urlEncoded+'" data-form-key="'+productRes.add_to_cart.formKey+'" data-form-url="'+productRes.add_to_cart.formUrl+'" class="action tocart primary autocompleteAddToCart">';
+                                    htmlProduct += '<span>Add to Cart</span>';
+                                    htmlProduct += '</button>';
+                                    htmlProduct += '</div>';
+                                }
+                                htmlProduct += '</div>';
+                                htmlProduct += '</a></li>';
+                            });
+                            $("#sparsh-search-auto-complete-product").append(htmlProduct);
+                        }else{
+                            $(".sparsh-search-auto-complete-product-see-all").hide();
+                            htmlProduct += '<li>';
+                            htmlProduct += '<span><?php echo $block->escapeHtml($newBlock->getSearchNoResultFoundText()) ?></span>';
+                            htmlProduct += '</li>';
+                            $("#sparsh-search-auto-complete-product").append(htmlProduct);
+                        }
+                        $(".sparsh-search-auto-complete-product").show();
+                    }
+                });
+                var sum = suggestCount + productCount + categoryCount + cmsCount;
+                if (sum > 0)
+                {
+                    $(".product-data").show();
+                    // $(".no-result").hide();
+
+                }else{
+                    // $(".no-result").show();
+                    $(".product-data").hide();
+                }
+
+                $("#searchbox_mini_form .icon-container").hide();
+                $("#search-auto-complete").show();
+            }
+
+        }
+    );
+
+    // function loadFromLocalSorage(queryText) {
+    //     if (!this.localStorage) {
+    //         return;
+    //     }
+
+    //     var hash = this._hash(queryText);
+    //     var data = this.localStorage.getItem(hash);
+
+    //     if (!data) {
+    //         return false;
+    //     }
+
+    //     return JSON.parse(data);
+    // }
+
+    // function saveToLocalSorage(data, queryText) {
+    //     if (!this.localStorage) {
+    //         return;
+    //     }
+
+    //     var hash = this._hash(queryText);
+
+    //     this.localStorage.removeItem(hash);
+    //     this.localStorage.setItem(hash, JSON.stringify(data));
+    // }
+
+    // function _hash(object) {
+    //     var string = JSON.stringify(object) + "";
+
+    //     var hash = 0, i, chr, len;
+    //     if (string.length == 0) {
+    //         return hash;
+    //     }
+    //     for (i = 0, len = string.length; i < len; i++) {
+    //         chr = string.charCodeAt(i);
+    //         hash = ((hash << 5) - hash) + chr;
+    //         hash |= 0;
+    //     }
+    //     return 'searchautocomplete_h' + hash;
+    // }
+</script>
+<style type="text/css">
+    .clear{
+        position: absolute;
+        top: 8px;
+        right: 8px;
+        font-size: 18px;
+        font-weight: bold;
+        border-radius: 100%;
+        padding: 1px 10px;
+        /* background: #f7f7f7; */
+        display: none;
+        color:mediumblue;
+    }
+    .clear:hover{
+        /* background: #a0eaf1; */
+    }
+
+    .lvl1 {
+        background-color: #f7f7f7;
+        color:black;
+        font-size: 15px;
+    }
+    .lvl1:hover {
+        background-color: #a0eaf1;
+        color: black;
+    }
+    .sparsh-search-auto-complete ul li .qs-option-info .qs-option-sku{
+        width:unset;
+    }
+
+    .sparsh-search-auto-complete{
+        border:unset;
+    }
+    .block-search.search-pro .form.minisearch .field.search .input-text{
+        border-left: unset;
+        margin-left:unset;
+        min-width:370px;
+        background:#b6b6b6;
+    }
+    .block-search .form.minisearch .field.search{
+        border-radius:unset;
+    }
+    .block-search .form.minisearch .actions button{
+        border-radius:unset;
+        background-color: #b6b6b6 !important;
+        color: grey !important;
+        width:50px;
+        height:46px;
+    }
+    .block-search .form.minisearch .field.search{
+        border:none;
+    }
+    .customer-care .block-search{
+        width:unset !important;
+        padding-right:unset !important;
+    }
+</style>
+<script type="text/javascript">
+    function inputFunc(){
+        if(document.getElementById('searchbox').value.length > 0){
+            document.getElementById('clear').style.display='block';
+        }else{
+            document.getElementById('clear').style.display='none';
+        }
+    }
+    function clearfunc(){
+        document.getElementById('searchbox').value='';
+        document.getElementById('clear').style.display='none'
+        // document.getElementById('searchbox_autocomplete').style.display='none'
+    }
+
+    document.onclick = function () {
+        // document.getElementById('searchbox_autocomplete').style.display='none'
+        document.getElementById('search_autocomplete_mobile').style.display='none'
+    };
+
+    if(document.getElementById('searchbox').value.length > 0){
+        document.getElementById('clear').style.display='block';
+    }
+
+</script>
+<script>
+    function hoverFunction() {
+        searchItem =  document.getElementsByClassName("lvl1")
+        for (let i = 0; i < searchItem.length; i++) {
+            searchItem[i].style.display = "block";
+            }  
+            document.getElementById("searching").style.background="#a0eaf1";           
+
+    }
+    function hideItems(){
+        searchItem =  document.getElementsByClassName("lvl1")
+        for (let i = 0; i < searchItem.length; i++) {
+            searchItem[i].style.display = "none";
+            } 
+            document.getElementById("searching").style.background="#f7f7f7";
+    }
+    function setSelectVal(val,txt){
+              
+        document.getElementById('search-select-box').value=val
+        if(txt == 'Sale'){
+            document.getElementById('select-text').innerHTML =txt+"<span style='margin-left:102px;'>&#9660;</span>"
+        }else if(txt == 'Whats New'){
+            document.getElementById('select-text').innerHTML =txt+"<span style='margin-left:55px;'>&#9660;</span>"
+        }else if(txt == 'Local Books'){
+            document.getElementById('select-text').innerHTML =txt+"<span style='margin-left:52px;'>&#9660;</span>"
+        }else if(txt == 'Groceries'){
+            document.getElementById('select-text').innerHTML =txt+"<span style='margin-left:66px;'>&#9660;</span>"
+        }else if(txt == 'Traditional Toys'){
+            document.getElementById('select-text').innerHTML =txt+"<span style='margin-left:25px;'>&#9660;</span>"
+        }else if(txt == 'Clothing & Fashion' || txt == 'Ayurvedic Jadi Buti'){
+            document.getElementById('select-text').innerHTML =txt+"<span style='margin-left:7px;'>&#9660;</span>"
+        }else if(txt == 'Home Decor'){
+            document.getElementById('select-text').innerHTML =txt+"<span style='margin-left:47px;'>&#9660;</span>"
+        }else if(txt == 'Utensils'){
+            document.getElementById('select-text').innerHTML =txt+"<span style='margin-left:76px;'>&#9660;</span>"
+        }else if(txt == 'Best Seller'){
+            document.getElementById('select-text').innerHTML =txt+"<span style='margin-left:60px;'>&#9660;</span>"
+        }else{
+        document.getElementById('select-text').innerHTML =txt+"<span style='margin-left:40px;'>&#9660;</span>"
+        }
+        
+        searchItem =  document.getElementsByClassName("lvl1")
+        for (let i = 0; i < searchItem.length; i++) {
+            searchItem[i].style.display = "none";
+            } 
+    }
+                            </script>    

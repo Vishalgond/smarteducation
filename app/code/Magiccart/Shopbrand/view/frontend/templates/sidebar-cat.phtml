@@ -1,0 +1,93 @@
+<?php 
+
+$brands = $this->getBrands();
+$filterBrand = $this->getFilterBrand();
+$helper = $this->_helper;
+$keyword = $this->getRequest()->getParam('keyword');
+?>
+<div class="block filter brand-search-sidebar" id="layerednav-filter-block-brand" data-mage-init='{"collapsible":{"openedState": "active", "collapsible": true, "active": false, "collateral": { "openedState": "filter-active", "element": "body" } }}'> 
+    <div class="block-title filter-title">
+        <strong data-role="title" role="tab" aria-selected="true" aria-expanded="true" tabindex="0"><?= $block->escapeHtml(__('Shop By Brand')) ?></strong> 
+    </div> 
+    <div class="block-content filter-content sidebar-shop sidebar-left"> 
+    <strong role="heading" aria-level="2" class="block-subtitle filter-subtitle"><?= $block->escapeHtml(__('Shop Brand Options')) ?></strong> 
+        <div class="filter-options widget widget-filter" id="narrow-by-list-brand" data-role="content" data-mage-init='{"accordion":{"openedState": "active", "active": false, "collapsible": true, "multipleCollapsible": true}}'> 
+            <div data-role="collapsible" class="filter-options-item" > 
+                <div data-role="title" class="filter-options-title"><?= $block->escapeHtml(__('Search brand')) ?></div>
+                <div data-role="content" class="filter-options-content">
+                    <div class="block block-search" id="search-block-sidebar-brand" style="padding-bottom:10px;">
+                        <form class="form minisearch form-search form-search-sidebar-brand" action="<?php /* @escapeNotVerified */ echo $helper->getUrlRouter() ?>" method="get">
+                            <div class="field search" style="display:contents;">
+                                <div class="control-search">
+                                    <input class="keyword" type="text" name="keyword" placeholder="<?php echo __('Search a brand') ?>" id="brand-search-input" value="<?php echo $block->escapeHtml($keyword) ?>"/>
+                                </div>
+                                <div class="actions">
+                                    <button type="submit" title="<?php echo __('Search') ?>" id="brand-search" class="action search" style="line-height: 2;position: absolute; height: 36px;
+                                        width: 45px; right: 12%; background: #f7f7f7;">
+                                        <span><?php echo __('Search') ?></span>
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                    <a title="<?php echo __('View all'); ?>" style="background: #f7f7f7;text-align: center;border-radius: 14px;padding: 5px; float:left;" href="<?php echo $helper->getBrandUrl(); ?>" id="show-all-brand"><?php echo __(' Go To All Brands'); ?></a>
+                </div>
+            </div>
+            <div data-role="collapsible" class="filter-options-item">
+                <div data-role="title" class="filter-options-title"><?php /* @escapeNotVerified */ echo __('Filter by brand') ?></div>
+                <div data-role="content" class="filter-options-content">
+                    <ol class="items">
+                        <div class="brand-char-sidebar">
+                            <?php foreach($brands as $_brand):?>
+                                <?php $key = $_brand->getData('urlkey'); ?>
+                                <li>
+                                    <a href="<?php /* @escapeNotVerified */ echo $helper->getBrandUrl($key) ?>"><?php echo $_brand->getData('title');?></a>
+                                </li>
+                            <?php endforeach;?>
+                        </div>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<style>
+    #brand-search:hover{
+        background:#a0eaf1 !important;
+    }
+    a#show-all-brand:hover{
+        background:#a0eaf1 !important;
+    }
+    @media (max-width:768px){
+        #brand-search-input{
+            position:initial;
+        }
+
+        #brand-search{
+            position:relative !important;
+            right:12%;
+            top:15px;
+            display: block;
+        }
+        #brand-view-logo{
+            display:none;
+        }
+
+        
+    }
+
+    @media (max-width:768px){
+        #search-block-sidebar-brand{
+            display:contents !important;
+        }
+
+        #search-block-sidebar-brand .form-search-sidebar-brand{
+            display:flex !important;
+        }
+
+        #search-block-sidebar-brand .form-search-sidebar-brand .control-search{
+            width:100% !important;
+        }
+    }
+    
+</style>

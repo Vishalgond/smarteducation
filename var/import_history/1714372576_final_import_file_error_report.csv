@@ -1,0 +1,1590 @@
+sku,store_view_code,attribute_set_code,product_type,categories,product_websites,name,description,short_description,weight,product_online,tax_class_name,visibility,price,special_price,special_price_from_date,special_price_to_date,url_key,meta_title,meta_keywords,meta_description,base_image,base_image_label,small_image,small_image_label,thumbnail_image,thumbnail_image_label,swatch_image,swatch_image_label,created_at,updated_at,new_from_date,new_to_date,display_product_options_in,map_price,msrp_price,map_enabled,gift_message_available,custom_design,custom_design_from,custom_design_to,custom_layout_update,page_layout,product_options_container,msrp_display_actual_price_type,country_of_manufacture,additional_attributes,qty,out_of_stock_qty,use_config_min_qty,is_qty_decimal,allow_backorders,use_config_backorders,min_cart_qty,use_config_min_sale_qty,max_cart_qty,use_config_max_sale_qty,is_in_stock,notify_on_stock_below,use_config_notify_stock_qty,manage_stock,use_config_manage_stock,use_config_qty_increments,qty_increments,use_config_enable_qty_inc,enable_qty_increments,is_decimal_divided,website_id,related_skus,related_position,crosssell_skus,crosssell_position,upsell_skus,upsell_position,additional_images,additional_image_labels,hide_from_product_page,custom_options,bundle_price_type,bundle_sku_type,bundle_price_view,bundle_weight_type,bundle_values,bundle_shipment_type,associated_skus,downloadable_links,downloadable_samples,configurable_variations,configurable_variation_labels,errors
+1000-MSM3,,Default,configurable,"Default Category/Clothing & Fashion/Pahadi Topi,Default Category/Clothing & Fashion,Default Category/Best Seller,Default Category/Best Seasonal",base,"N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody",,"Recognizes a protein of ~140kDa, identified as N-Cadherin (NCAD), also known as CD325. N-cadherin is a 140 kDa protein belonging to a family of transmembrane molecules that mediate calcium-dependent intercellular adhesion. Cadherins are involved in controlling morphogenetic movements during development and regulate cell surface adhesion through homotypic adhesion with the same cadherin species. Expression of N-cadherin has been reported on a variety of normal tissues including neuronal, endothelial and muscle cells, and a subpopulation of early hematopoietic progenitor cells. Results aid in the classification of malignant non-carcinomatous neoplasms including mesotheliomas, chordomas, synovial sarcomas, malignant melanomas, epithelioid sarcomas, epithelioid angiosarcomas, clear cell sarcomas as well as serous and endometrioid tumors of the ovary have been demonstrated to be N-cadherin positive, whereas mucinous tumors are negative. Other N-cadherin-positive neoplasms include renal cell carcinomas and some variant breast tumors, including medullary breast carcinomas and sarcomatoid metaplastic breast carcinomas.",,1,"Taxable Goods","Catalog, Search",,,,,n-cadherin-cadherin-2-cd325-ncad-3,"N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody","N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody","N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody",//i/m/img-1000-msm2-p0-1.jpg,,//i/m/img-1000-msm2-p0-1.jpg,,//i/m/img-1000-msm2-p0-1.jpg,,,,,,,,"Block after Info Column",,,,"Use config",,,,,,,"Use config",,"additional_information=<div class=""product-details"">
+                <h3>Additional Information</h3>
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Clone
+                        </div>
+                        <div class=""details__data"">
+                            8C11                        </div>
+                    </div>
+                                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Chromosome Location
+                        </div>
+                        <div class=""details__data"">
+                            18q11.2                        </div>
+                    </div>
+                                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Mol. Weight of Antigen
+                        </div>
+                        <div class=""details__data"">
+                            130-140kDa                        </div>
+                    </div>
+                            </div>,application=Flow Cytometry (Flow),Immunofluorescence (IF),Immunohistochemistry (IHC),Western Blot (WB),check_delivery_enable=Enabled,closure=zippers,custom_details=Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book,Custom_Stock_Color=Red,Custom_Stock_Status=BEST SELLER,database_links=<div class=""product-details"">
+                <h3>Database Links</h3>
+                <div class=""details__row"">
+                    <div class=""details__label"">
+                        Entrez Gene ID
+                    </div>
+                    <div class=""details__data"">
+                        <a href=""http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?db=gene&cmd=Retrieve&dopt=Graphics&list_uids=1000"" target=""_blank"" rel=""noopener"">1000</a>
+                    </div>
+                </div>
+                                <div class=""details__row"">
+                    <div class=""details__label"">
+                        SwissProt
+                    </div>
+                    <div class=""details__data"">
+                        <a href=""http://www.uniprot.org/uniprot/P19022"" target=""_blank"" rel=""noopener"">P19022</a>
+                    </div>
+                </div>
+            </div>,dropdown_function=<div class=""single-product__tabs""> 
+    <div class=""single-product__content-block"">
+        <h3 class=""toggle-trigger"">Functions</h3>
+        <div class=""content-block__text"">
+            <ul>                        
+                <li>Actins are highly conserved proteins that are involved in various types of cell motility and are ubiquitously expressed in all eukaryotic cells.</li>                    
+            </ul>                
+        </div>
+    </div>
+    <div class=""single-product__content-block"">
+        <h3 class=""toggle-trigger"">Key References</h3>
+        <div class=""content-block__text"">
+            <ul>                        
+                <li>Barkalow, K. and Hartwig, J.H. 1995. Curr. Biol. 5: 1000-1002.</li>                                                                
+            </ul>                
+        </div>
+    </div>
+    <div class=""single-product__content-block"">
+        <h3 class=""toggle-trigger"">PubMed Links</h3>
+        <div class=""content-block__text content-block__text--max"">
+            <ul class=""link-table"">
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/2701935/"">https://pubmed.ncbi.nlm.nih.gov/2701935/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/2295650/"">https://pubmed.ncbi.nlm.nih.gov/2295650/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/14702039/"">https://pubmed.ncbi.nlm.nih.gov/14702039/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/15164054/"">https://pubmed.ncbi.nlm.nih.gov/15164054/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/15489334/"">https://pubmed.ncbi.nlm.nih.gov/15489334/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/6330528/"">https://pubmed.ncbi.nlm.nih.gov/6330528/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/2612915/"">https://pubmed.ncbi.nlm.nih.gov/2612915/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/16548883/"">https://pubmed.ncbi.nlm.nih.gov/16548883/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/19015515/"">https://pubmed.ncbi.nlm.nih.gov/19015515/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/22223895/"">https://pubmed.ncbi.nlm.nih.gov/22223895/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/22814378/"">https://pubmed.ncbi.nlm.nih.gov/22814378/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/26228148/"">https://pubmed.ncbi.nlm.nih.gov/26228148/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/30626964/"">https://pubmed.ncbi.nlm.nih.gov/30626964/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/17994018/"">https://pubmed.ncbi.nlm.nih.gov/17994018/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/19409525/"">https://pubmed.ncbi.nlm.nih.gov/19409525/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/19639654/"">https://pubmed.ncbi.nlm.nih.gov/19639654/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/20734336/"">https://pubmed.ncbi.nlm.nih.gov/20734336/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/20970362/"">https://pubmed.ncbi.nlm.nih.gov/20970362/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/27481187/"">https://pubmed.ncbi.nlm.nih.gov/27481187/</a>
+                </li>                                                                
+            </ul>
+        </div>
+    </div>
+    <div class=""single-product__content-block"">
+        <h3 class=""toggle-trigger"">Storage & Stability</h3>
+        <div class=""content-block__text open"">
+            Antibody with azide - store at 2 to 8 °C. Antibody without azide - store at -20 to -80 °C. Antibody is stable for 24 months. Non-hazardous. No MSDS required.                
+        </div>
+    </div>
+    <div class=""single-product__content-block"">
+        <h3 class=""toggle-trigger"">Limitations</h3>
+        <div class=""content-block__text"">
+            This antibody is available for research use only and is not approved for use in diagnosis.                
+        </div>
+    </div>
+    <div class=""single-product__content-block"">
+        <h3 class=""toggle-trigger"">Supplied as</h3>
+        <div class=""content-block__text"">
+            200ug/ml of Ab purified from Bioreactor Concentrate by Protein A/G. Prepared in 10mM PBS with 0.05% BSA & 0.05% azide. Also available WITHOUT BSA & azide at 1.0mg/ml.                
+        </div>
+    </div>
+    <div class=""single-product__content-block"">
+        <h3 class=""toggle-trigger"">Warranty</h3>
+        <div class=""content-block__text"">
+            There are no warranties, expressed or implied, which extend beyond this description. Company is not liable for any personal injury or economic loss resulting from this product.                
+        </div>
+    </div>
+    <div id=""reviews"" class=""woocommerce-Reviews single-product__content-block"">
+        <h3 class=""toggle-trigger"">Reviews    </h3>
+        <div class=""content-block__text"">
+            <div id=""comments"">
+                <p class=""woocommerce-noreviews"">There are no reviews yet.</p>
+            </div>
+            <div id=""review_form_wrapper"">
+                <div id=""review_form"">
+                    <div id=""respond"" class=""comment-respond"">
+                        <span id=""reply-title"" class=""comment-reply-title"">Be the first to review “Actin, Muscle Specific (Muscle Cell Marker) Antibody” 
+                            <small>
+                                <a rel=""nofollow"" id=""cancel-comment-reply-link"" href=""/product/actin-muscle-specific-muscle-cell-marker-3/#respond"" style=""display:none;"">Cancel reply</a>
+                            </small>
+                        </span>
+                        <form action=""https://neobiodev.wpenginepowered.com/wp-comments-post.php?wpe-comment-post=neobiodev"" method=""post"" id=""commentform"" class=""comment-form"" data-hs-cf-bound=""true"">
+                            <p class=""comment-notes"">
+                                <span id=""email-notes"">Your email address will not be published.</span> 
+                                <span class=""required-field-message"">Required fields are marked 
+                                    <span class=""required"">*</span>
+                                </span>
+                            </p>
+                            <div class=""comment-form-rating"">
+                                <label for=""rating"">Your rating&nbsp;
+                                    <span class=""required"">*</span>
+                                </label>
+                                <p class=""stars"">						
+                                    <span>							
+                                        <a class=""star-1"" href=""#"">1</a>							
+                                        <a class=""star-2"" href=""#"">2</a>							
+                                        <a class=""star-3"" href=""#"">3</a>							
+                                        <a class=""star-4"" href=""#"">4</a>							
+                                        <a class=""star-5"" href=""#"">5</a>						
+                                    </span>					
+                                </p>
+                                <select name=""rating"" id=""rating"" required="""" style=""display: none;"">
+                                    <option value="""">Rate…</option>
+                                    <option value=""5"">Perfect</option>
+                                    <option value=""4"">Good</option>
+                                    <option value=""3"">Average</option>
+                                    <option value=""2"">Not that bad</option>
+                                    <option value=""1"">Very poor</option>
+                                </select>
+                            </div>
+                            <p class=""comment-form-comment"">
+                                <label for=""comment"">Your review&nbsp;
+                                    <span class=""required"">*</span>
+                                </label>
+                                <textarea id=""comment"" name=""comment"" cols=""45"" rows=""8"" required=""""></textarea>
+                            </p>
+                            <p class=""comment-form-author"">
+                                <label for=""author"">Name&nbsp;
+                                    <span class=""required"">*</span>
+                                </label>
+                                <input id=""author"" name=""author"" type=""text"" value="""" size=""30"" required="""">
+                            </p>
+                            <p class=""comment-form-email"">
+                                <label for=""email"">Email&nbsp;
+                                    <span class=""required"">*</span>
+                                </label>
+                                <input id=""email"" name=""email"" type=""email"" value="""" size=""30"" required="""">
+                            </p>
+                            <p class=""comment-form-cookies-consent"">
+                                <input id=""wp-comment-cookies-consent"" name=""wp-comment-cookies-consent"" type=""checkbox"" value=""yes""> 
+                                <label for=""wp-comment-cookies-consent"">Save my name, email, and website in this browser for the next time I comment.</label>
+                            </p>
+                            <p class=""form-submit"">
+                                <input name=""submit"" type=""submit"" id=""submit"" class=""submit"" value=""Submit""> 
+                                <input type=""hidden"" name=""comment_post_ID"" value=""125945"" id=""comment_post_ID"">
+                                <input type=""hidden"" name=""comment_parent"" id=""comment_parent"" value=""0"">
+                            </p>
+                            <p style=""display: none;"">
+                                <input type=""hidden"" id=""akismet_comment_nonce"" name=""akismet_comment_nonce"" value=""00d6cbf22f"">
+                            </p>
+                            <p style=""display: none !important;"" class=""akismet-fields-container"" data-prefix=""ak_"">
+                                <label>Δ
+                                    <textarea name=""ak_hp_textarea"" cols=""45"" rows=""8"" maxlength=""100""></textarea>
+                                </label>
+                                <input type=""hidden"" id=""ak_js_1"" name=""ak_js"" value=""1712141724976"">
+                                <script>document.getElementById( ""ak_js_1"" ).setAttribute( ""value"", ( new Date() ).getTime() );</script>
+                            </p>
+                        </form>	
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>,gene=CDH2,gst_source=None,gst_source_after_minprice=None,host=Mouse,isotype=IgG1,is_featured=No,manufacturer_image=//i/m/img-1000-msm2-p0-1.jpg,manufacturer_name=Denim,manufacturer_url=http://staging.hoyeasy.com/,mp_exclude_sitemap=No,note= ,,  ,, 30 min at RT. Staining of formalin-fixed tissues requires heating tissue sections in 10mM Tris with 1mM EDTA, pH 9.0, for 45 min at 95°C followed by cooling at RT for 20 minutes,, ,product_properties_targets=<div class=""product-details"">
+
+                <h3>Product Properties & Targets</h3>
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Antibody Type
+                        </div>
+                        <div class=""details__data"">
+                        <a href=""https://neobiodev.wpenginepowered.com/antibody-type/primary-antibodies/monoclonals/mouse-monoclonals/"">Mouse Monoclonals</a>                        </div>
+                    </div>
+                
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Host
+                        </div>
+                        <div class=""details__data"">
+                            <span>Mouse</span>                        </div>
+                    </div>
+                
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Applications
+                        </div>
+                        <div class=""details__data"">
+                            <a href=""https://neobiodev.wpenginepowered.com/application/flow-cytometry/"" class="""">Flow Cytometry</a>, <a href=""https://neobiodev.wpenginepowered.com/application/immunofluorescence/"" class="""">Immunofluorescence</a>, <a href=""https://neobiodev.wpenginepowered.com/application/immunohistochemistry/"" class="""">Immunohistochemistry</a>, <a href=""https://neobiodev.wpenginepowered.com/application/western-blot/"" class="""">Western Blot</a>                        </div>
+                    </div>
+                
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Species Reactivity
+                        </div>
+                        <div class=""details__data"">
+                            <a href=""https://neobiodev.wpenginepowered.com/species-reactivity/human/"" class="""">Human</a>, <a href=""https://neobiodev.wpenginepowered.com/species-reactivity/mouse/"" class="""">Mouse</a>                        </div>
+                    </div>
+                
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Research Areas
+                        </div>
+                        <div class=""details__data"">
+                            <a href=""https://neobiodev.wpenginepowered.com/research-area/cardiovascular/"" class="""">Cardiovascular</a>, <a href=""https://neobiodev.wpenginepowered.com/research-area/developmental-biology/"" class="""">Developmental Biology</a>, <a href=""https://neobiodev.wpenginepowered.com/research-area/mesenchymal-stem-cell-differentiation/"" class="""">Mesenchymal Stem Cell Differentiation</a>                        </div>
+                    </div>
+                
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Isotype / Light Chain
+                        </div>
+                        <div class=""details__data"">
+                            <span>IgG1</span> / <span>Kappa</span>                        </div>
+                    </div>
+                
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Cellular Localization
+                        </div>
+                        <div class=""details__data"">
+                            <span>Cell junction</span>, <span>Cell membrane</span>, <span>Cell surface</span>, <span>Sarcolemma</span>                        </div>
+                    </div>
+                
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Gene Name
+                        </div>
+                        <div class=""details__data"">
+                            <a href=""https://neobiodev.wpenginepowered.com/gene-name/cdh2/"" class="""">CDH2</a>                        </div>
+                    </div>
+                
+                
+                <div class=""details__row"">
+                    <div class=""details__label"">
+                        Immunogen
+                    </div>
+                    <div class=""details__data"">
+                        Recombinant human N-cadherin extracellular domain                    </div>
+                </div>
+                                <div class=""details__row"">
+                    <div class=""details__label"">
+                        Alternate Names
+                    </div>
+                    <div class=""details__data"">
+                    Cadherin-2, CDw325, Neural cadherin, CDHN , NCAD                    </div>
+                </div>
+                            </div>,protocol= Flow Cytometry Protocol, ,  Immunohistochemistry Protocol, Western Blot Protocol,reactivity= Human, Mouse,sm_featured=No,tested_dillution= 1-2ug/million cells, 1-2ug/ml, 1-2ug/ml, 2-4ug/ml",0,0,1,0,0,1,1,1,10000,1,1,1,1,1,1,1,1,1,0,0,0,"HE-GP-001,HE-GP-002,HE-GP-003,HE-GP-004,HE-GP-005,HE-GP-006,HE-GP-007,HE-GF-11,HE-GF-12,HE-GF-13","1,2,3,4,5,6,7,8,9,10",,,,,"//i/m/img-1000-msm2-p0-1.jpg,//i/m/img-1000-msm2-p0-2.jpg,//i/m/img-1000-msm2-p0-3.jpg,//i/m/img-1000-msm2-p0-2-jpeg-ezgif.com-webp-to-jpg-converter.jpg",,,,,,,,,,,,,"sku=1000-MSM3-P1ABX,size=M|sku=1000-MSM3-P1,size=L|sku=1000-MSM3-P0,size=XL",size=Size,
+1000-MSM3-P0,,Default,simple,"Default Category/Clothing & Fashion/Pahadi Topi,Default Category/Clothing & Fashion,Default Category/Best Seller,Default Category/Best Seasonal",base,"N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM3-P0",,,,1,"Taxable Goods","Catalog, Search",229,,,,,"N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM3-P0","N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM3-P0","N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM3-P0",//i/m/img-1000-msm2-p0-1.jpg,,//i/m/img-1000-msm2-p0-1.jpg,,//i/m/img-1000-msm2-p0-1.jpg,,,,,,,,"Block after Info Column",,,,No,,,,,,,"Use config",,"additional_information=<div class=""product-details"">
+                <h3>Additional Information</h3>
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Clone
+                        </div>
+                        <div class=""details__data"">
+                            8C11                        </div>
+                    </div>
+                                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Chromosome Location
+                        </div>
+                        <div class=""details__data"">
+                            18q11.2                        </div>
+                    </div>
+                                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Mol. Weight of Antigen
+                        </div>
+                        <div class=""details__data"">
+                            130-140kDa                        </div>
+                    </div>
+                            </div>,application=Flow Cytometry (Flow),Immunofluorescence (IF),Immunohistochemistry (IHC),Western Blot (WB),check_delivery_enable=Enabled,closure=zippers,custom_details=Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book,Custom_Stock_Color=Red,Custom_Stock_Status=BEST SELLER,database_links=<div class=""product-details"">
+                <h3>Database Links</h3>
+                <div class=""details__row"">
+                    <div class=""details__label"">
+                        Entrez Gene ID
+                    </div>
+                    <div class=""details__data"">
+                        <a href=""http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?db=gene&cmd=Retrieve&dopt=Graphics&list_uids=1000"" target=""_blank"" rel=""noopener"">1000</a>
+                    </div>
+                </div>
+                                <div class=""details__row"">
+                    <div class=""details__label"">
+                        SwissProt
+                    </div>
+                    <div class=""details__data"">
+                        <a href=""http://www.uniprot.org/uniprot/P19022"" target=""_blank"" rel=""noopener"">P19022</a>
+                    </div>
+                </div>
+            </div>,dropdown_function=<div class=""single-product__tabs""> 
+    <div class=""single-product__content-block"">
+        <h3 class=""toggle-trigger"">Functions</h3>
+        <div class=""content-block__text"">
+            <ul>                        
+                <li>Actins are highly conserved proteins that are involved in various types of cell motility and are ubiquitously expressed in all eukaryotic cells.</li>                    
+            </ul>                
+        </div>
+    </div>
+    <div class=""single-product__content-block"">
+        <h3 class=""toggle-trigger"">Key References</h3>
+        <div class=""content-block__text"">
+            <ul>                        
+                <li>Barkalow, K. and Hartwig, J.H. 1995. Curr. Biol. 5: 1000-1002.</li>                                                                
+            </ul>                
+        </div>
+    </div>
+    <div class=""single-product__content-block"">
+        <h3 class=""toggle-trigger"">PubMed Links</h3>
+        <div class=""content-block__text content-block__text--max"">
+            <ul class=""link-table"">
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/2701935/"">https://pubmed.ncbi.nlm.nih.gov/2701935/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/2295650/"">https://pubmed.ncbi.nlm.nih.gov/2295650/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/14702039/"">https://pubmed.ncbi.nlm.nih.gov/14702039/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/15164054/"">https://pubmed.ncbi.nlm.nih.gov/15164054/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/15489334/"">https://pubmed.ncbi.nlm.nih.gov/15489334/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/6330528/"">https://pubmed.ncbi.nlm.nih.gov/6330528/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/2612915/"">https://pubmed.ncbi.nlm.nih.gov/2612915/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/16548883/"">https://pubmed.ncbi.nlm.nih.gov/16548883/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/19015515/"">https://pubmed.ncbi.nlm.nih.gov/19015515/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/22223895/"">https://pubmed.ncbi.nlm.nih.gov/22223895/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/22814378/"">https://pubmed.ncbi.nlm.nih.gov/22814378/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/26228148/"">https://pubmed.ncbi.nlm.nih.gov/26228148/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/30626964/"">https://pubmed.ncbi.nlm.nih.gov/30626964/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/17994018/"">https://pubmed.ncbi.nlm.nih.gov/17994018/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/19409525/"">https://pubmed.ncbi.nlm.nih.gov/19409525/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/19639654/"">https://pubmed.ncbi.nlm.nih.gov/19639654/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/20734336/"">https://pubmed.ncbi.nlm.nih.gov/20734336/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/20970362/"">https://pubmed.ncbi.nlm.nih.gov/20970362/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/27481187/"">https://pubmed.ncbi.nlm.nih.gov/27481187/</a>
+                </li>                                                                
+            </ul>
+        </div>
+    </div>
+    <div class=""single-product__content-block"">
+        <h3 class=""toggle-trigger"">Storage & Stability</h3>
+        <div class=""content-block__text open"">
+            Antibody with azide - store at 2 to 8 °C. Antibody without azide - store at -20 to -80 °C. Antibody is stable for 24 months. Non-hazardous. No MSDS required.                
+        </div>
+    </div>
+    <div class=""single-product__content-block"">
+        <h3 class=""toggle-trigger"">Limitations</h3>
+        <div class=""content-block__text"">
+            This antibody is available for research use only and is not approved for use in diagnosis.                
+        </div>
+    </div>
+    <div class=""single-product__content-block"">
+        <h3 class=""toggle-trigger"">Supplied as</h3>
+        <div class=""content-block__text"">
+            200ug/ml of Ab purified from Bioreactor Concentrate by Protein A/G. Prepared in 10mM PBS with 0.05% BSA & 0.05% azide. Also available WITHOUT BSA & azide at 1.0mg/ml.                
+        </div>
+    </div>
+    <div class=""single-product__content-block"">
+        <h3 class=""toggle-trigger"">Warranty</h3>
+        <div class=""content-block__text"">
+            There are no warranties, expressed or implied, which extend beyond this description. Company is not liable for any personal injury or economic loss resulting from this product.                
+        </div>
+    </div>
+    <div id=""reviews"" class=""woocommerce-Reviews single-product__content-block"">
+        <h3 class=""toggle-trigger"">Reviews    </h3>
+        <div class=""content-block__text"">
+            <div id=""comments"">
+                <p class=""woocommerce-noreviews"">There are no reviews yet.</p>
+            </div>
+            <div id=""review_form_wrapper"">
+                <div id=""review_form"">
+                    <div id=""respond"" class=""comment-respond"">
+                        <span id=""reply-title"" class=""comment-reply-title"">Be the first to review “Actin, Muscle Specific (Muscle Cell Marker) Antibody” 
+                            <small>
+                                <a rel=""nofollow"" id=""cancel-comment-reply-link"" href=""/product/actin-muscle-specific-muscle-cell-marker-3/#respond"" style=""display:none;"">Cancel reply</a>
+                            </small>
+                        </span>
+                        <form action=""https://neobiodev.wpenginepowered.com/wp-comments-post.php?wpe-comment-post=neobiodev"" method=""post"" id=""commentform"" class=""comment-form"" data-hs-cf-bound=""true"">
+                            <p class=""comment-notes"">
+                                <span id=""email-notes"">Your email address will not be published.</span> 
+                                <span class=""required-field-message"">Required fields are marked 
+                                    <span class=""required"">*</span>
+                                </span>
+                            </p>
+                            <div class=""comment-form-rating"">
+                                <label for=""rating"">Your rating&nbsp;
+                                    <span class=""required"">*</span>
+                                </label>
+                                <p class=""stars"">						
+                                    <span>							
+                                        <a class=""star-1"" href=""#"">1</a>							
+                                        <a class=""star-2"" href=""#"">2</a>							
+                                        <a class=""star-3"" href=""#"">3</a>							
+                                        <a class=""star-4"" href=""#"">4</a>							
+                                        <a class=""star-5"" href=""#"">5</a>						
+                                    </span>					
+                                </p>
+                                <select name=""rating"" id=""rating"" required="""" style=""display: none;"">
+                                    <option value="""">Rate…</option>
+                                    <option value=""5"">Perfect</option>
+                                    <option value=""4"">Good</option>
+                                    <option value=""3"">Average</option>
+                                    <option value=""2"">Not that bad</option>
+                                    <option value=""1"">Very poor</option>
+                                </select>
+                            </div>
+                            <p class=""comment-form-comment"">
+                                <label for=""comment"">Your review&nbsp;
+                                    <span class=""required"">*</span>
+                                </label>
+                                <textarea id=""comment"" name=""comment"" cols=""45"" rows=""8"" required=""""></textarea>
+                            </p>
+                            <p class=""comment-form-author"">
+                                <label for=""author"">Name&nbsp;
+                                    <span class=""required"">*</span>
+                                </label>
+                                <input id=""author"" name=""author"" type=""text"" value="""" size=""30"" required="""">
+                            </p>
+                            <p class=""comment-form-email"">
+                                <label for=""email"">Email&nbsp;
+                                    <span class=""required"">*</span>
+                                </label>
+                                <input id=""email"" name=""email"" type=""email"" value="""" size=""30"" required="""">
+                            </p>
+                            <p class=""comment-form-cookies-consent"">
+                                <input id=""wp-comment-cookies-consent"" name=""wp-comment-cookies-consent"" type=""checkbox"" value=""yes""> 
+                                <label for=""wp-comment-cookies-consent"">Save my name, email, and website in this browser for the next time I comment.</label>
+                            </p>
+                            <p class=""form-submit"">
+                                <input name=""submit"" type=""submit"" id=""submit"" class=""submit"" value=""Submit""> 
+                                <input type=""hidden"" name=""comment_post_ID"" value=""125945"" id=""comment_post_ID"">
+                                <input type=""hidden"" name=""comment_parent"" id=""comment_parent"" value=""0"">
+                            </p>
+                            <p style=""display: none;"">
+                                <input type=""hidden"" id=""akismet_comment_nonce"" name=""akismet_comment_nonce"" value=""00d6cbf22f"">
+                            </p>
+                            <p style=""display: none !important;"" class=""akismet-fields-container"" data-prefix=""ak_"">
+                                <label>Δ
+                                    <textarea name=""ak_hp_textarea"" cols=""45"" rows=""8"" maxlength=""100""></textarea>
+                                </label>
+                                <input type=""hidden"" id=""ak_js_1"" name=""ak_js"" value=""1712141724976"">
+                                <script>document.getElementById( ""ak_js_1"" ).setAttribute( ""value"", ( new Date() ).getTime() );</script>
+                            </p>
+                        </form>	
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>,gene=CDH2,gst_source=None,gst_source_after_minprice=None,host=Mouse,isotype=IgG1,is_featured=No,manufacturer_image=//i/m/img-1000-msm2-p0-1.jpg,manufacturer_name=Denim,manufacturer_url=http://staging.hoyeasy.com/,mp_exclude_sitemap=No,note= ,,  ,, 30 min at RT. Staining of formalin-fixed tissues requires heating tissue sections in 10mM Tris with 1mM EDTA, pH 9.0, for 45 min at 95°C followed by cooling at RT for 20 minutes,, ,product_properties_targets=<div class=""product-details"">
+
+                <h3>Product Properties & Targets</h3>
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Antibody Type
+                        </div>
+                        <div class=""details__data"">
+                        <a href=""https://neobiodev.wpenginepowered.com/antibody-type/primary-antibodies/monoclonals/mouse-monoclonals/"">Mouse Monoclonals</a>                        </div>
+                    </div>
+                
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Host
+                        </div>
+                        <div class=""details__data"">
+                            <span>Mouse</span>                        </div>
+                    </div>
+                
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Applications
+                        </div>
+                        <div class=""details__data"">
+                            <a href=""https://neobiodev.wpenginepowered.com/application/flow-cytometry/"" class="""">Flow Cytometry</a>, <a href=""https://neobiodev.wpenginepowered.com/application/immunofluorescence/"" class="""">Immunofluorescence</a>, <a href=""https://neobiodev.wpenginepowered.com/application/immunohistochemistry/"" class="""">Immunohistochemistry</a>, <a href=""https://neobiodev.wpenginepowered.com/application/western-blot/"" class="""">Western Blot</a>                        </div>
+                    </div>
+                
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Species Reactivity
+                        </div>
+                        <div class=""details__data"">
+                            <a href=""https://neobiodev.wpenginepowered.com/species-reactivity/human/"" class="""">Human</a>, <a href=""https://neobiodev.wpenginepowered.com/species-reactivity/mouse/"" class="""">Mouse</a>                        </div>
+                    </div>
+                
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Research Areas
+                        </div>
+                        <div class=""details__data"">
+                            <a href=""https://neobiodev.wpenginepowered.com/research-area/cardiovascular/"" class="""">Cardiovascular</a>, <a href=""https://neobiodev.wpenginepowered.com/research-area/developmental-biology/"" class="""">Developmental Biology</a>, <a href=""https://neobiodev.wpenginepowered.com/research-area/mesenchymal-stem-cell-differentiation/"" class="""">Mesenchymal Stem Cell Differentiation</a>                        </div>
+                    </div>
+                
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Isotype / Light Chain
+                        </div>
+                        <div class=""details__data"">
+                            <span>IgG1</span> / <span>Kappa</span>                        </div>
+                    </div>
+                
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Cellular Localization
+                        </div>
+                        <div class=""details__data"">
+                            <span>Cell junction</span>, <span>Cell membrane</span>, <span>Cell surface</span>, <span>Sarcolemma</span>                        </div>
+                    </div>
+                
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Gene Name
+                        </div>
+                        <div class=""details__data"">
+                            <a href=""https://neobiodev.wpenginepowered.com/gene-name/cdh2/"" class="""">CDH2</a>                        </div>
+                    </div>
+                
+                
+                <div class=""details__row"">
+                    <div class=""details__label"">
+                        Immunogen
+                    </div>
+                    <div class=""details__data"">
+                        Recombinant human N-cadherin extracellular domain                    </div>
+                </div>
+                                <div class=""details__row"">
+                    <div class=""details__label"">
+                        Alternate Names
+                    </div>
+                    <div class=""details__data"">
+                    Cadherin-2, CDw325, Neural cadherin, CDHN , NCAD                    </div>
+                </div>
+                            </div>,protocol= Flow Cytometry Protocol, ,  Immunohistochemistry Protocol, Western Blot Protocol,reactivity= Human, Mouse,sm_featured=No,tested_dillution= 1-2ug/million cells, 1-2ug/ml, 1-2ug/ml, 2-4ug/ml",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1000-MSM3-P1,,Default,simple,"Default Category/Clothing & Fashion/Pahadi Topi,Default Category/Clothing & Fashion,Default Category/Best Seller,Default Category/Best Seasonal",base,"N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM3-P1",,,,1,"Taxable Goods","Catalog, Search",519,,,,,"N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM3-P1","N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM3-P1","N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM3-P1",//i/m/img-1000-msm2-p0-1.jpg,,//i/m/img-1000-msm2-p0-1.jpg,,//i/m/img-1000-msm2-p0-1.jpg,,,,,,,,"Block after Info Column",,,,No,,,,,,,"Use config",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1000-MSM3-P1ABX,,Default,simple,"Default Category/Clothing & Fashion/Pahadi Topi,Default Category/Clothing & Fashion,Default Category/Best Seller,Default Category/Best Seasonal",base,"N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM3-P1ABX",,,,1,"Taxable Goods","Catalog, Search",519,,,,,"N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM3-P1ABX","N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM3-P1ABX","N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM3-P1ABX",//i/m/img-1000-msm2-p0-1.jpg,,//i/m/img-1000-msm2-p0-1.jpg,,//i/m/img-1000-msm2-p0-1.jpg,,,,,,,,"Block after Info Column",,,,No,,,,,,,"Use config",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1000-RBM5,,Default,configurable,"Default Category/Clothing & Fashion/Pahadi Topi,Default Category/Clothing & Fashion,Default Category/Best Seller,Default Category/Best Seasonal",base,"Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody",,"Recognizes a protein of ~140kDa, identified as N-Cadherin (NCAD), also known as CD325. NCAD is a member of the Cadherin superfamily, and consists of five extracellular repeats, a transmembrane domain and a cytoplasmic domain. CD325 deficient mice die at day 10 of gestation and embryos display major heart defects and malformed neural tubes and somites. Consistent with this, CD325 has been implicated in several aspects of cardiac development including the precardiac mesoderm, establishment of left-right symmetry and cardiac looping morphogenesis. Furthermore, CD325 is normally involved in inducing cell cycle arrest and its expression is frequently deregulated in cancer cells.Studies have linked N-cadherin to cancer metastasis by showing the aggressive tumor cells had preferentially turned on N-cadherin as opposed to E- or P-cadherin.",,1,"Taxable Goods","Catalog, Search",,,,,n-cadherin-cadherin-2-cd325-ncad-5,"Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody","Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody","Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody",//i/m/img-1000-msm2-p0-1.jpg,,//i/m/img-1000-msm2-p0-1.jpg,,//i/m/img-1000-msm2-p0-1.jpg,,,,,,,,"Block after Info Column",,,,"Use config",,,,,,,"Use config",,"additional_information=<div class=""product-details"">
+                <h3>Additional Information</h3>
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Clone
+                        </div>
+                        <div class=""details__data"">
+                            8C11                        </div>
+                    </div>
+                                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Chromosome Location
+                        </div>
+                        <div class=""details__data"">
+                            18q11.2                        </div>
+                    </div>
+                                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Mol. Weight of Antigen
+                        </div>
+                        <div class=""details__data"">
+                            130-140kDa                        </div>
+                    </div>
+                            </div>,application=Flow Cytometry (Flow),Immunofluorescence (IF),Immunohistochemistry (IHC),Western Blot (WB),check_delivery_enable=Enabled,closure=zippers,custom_details=Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book,Custom_Stock_Color=Red,Custom_Stock_Status=BEST SELLER,database_links=<div class=""product-details"">
+                <h3>Database Links</h3>
+                <div class=""details__row"">
+                    <div class=""details__label"">
+                        Entrez Gene ID
+                    </div>
+                    <div class=""details__data"">
+                        <a href=""http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?db=gene&cmd=Retrieve&dopt=Graphics&list_uids=1000"" target=""_blank"" rel=""noopener"">1000</a>
+                    </div>
+                </div>
+                                <div class=""details__row"">
+                    <div class=""details__label"">
+                        SwissProt
+                    </div>
+                    <div class=""details__data"">
+                        <a href=""http://www.uniprot.org/uniprot/P19022"" target=""_blank"" rel=""noopener"">P19022</a>
+                    </div>
+                </div>
+            </div>,dropdown_function=<div class=""single-product__tabs""> 
+    <div class=""single-product__content-block"">
+        <h3 class=""toggle-trigger"">Functions</h3>
+        <div class=""content-block__text"">
+            <ul>                        
+                <li>Actins are highly conserved proteins that are involved in various types of cell motility and are ubiquitously expressed in all eukaryotic cells.</li>                    
+            </ul>                
+        </div>
+    </div>
+    <div class=""single-product__content-block"">
+        <h3 class=""toggle-trigger"">Key References</h3>
+        <div class=""content-block__text"">
+            <ul>                        
+                <li>Barkalow, K. and Hartwig, J.H. 1995. Curr. Biol. 5: 1000-1002.</li>                                                                
+            </ul>                
+        </div>
+    </div>
+    <div class=""single-product__content-block"">
+        <h3 class=""toggle-trigger"">PubMed Links</h3>
+        <div class=""content-block__text content-block__text--max"">
+            <ul class=""link-table"">
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/2701935/"">https://pubmed.ncbi.nlm.nih.gov/2701935/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/2295650/"">https://pubmed.ncbi.nlm.nih.gov/2295650/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/14702039/"">https://pubmed.ncbi.nlm.nih.gov/14702039/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/15164054/"">https://pubmed.ncbi.nlm.nih.gov/15164054/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/15489334/"">https://pubmed.ncbi.nlm.nih.gov/15489334/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/6330528/"">https://pubmed.ncbi.nlm.nih.gov/6330528/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/2612915/"">https://pubmed.ncbi.nlm.nih.gov/2612915/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/16548883/"">https://pubmed.ncbi.nlm.nih.gov/16548883/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/19015515/"">https://pubmed.ncbi.nlm.nih.gov/19015515/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/22223895/"">https://pubmed.ncbi.nlm.nih.gov/22223895/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/22814378/"">https://pubmed.ncbi.nlm.nih.gov/22814378/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/26228148/"">https://pubmed.ncbi.nlm.nih.gov/26228148/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/30626964/"">https://pubmed.ncbi.nlm.nih.gov/30626964/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/17994018/"">https://pubmed.ncbi.nlm.nih.gov/17994018/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/19409525/"">https://pubmed.ncbi.nlm.nih.gov/19409525/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/19639654/"">https://pubmed.ncbi.nlm.nih.gov/19639654/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/20734336/"">https://pubmed.ncbi.nlm.nih.gov/20734336/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/20970362/"">https://pubmed.ncbi.nlm.nih.gov/20970362/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/27481187/"">https://pubmed.ncbi.nlm.nih.gov/27481187/</a>
+                </li>                                                                
+            </ul>
+        </div>
+    </div>
+    <div class=""single-product__content-block"">
+        <h3 class=""toggle-trigger"">Storage & Stability</h3>
+        <div class=""content-block__text open"">
+            Antibody with azide - store at 2 to 8 °C. Antibody without azide - store at -20 to -80 °C. Antibody is stable for 24 months. Non-hazardous. No MSDS required.                
+        </div>
+    </div>
+    <div class=""single-product__content-block"">
+        <h3 class=""toggle-trigger"">Limitations</h3>
+        <div class=""content-block__text"">
+            This antibody is available for research use only and is not approved for use in diagnosis.                
+        </div>
+    </div>
+    <div class=""single-product__content-block"">
+        <h3 class=""toggle-trigger"">Supplied as</h3>
+        <div class=""content-block__text"">
+            200ug/ml of Ab purified from Bioreactor Concentrate by Protein A/G. Prepared in 10mM PBS with 0.05% BSA & 0.05% azide. Also available WITHOUT BSA & azide at 1.0mg/ml.                
+        </div>
+    </div>
+    <div class=""single-product__content-block"">
+        <h3 class=""toggle-trigger"">Warranty</h3>
+        <div class=""content-block__text"">
+            There are no warranties, expressed or implied, which extend beyond this description. Company is not liable for any personal injury or economic loss resulting from this product.                
+        </div>
+    </div>
+    <div id=""reviews"" class=""woocommerce-Reviews single-product__content-block"">
+        <h3 class=""toggle-trigger"">Reviews    </h3>
+        <div class=""content-block__text"">
+            <div id=""comments"">
+                <p class=""woocommerce-noreviews"">There are no reviews yet.</p>
+            </div>
+            <div id=""review_form_wrapper"">
+                <div id=""review_form"">
+                    <div id=""respond"" class=""comment-respond"">
+                        <span id=""reply-title"" class=""comment-reply-title"">Be the first to review “Actin, Muscle Specific (Muscle Cell Marker) Antibody” 
+                            <small>
+                                <a rel=""nofollow"" id=""cancel-comment-reply-link"" href=""/product/actin-muscle-specific-muscle-cell-marker-3/#respond"" style=""display:none;"">Cancel reply</a>
+                            </small>
+                        </span>
+                        <form action=""https://neobiodev.wpenginepowered.com/wp-comments-post.php?wpe-comment-post=neobiodev"" method=""post"" id=""commentform"" class=""comment-form"" data-hs-cf-bound=""true"">
+                            <p class=""comment-notes"">
+                                <span id=""email-notes"">Your email address will not be published.</span> 
+                                <span class=""required-field-message"">Required fields are marked 
+                                    <span class=""required"">*</span>
+                                </span>
+                            </p>
+                            <div class=""comment-form-rating"">
+                                <label for=""rating"">Your rating&nbsp;
+                                    <span class=""required"">*</span>
+                                </label>
+                                <p class=""stars"">						
+                                    <span>							
+                                        <a class=""star-1"" href=""#"">1</a>							
+                                        <a class=""star-2"" href=""#"">2</a>							
+                                        <a class=""star-3"" href=""#"">3</a>							
+                                        <a class=""star-4"" href=""#"">4</a>							
+                                        <a class=""star-5"" href=""#"">5</a>						
+                                    </span>					
+                                </p>
+                                <select name=""rating"" id=""rating"" required="""" style=""display: none;"">
+                                    <option value="""">Rate…</option>
+                                    <option value=""5"">Perfect</option>
+                                    <option value=""4"">Good</option>
+                                    <option value=""3"">Average</option>
+                                    <option value=""2"">Not that bad</option>
+                                    <option value=""1"">Very poor</option>
+                                </select>
+                            </div>
+                            <p class=""comment-form-comment"">
+                                <label for=""comment"">Your review&nbsp;
+                                    <span class=""required"">*</span>
+                                </label>
+                                <textarea id=""comment"" name=""comment"" cols=""45"" rows=""8"" required=""""></textarea>
+                            </p>
+                            <p class=""comment-form-author"">
+                                <label for=""author"">Name&nbsp;
+                                    <span class=""required"">*</span>
+                                </label>
+                                <input id=""author"" name=""author"" type=""text"" value="""" size=""30"" required="""">
+                            </p>
+                            <p class=""comment-form-email"">
+                                <label for=""email"">Email&nbsp;
+                                    <span class=""required"">*</span>
+                                </label>
+                                <input id=""email"" name=""email"" type=""email"" value="""" size=""30"" required="""">
+                            </p>
+                            <p class=""comment-form-cookies-consent"">
+                                <input id=""wp-comment-cookies-consent"" name=""wp-comment-cookies-consent"" type=""checkbox"" value=""yes""> 
+                                <label for=""wp-comment-cookies-consent"">Save my name, email, and website in this browser for the next time I comment.</label>
+                            </p>
+                            <p class=""form-submit"">
+                                <input name=""submit"" type=""submit"" id=""submit"" class=""submit"" value=""Submit""> 
+                                <input type=""hidden"" name=""comment_post_ID"" value=""125945"" id=""comment_post_ID"">
+                                <input type=""hidden"" name=""comment_parent"" id=""comment_parent"" value=""0"">
+                            </p>
+                            <p style=""display: none;"">
+                                <input type=""hidden"" id=""akismet_comment_nonce"" name=""akismet_comment_nonce"" value=""00d6cbf22f"">
+                            </p>
+                            <p style=""display: none !important;"" class=""akismet-fields-container"" data-prefix=""ak_"">
+                                <label>Δ
+                                    <textarea name=""ak_hp_textarea"" cols=""45"" rows=""8"" maxlength=""100""></textarea>
+                                </label>
+                                <input type=""hidden"" id=""ak_js_1"" name=""ak_js"" value=""1712141724976"">
+                                <script>document.getElementById( ""ak_js_1"" ).setAttribute( ""value"", ( new Date() ).getTime() );</script>
+                            </p>
+                        </form>	
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>,gene=CDH2,gst_source=None,gst_source_after_minprice=None,host=Mouse,isotype=IgG1,is_featured=No,manufacturer_image=//i/m/img-1000-msm2-p0-1.jpg,manufacturer_name=Denim,manufacturer_url=http://staging.hoyeasy.com/,mp_exclude_sitemap=No,note= ,,  ,, 30 min at RT. Staining of formalin-fixed tissues requires heating tissue sections in 10mM Tris with 1mM EDTA, pH 9.0, for 45 min at 95°C followed by cooling at RT for 20 minutes,, ,product_properties_targets=<div class=""product-details"">
+
+                <h3>Product Properties & Targets</h3>
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Antibody Type
+                        </div>
+                        <div class=""details__data"">
+                        <a href=""https://neobiodev.wpenginepowered.com/antibody-type/primary-antibodies/monoclonals/mouse-monoclonals/"">Mouse Monoclonals</a>                        </div>
+                    </div>
+                
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Host
+                        </div>
+                        <div class=""details__data"">
+                            <span>Mouse</span>                        </div>
+                    </div>
+                
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Applications
+                        </div>
+                        <div class=""details__data"">
+                            <a href=""https://neobiodev.wpenginepowered.com/application/flow-cytometry/"" class="""">Flow Cytometry</a>, <a href=""https://neobiodev.wpenginepowered.com/application/immunofluorescence/"" class="""">Immunofluorescence</a>, <a href=""https://neobiodev.wpenginepowered.com/application/immunohistochemistry/"" class="""">Immunohistochemistry</a>, <a href=""https://neobiodev.wpenginepowered.com/application/western-blot/"" class="""">Western Blot</a>                        </div>
+                    </div>
+                
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Species Reactivity
+                        </div>
+                        <div class=""details__data"">
+                            <a href=""https://neobiodev.wpenginepowered.com/species-reactivity/human/"" class="""">Human</a>, <a href=""https://neobiodev.wpenginepowered.com/species-reactivity/mouse/"" class="""">Mouse</a>                        </div>
+                    </div>
+                
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Research Areas
+                        </div>
+                        <div class=""details__data"">
+                            <a href=""https://neobiodev.wpenginepowered.com/research-area/cardiovascular/"" class="""">Cardiovascular</a>, <a href=""https://neobiodev.wpenginepowered.com/research-area/developmental-biology/"" class="""">Developmental Biology</a>, <a href=""https://neobiodev.wpenginepowered.com/research-area/mesenchymal-stem-cell-differentiation/"" class="""">Mesenchymal Stem Cell Differentiation</a>                        </div>
+                    </div>
+                
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Isotype / Light Chain
+                        </div>
+                        <div class=""details__data"">
+                            <span>IgG1</span> / <span>Kappa</span>                        </div>
+                    </div>
+                
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Cellular Localization
+                        </div>
+                        <div class=""details__data"">
+                            <span>Cell junction</span>, <span>Cell membrane</span>, <span>Cell surface</span>, <span>Sarcolemma</span>                        </div>
+                    </div>
+                
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Gene Name
+                        </div>
+                        <div class=""details__data"">
+                            <a href=""https://neobiodev.wpenginepowered.com/gene-name/cdh2/"" class="""">CDH2</a>                        </div>
+                    </div>
+                
+                
+                <div class=""details__row"">
+                    <div class=""details__label"">
+                        Immunogen
+                    </div>
+                    <div class=""details__data"">
+                        Recombinant human N-cadherin extracellular domain                    </div>
+                </div>
+                                <div class=""details__row"">
+                    <div class=""details__label"">
+                        Alternate Names
+                    </div>
+                    <div class=""details__data"">
+                    Cadherin-2, CDw325, Neural cadherin, CDHN , NCAD                    </div>
+                </div>
+                            </div>,protocol= Flow Cytometry Protocol, ,  Immunohistochemistry Protocol, Western Blot Protocol,reactivity= Human, Mouse,sm_featured=No,tested_dillution= 1-2ug/million cells, 1-2ug/ml, 1-2ug/ml, 2-4ug/ml",0,0,1,0,0,1,1,1,10000,1,1,1,1,1,1,1,1,1,0,0,0,"HE-GP-001,HE-GP-002,HE-GP-003,HE-GP-004,HE-GP-005,HE-GP-006,HE-GP-007,HE-GF-11,HE-GF-12,HE-GF-13","1,2,3,4,5,6,7,8,9,10",,,,,"//i/m/img-1000-msm2-p0-1.jpg,//i/m/img-1000-msm2-p0-2.jpg,//i/m/img-1000-msm2-p0-3.jpg,//i/m/img-1000-msm2-p0-2-jpeg-ezgif.com-webp-to-jpg-converter.jpg",,,,,,,,,,,,,"sku=1000-RBM5-P1ABX,size=M|sku=1000-RBM5-P1,size=L|sku=1000-RBM5-P0,size=XL",size=Size,
+1000-RBM5-P0,,Default,simple,"Default Category/Clothing & Fashion/Pahadi Topi,Default Category/Clothing & Fashion,Default Category/Best Seller,Default Category/Best Seasonal",base,"Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-RBM5-P0",,,,1,"Taxable Goods","Catalog, Search",229,,,,,"Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-RBM5-P0","Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-RBM5-P0","Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-RBM5-P0",//i/m/img-1000-msm2-p0-1.jpg,,//i/m/img-1000-msm2-p0-1.jpg,,//i/m/img-1000-msm2-p0-1.jpg,,,,,,,,"Block after Info Column",,,,No,,,,,,,"Use config",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1000-RBM5-P1,,Default,simple,"Default Category/Clothing & Fashion/Pahadi Topi,Default Category/Clothing & Fashion,Default Category/Best Seller,Default Category/Best Seasonal",base,"Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-RBM5-P1",,,,1,"Taxable Goods","Catalog, Search",519,,,,,"Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-RBM5-P1","Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-RBM5-P1","Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-RBM5-P1",//i/m/img-1000-msm2-p0-1.jpg,,//i/m/img-1000-msm2-p0-1.jpg,,//i/m/img-1000-msm2-p0-1.jpg,,,,,,,,"Block after Info Column",,,,No,,,,,,,"Use config",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1000-RBM5-P1ABX,,Default,simple,"Default Category/Clothing & Fashion/Pahadi Topi,Default Category/Clothing & Fashion,Default Category/Best Seller,Default Category/Best Seasonal",base,"Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-RBM5-P1ABX",,,,1,"Taxable Goods","Catalog, Search",519,,,,,"Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-RBM5-P1ABX","Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-RBM5-P1ABX","Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-RBM5-P1ABX",//i/m/img-1000-msm2-p0-1.jpg,,//i/m/img-1000-msm2-p0-1.jpg,,//i/m/img-1000-msm2-p0-1.jpg,,,,,,,,"Block after Info Column",,,,No,,,,,,,"Use config",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1000-RBM7,,Default,configurable,"Default Category/Clothing & Fashion/Pahadi Topi,Default Category/Clothing & Fashion,Default Category/Best Seller,Default Category/Best Seasonal",base,"Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody",,"Recognizes a protein of ~140kDa, identified as N-Cadherin (NCAD), also known as CD325. NCAD is a member of the Cadherin superfamily, and consists of five extracellular repeats, a transmembrane domain and a cytoplasmic domain. CD325 deficient mice die at day 10 of gestation and embryos display major heart defects and malformed neural tubes and somites. Consistent with this, CD325 has been implicated in several aspects of cardiac development including the precardiac mesoderm, establishment of left-right symmetry and cardiac looping morphogenesis. Furthermore, CD325 is normally involved in inducing cell cycle arrest and its expression is frequently deregulated in cancer cells.Studies have linked N-cadherin to cancer metastasis by showing the aggressive tumor cells had preferentially turned on N-cadherin as opposed to E- or P-cadherin.",,1,"Taxable Goods","Catalog, Search",,,,,n-cadherin-cadherin-2-cd325-ncad-6,"Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody","Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody","Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody",//i/m/img-1000-msm2-p0-1.jpg,,//i/m/img-1000-msm2-p0-1.jpg,,//i/m/img-1000-msm2-p0-1.jpg,,,,,,,,"Block after Info Column",,,,"Use config",,,,,,,"Use config",,"additional_information=<div class=""product-details"">
+                <h3>Additional Information</h3>
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Clone
+                        </div>
+                        <div class=""details__data"">
+                            
+                            CDH2/6857R                       </div>
+                    </div>
+                                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Chromosome Location
+                        </div>
+                        <div class=""details__data"">
+                            18q11.2                        </div>
+                    </div>
+                                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Mol. Weight of Antigen
+                        </div>
+                        <div class=""details__data"">
+                            130-140kDa                        </div>
+                    </div>
+                            </div>
+                            ,application=Immunohistochemistry (IHC),Western Blot (WB),check_delivery_enable=Enabled,closure=zippers,custom_details=Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book,Custom_Stock_Color=Red,Custom_Stock_Status=BEST SELLER,database_links=<div class=""product-details"">
+                <h3>Database Links</h3>
+                <div class=""details__row"">
+                    <div class=""details__label"">
+                        Entrez Gene ID
+                    </div>
+                    <div class=""details__data"">
+                        <a href=""http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?db=gene&cmd=Retrieve&dopt=Graphics&list_uids=1000"" target=""_blank"" rel=""noopener"">1000</a>
+                    </div>
+                </div>
+                                <div class=""details__row"">
+                    <div class=""details__label"">
+                        SwissProt
+                    </div>
+                    <div class=""details__data"">
+                        <a href=""http://www.uniprot.org/uniprot/P19022"" target=""_blank"" rel=""noopener"">P19022</a>
+                    </div>
+                </div>
+            </div>,dropdown_function=<div class=""single-product__tabs""> 
+    <div class=""single-product__content-block"">
+        <h3 class=""toggle-trigger"">Functions</h3>
+        <div class=""content-block__text"">
+            <ul>                        
+                <li>Calcium-dependent cell adhesion protein; preferentially mediates homotypic cell-cell adhesion by dimerization with a CDH2 chain from another cell. Cadherins may thus contribute to the sorting of heterogeneous cell types. Acts as a regulator of neural stem cells quiescence by mediating anchorage of neural stem cells to ependymocytes in the adult subependymal zone: upon cleavage by MMP24, CDH2-mediated anchorage is affected, leading to modulate neural stem cell quiescence. Plays a role in cell-to-cell junction formation between pancreatic beta cells and neural crest stem (NCS) cells, promoting the formation of processes by NCS cells (By similarity). CDH2 may be involved in neuronal recognition mechanism. In hippocampal neurons, may regulate dendritic spine density.</li>                    
+            </ul>                
+        </div>
+    </div>
+    <div class=""single-product__content-block"">
+        <h3 class=""toggle-trigger"">Key References</h3>
+        <div class=""content-block__text"">
+            <ul>                        
+                <li>Wahl, JK III et al.N-cadherin-catenin complexes form prior to cleavage of the proregion and transport to the plasma membrane. J Biol Chem. 2003, 278(19):17269-76.</li>                                                                
+            </ul>                
+        </div>
+    </div>
+    <div class=""single-product__content-block"">
+        <h3 class=""toggle-trigger"">PubMed Links</h3>
+        <div class=""content-block__text content-block__text--max"">
+            <ul class=""link-table"">
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/2701935/"">https://pubmed.ncbi.nlm.nih.gov/2701935/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/2216790/"">https://pubmed.ncbi.nlm.nih.gov/2216790/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/1500442/"">https://pubmed.ncbi.nlm.nih.gov/1500442/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/14702039/"">https://pubmed.ncbi.nlm.nih.gov/14702039/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/16177791/"">https://pubmed.ncbi.nlm.nih.gov/16177791/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/15489334/"">https://pubmed.ncbi.nlm.nih.gov/15489334/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/2384753/"">https://pubmed.ncbi.nlm.nih.gov/2384753/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/7959764/"">https://pubmed.ncbi.nlm.nih.gov/7959764/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/16007225/"">https://pubmed.ncbi.nlm.nih.gov/16007225/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/19159218/"">https://pubmed.ncbi.nlm.nih.gov/19159218/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/26091039/"">https://pubmed.ncbi.nlm.nih.gov/26091039/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/28169360/"">https://pubmed.ncbi.nlm.nih.gov/28169360/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/28280076/"">https://pubmed.ncbi.nlm.nih.gov/28280076/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/28326674/"">https://pubmed.ncbi.nlm.nih.gov/28326674/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/31585109/"">https://pubmed.ncbi.nlm.nih.gov/31585109/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/31650526/"">https://pubmed.ncbi.nlm.nih.gov/31650526/</a>
+                </li>                                                                
+            </ul>
+        </div>
+    </div>
+    <div class=""single-product__content-block"">
+        <h3 class=""toggle-trigger"">Storage & Stability</h3>
+        <div class=""content-block__text open"">
+          Antibody with azide - store at 2 to 8�C. Antibody without azide - store at -20 to -80�C. Antibody is stable for 24 months. Non-hazardous. No MSDS required.               
+        </div>
+    </div>
+    <div class=""single-product__content-block"">
+        <h3 class=""toggle-trigger"">Limitations</h3>
+        <div class=""content-block__text"">
+           This antibody is available for research use only and is not approved for use in diagnosis.             
+        </div>
+    </div>
+    <div class=""single-product__content-block"">
+        <h3 class=""toggle-trigger"">Supplied as</h3>
+        <div class=""content-block__text"">
+            200ug/ml of Ab purified from Bioreactor Concentrate by Protein A/G. Prepared in 10mM PBS with 0.05% BSA & 0.05% azide. Also available WITHOUT BSA & azide at 1.0mg/ml.              
+        </div>
+    </div>
+    <div class=""single-product__content-block"">
+        <h3 class=""toggle-trigger"">Warranty</h3>
+        <div class=""content-block__text"">
+          There are no warranties, expressed or implied, which extend beyond this description. Company is not liable for any personal injury or economic loss resulting from this product.            
+        </div>
+    </div>
+    <div id=""reviews"" class=""woocommerce-Reviews single-product__content-block"">
+        <h3 class=""toggle-trigger"">Reviews    </h3>
+        <div class=""content-block__text"">
+            <div id=""comments"">
+                <p class=""woocommerce-noreviews"">There are no reviews yet.</p>
+            </div>
+            <div id=""review_form_wrapper"">
+                <div id=""review_form"">
+                    <div id=""respond"" class=""comment-respond"">
+                        <span id=""reply-title"" class=""comment-reply-title"">Be the first to review “Actin, Muscle Specific (Muscle Cell Marker) Antibody” 
+                            <small>
+                                <a rel=""nofollow"" id=""cancel-comment-reply-link"" href=""/product/actin-muscle-specific-muscle-cell-marker-3/#respond"" style=""display:none;"">Cancel reply</a>
+                            </small>
+                        </span>
+                        <form action=""https://neobiodev.wpenginepowered.com/wp-comments-post.php?wpe-comment-post=neobiodev"" method=""post"" id=""commentform"" class=""comment-form"" data-hs-cf-bound=""true"">
+                            <p class=""comment-notes"">
+                                <span id=""email-notes"">Your email address will not be published.</span> 
+                                <span class=""required-field-message"">Required fields are marked 
+                                    <span class=""required"">*</span>
+                                </span>
+                            </p>
+                            <div class=""comment-form-rating"">
+                                <label for=""rating"">Your rating&nbsp;
+                                    <span class=""required"">*</span>
+                                </label>
+                                <p class=""stars"">						
+                                    <span>							
+                                        <a class=""star-1"" href=""#"">1</a>							
+                                        <a class=""star-2"" href=""#"">2</a>							
+                                        <a class=""star-3"" href=""#"">3</a>							
+                                        <a class=""star-4"" href=""#"">4</a>							
+                                        <a class=""star-5"" href=""#"">5</a>						
+                                    </span>					
+                                </p>
+                                <select name=""rating"" id=""rating"" required="""" style=""display: none;"">
+                                    <option value="""">Rate…</option>
+                                    <option value=""5"">Perfect</option>
+                                    <option value=""4"">Good</option>
+                                    <option value=""3"">Average</option>
+                                    <option value=""2"">Not that bad</option>
+                                    <option value=""1"">Very poor</option>
+                                </select>
+                            </div>
+                            <p class=""comment-form-comment"">
+                                <label for=""comment"">Your review&nbsp;
+                                    <span class=""required"">*</span>
+                                </label>
+                                <textarea id=""comment"" name=""comment"" cols=""45"" rows=""8"" required=""""></textarea>
+                            </p>
+                            <p class=""comment-form-author"">
+                                <label for=""author"">Name&nbsp;
+                                    <span class=""required"">*</span>
+                                </label>
+                                <input id=""author"" name=""author"" type=""text"" value="""" size=""30"" required="""">
+                            </p>
+                            <p class=""comment-form-email"">
+                                <label for=""email"">Email&nbsp;
+                                    <span class=""required"">*</span>
+                                </label>
+                                <input id=""email"" name=""email"" type=""email"" value="""" size=""30"" required="""">
+                            </p>
+                            <p class=""comment-form-cookies-consent"">
+                                <input id=""wp-comment-cookies-consent"" name=""wp-comment-cookies-consent"" type=""checkbox"" value=""yes""> 
+                                <label for=""wp-comment-cookies-consent"">Save my name, email, and website in this browser for the next time I comment.</label>
+                            </p>
+                            <p class=""form-submit"">
+                                <input name=""submit"" type=""submit"" id=""submit"" class=""submit"" value=""Submit""> 
+                                <input type=""hidden"" name=""comment_post_ID"" value=""125945"" id=""comment_post_ID"">
+                                <input type=""hidden"" name=""comment_parent"" id=""comment_parent"" value=""0"">
+                            </p>
+                            <p style=""display: none;"">
+                                <input type=""hidden"" id=""akismet_comment_nonce"" name=""akismet_comment_nonce"" value=""00d6cbf22f"">
+                            </p>
+                            <p style=""display: none !important;"" class=""akismet-fields-container"" data-prefix=""ak_"">
+                                <label>Δ
+                                    <textarea name=""ak_hp_textarea"" cols=""45"" rows=""8"" maxlength=""100""></textarea>
+                                </label>
+                                <input type=""hidden"" id=""ak_js_1"" name=""ak_js"" value=""1712141724976"">
+                                <script>document.getElementById( ""ak_js_1"" ).setAttribute( ""value"", ( new Date() ).getTime() );</script>
+                            </p>
+                        </form>	
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>,gene=CDH2,gst_source=None,gst_source_after_minprice=None,host=Rabbit,isotype=
+IgG ,is_featured=No,manufacturer_image=//i/m/img-1000-msm2-p0-1.jpg,manufacturer_name=Denim,manufacturer_url=http://staging.hoyeasy.com/,mp_exclude_sitemap=No,note=
+30 min at RT. Staining of formalin-fixed tissues requires heating tissue sections in 10mM Tris with 1mM EDTA, pH 9.0, for 45 min at 95�C followed by cooling at RT for 20 minutes,, ,product_properties_targets=<div class=""product-details"">
+
+                <h3>Product Properties & Targets</h3>
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Antibody Type
+                        </div>
+                        <div class=""details__data"">
+                        <a href=""https://neobiodev.wpenginepowered.com/antibody-type/primary-antibodies/monoclonals/mouse-monoclonals/"">Rabbit Monoclonals,Recombinant Rabbit Monoclonals</a>                        </div>
+                    </div>
+                
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Host
+                        </div>
+                        <div class=""details__data"">
+                            <span>Rabbit</span>                        </div>
+                    </div>
+                
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Applications
+                        </div>
+                        <div class=""details__data"">
+                            <a href=""https://neobiodev.wpenginepowered.com/application/flow-cytometry/"" class="""">Immunohistochemistry, Western Blot</a>                       </div>
+                    </div>
+                
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Species Reactivity
+                        </div>
+                        <div class=""details__data"">
+                            <a href=""https://neobiodev.wpenginepowered.com/species-reactivity/human/"" class="""">Human</a>                      </div>
+                    </div>
+                
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Research Areas
+                        </div>
+                        <div class=""details__data"">
+                            <a href=""https://neobiodev.wpenginepowered.com/research-area/cardiovascular/"" class="""">Cardiovascular</a>, <a href=""https://neobiodev.wpenginepowered.com/research-area/developmental-biology/"" class="""">Developmental Biology</a>, <a href=""https://neobiodev.wpenginepowered.com/research-area/mesenchymal-stem-cell-differentiation/"" class="""">Mesenchymal Stem Cell Differentiation</a>                        </div>
+                    </div>
+                
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Isotype / Light Chain
+                        </div>
+                        <div class=""details__data"">
+                            <span>IgG</span> / <span>Kappa</span>                        </div>
+                    </div>
+                
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Cellular Localization
+                        </div>
+                        <div class=""details__data"">
+                            <span>Cell junction</span>, <span>Cell membrane</span>, <span>Cell surface</span>, <span>Sarcolemma</span>                        </div>
+                    </div>
+                
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Gene Name
+                        </div>
+                        <div class=""details__data"">
+                            <a href=""https://neobiodev.wpenginepowered.com/gene-name/cdh2/"" class="""">CDH2</a>                        </div>
+                    </div>
+                
+                
+                <div class=""details__row"">
+                    <div class=""details__label"">
+                        Positive Control
+                    </div>
+                    <div class=""details__data"">
+                        Human heart, pancreas or cerebral cortex (IHC).                   </div>
+                </div> <div class=""details__row"">
+                    <div class=""details__label"">
+                        Immunogen
+                    </div>
+                    <div class=""details__data"">
+                       Recombinant full-length human CDH2 protein                    </div>
+                </div>
+                                <div class=""details__row"">
+                    <div class=""details__label"">
+                        Alternate Names
+                    </div>
+                    <div class=""details__data"">
+                    Cadherin-2, CDw325, Neural cadherin, Cadherin-2 N cadherin neuronal; Cadherin-2 type 1; Cadherin-2; Calcium dependent adhesion protein neuronal; CD325; CDH2; CDHN; CDw325; N-Cadherin; NCAD                   </div>
+                </div>
+                            </div>,protocol= 
+                            Immunohistochemistry Protocol,
+                            Western Blot Protocol,reactivity= Human, Rabbit,sm_featured=No,tested_dillution=1-2ug/ml,2-4ug/ml",0,0,1,0,0,1,1,1,10000,1,1,1,1,1,1,1,1,1,0,0,0,"HE-GP-001,HE-GP-002,HE-GP-003,HE-GP-004,HE-GP-005,HE-GP-006,HE-GP-007,HE-GF-11,HE-GF-12,HE-GF-13","1,2,3,4,5,6,7,8,9,10",,,,,"//i/m/img-1000-msm2-p0-1.jpg,//i/m/img-1000-msm2-p0-2.jpg,//i/m/img-1000-msm2-p0-3.jpg,//i/m/img-1000-msm2-p0-2-jpeg-ezgif.com-webp-to-jpg-converter.jpg",,,,,,,,,,,,,"sku=1000-RBM7-P1ABX,size=M|sku=1000-RBM7-P1,size=L|sku=1000-RBM7-P0,size=XL",size=Size,
+1000-RBM7-P0,,Default,simple,"Default Category/Clothing & Fashion/Pahadi Topi,Default Category/Clothing & Fashion,Default Category/Best Seller,Default Category/Best Seasonal",base,"Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-RBM7-P0",,,,1,"Taxable Goods","Catalog, Search",229,,,,,"Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-RBM7-P0","Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-RBM7-P0","Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-RBM7-P0",//i/m/img-1000-msm2-p0-1.jpg,,//i/m/img-1000-msm2-p0-1.jpg,,//i/m/img-1000-msm2-p0-1.jpg,,,,,,,,"Block after Info Column",,,,No,,,,,,,"Use config",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1000-RBM7-P1,,Default,simple,"Default Category/Clothing & Fashion/Pahadi Topi,Default Category/Clothing & Fashion,Default Category/Best Seller,Default Category/Best Seasonal",base,"Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-RBM7-P1",,,,1,"Taxable Goods","Catalog, Search",519,,,,,"Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-RBM7-P1","Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-RBM7-P1","Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-RBM7-P1",//i/m/img-1000-msm2-p0-1.jpg,,//i/m/img-1000-msm2-p0-1.jpg,,//i/m/img-1000-msm2-p0-1.jpg,,,,,,,,"Block after Info Column",,,,No,,,,,,,"Use config",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1000-RBM7-P1ABX,,Default,simple,"Default Category/Clothing & Fashion/Pahadi Topi,Default Category/Clothing & Fashion,Default Category/Best Seller,Default Category/Best Seasonal",base,"Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-RBM7-P1ABX",,,,1,"Taxable Goods","Catalog, Search",519,,,,,"Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-RBM7-P1ABX","Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-RBM7-P1ABX","Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-RBM7-P1ABX",//i/m/img-1000-msm2-p0-1.jpg,,//i/m/img-1000-msm2-p0-1.jpg,,//i/m/img-1000-msm2-p0-1.jpg,,,,,,,,"Block after Info Column",,,,No,,,,,,,"Use config",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1000-MSM4,,Default,configurable,"Default Category/Clothing & Fashion/Pahadi Topi,Default Category/Clothing & Fashion,Default Category/Best Seller,Default Category/Best Seasonal",base,"Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody",,"Recognizes a protein of ~140kDa, identified as N-Cadherin (NCAD), also known as CD325. NCAD is a member of the Cadherin superfamily, and consists of five extracellular repeats, a transmembrane domain and a cytoplasmic domain. CD325 deficient mice die at day 10 of gestation and embryos display major heart defects and malformed neural tubes and somites. Consistent with this, CD325 has been implicated in several aspects of cardiac development including the precardiac mesoderm, establishment of left-right symmetry and cardiac looping morphogenesis. Furthermore, CD325 is normally involved in inducing cell cycle arrest and its expression is frequently deregulated in cancer cells.Studies have linked N-cadherin to cancer metastasis by showing the aggressive tumor cells had preferentially turned on N-cadherin as opposed to E- or P-cadherin.",,1,"Taxable Goods","Catalog, Search",,,,,n-cadherin-cadherin-2-cd325-ncad-4,"Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody","Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody","Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody",//i/m/img-1000-msm2-p0-1.jpg,,//i/m/img-1000-msm2-p0-1.jpg,,//i/m/img-1000-msm2-p0-1.jpg,,,,,,,,"Block after Info Column",,,,"Use config",,,,,,,"Use config",,"additional_information=<div class=""product-details"">
+                <h3>Additional Information</h3>
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Clone
+                        </div>
+                        <div class=""details__data"">
+                            
+rCDH2/1426                        </div>
+                    </div>
+                                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Chromosome Location
+                        </div>
+                        <div class=""details__data"">
+                            18q11.2                        </div>
+                    </div>
+                                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Mol. Weight of Antigen
+                        </div>
+                        <div class=""details__data"">
+                            130-140kDa                        </div>
+                    </div>
+                            </div>,application=Immunohistochemistry (IHC)),check_delivery_enable=Enabled,closure=zippers,custom_details=Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book,Custom_Stock_Color=Red,Custom_Stock_Status=BEST SELLER,database_links=<div class=""product-details"">
+                <h3>Database Links</h3>
+                <div class=""details__row"">
+                    <div class=""details__label"">
+                        Entrez Gene ID
+                    </div>
+                    <div class=""details__data"">
+                        <a href=""http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?db=gene&cmd=Retrieve&dopt=Graphics&list_uids=1000"" target=""_blank"" rel=""noopener"">1000</a>
+                    </div>
+                </div>
+                                <div class=""details__row"">
+                    <div class=""details__label"">
+                        SwissProt
+                    </div>
+                    <div class=""details__data"">
+                        <a href=""http://www.uniprot.org/uniprot/P19022"" target=""_blank"" rel=""noopener"">P19022</a>
+                    </div>
+                </div>
+            </div>,dropdown_function=<div class=""single-product__tabs""> 
+    <div class=""single-product__content-block"">
+        <h3 class=""toggle-trigger"">Functions</h3>
+        <div class=""content-block__text"">
+            <ul>                        
+                <li>Calcium-dependent cell adhesion protein; preferentially mediates homotypic cell-cell adhesion by dimerization with a CDH2 chain from another cell. Cadherins may thus contribute to the sorting of heterogeneous cell types. Acts as a regulator of neural stem cells quiescence by mediating anchorage of neural stem cells to ependymocytes in the adult subependymal zone: upon cleavage by MMP24, CDH2-mediated anchorage is affected, leading to modulate neural stem cell quiescence. Plays a role in cell-to-cell junction formation between pancreatic beta cells and neural crest stem (NCS) cells, promoting the formation of processes by NCS cells (By similarity). CDH2 may be involved in neuronal recognition mechanism. In hippocampal neurons, may regulate dendritic spine density.</li>                    
+            </ul>                
+        </div>
+    </div>
+    <div class=""single-product__content-block"">
+        <h3 class=""toggle-trigger"">Key References</h3>
+        <div class=""content-block__text"">
+            <ul>                        
+                <li>Wahl, JK III et al. N-cadherin-catenin complexes form prior to cleavage of the proregion and transport to the plasma membrane. J Biol Chem. 2003, 278(19):17269-7</li>                                                                
+            </ul>                
+        </div>
+    </div>
+    <div class=""single-product__content-block"">
+        <h3 class=""toggle-trigger"">PubMed Links</h3>
+        <div class=""content-block__text content-block__text--max"">
+            <ul class=""link-table"">
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/2701935/"">https://pubmed.ncbi.nlm.nih.gov/2701935/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/2216790/"">https://pubmed.ncbi.nlm.nih.gov/2216790/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/1500442/"">https://pubmed.ncbi.nlm.nih.gov/1500442/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/14702039/"">https://pubmed.ncbi.nlm.nih.gov/14702039/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/16177791/"">https://pubmed.ncbi.nlm.nih.gov/16177791/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/15489334/"">https://pubmed.ncbi.nlm.nih.gov/15489334/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/2384753/"">https://pubmed.ncbi.nlm.nih.gov/2384753/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/7959764/"">https://pubmed.ncbi.nlm.nih.gov/7959764/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/16007225/"">https://pubmed.ncbi.nlm.nih.gov/16007225/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/19159218/"">https://pubmed.ncbi.nlm.nih.gov/19159218/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/26091039/"">https://pubmed.ncbi.nlm.nih.gov/26091039/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/28169360/"">https://pubmed.ncbi.nlm.nih.gov/28169360/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/28280076/"">https://pubmed.ncbi.nlm.nih.gov/28280076/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/28326674/"">https://pubmed.ncbi.nlm.nih.gov/28326674/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/31585109/"">https://pubmed.ncbi.nlm.nih.gov/31585109/</a>
+                </li>                                                    
+                <li>
+                    <a href=""https://pubmed.ncbi.nlm.nih.gov/31650526/"">https://pubmed.ncbi.nlm.nih.gov/31650526/</a>
+                </li>                                                                
+            </ul>
+        </div>
+    </div>
+    <div class=""single-product__content-block"">
+        <h3 class=""toggle-trigger"">Storage & Stability</h3>
+        <div class=""content-block__text open"">
+          Antibody with azide - store at 2 to 8�C. Antibody without azide - store at -20 to -80�C. Antibody is stable for 24 months. Non-hazardous. No MSDS required.                
+        </div>
+    </div>
+    <div class=""single-product__content-block"">
+        <h3 class=""toggle-trigger"">Limitations</h3>
+        <div class=""content-block__text"">
+            This antibody is available for research use only and is not approved for use in diagnosis.               
+        </div>
+    </div>
+    <div class=""single-product__content-block"">
+        <h3 class=""toggle-trigger"">Supplied as</h3>
+        <div class=""content-block__text"">
+            200ug/ml of Ab purified from Bioreactor Concentrate by Protein A/G. Prepared in 10mM PBS with 0.05% BSA & 0.05% azide. Also available WITHOUT BSA & azide at 1.0mg/ml.              
+        </div>
+    </div>
+    <div class=""single-product__content-block"">
+        <h3 class=""toggle-trigger"">Warranty</h3>
+        <div class=""content-block__text"">
+           There are no warranties, expressed or implied, which extend beyond this description. Company is not liable for any personal injury or economic loss resulting from this product.               
+        </div>
+    </div>
+    <div id=""reviews"" class=""woocommerce-Reviews single-product__content-block"">
+        <h3 class=""toggle-trigger"">Reviews    </h3>
+        <div class=""content-block__text"">
+            <div id=""comments"">
+                <p class=""woocommerce-noreviews"">There are no reviews yet.</p>
+            </div>
+            <div id=""review_form_wrapper"">
+                <div id=""review_form"">
+                    <div id=""respond"" class=""comment-respond"">
+                        <span id=""reply-title"" class=""comment-reply-title"">Be the first to review “Actin, Muscle Specific (Muscle Cell Marker) Antibody” 
+                            <small>
+                                <a rel=""nofollow"" id=""cancel-comment-reply-link"" href=""/product/actin-muscle-specific-muscle-cell-marker-3/#respond"" style=""display:none;"">Cancel reply</a>
+                            </small>
+                        </span>
+                        <form action=""https://neobiodev.wpenginepowered.com/wp-comments-post.php?wpe-comment-post=neobiodev"" method=""post"" id=""commentform"" class=""comment-form"" data-hs-cf-bound=""true"">
+                            <p class=""comment-notes"">
+                                <span id=""email-notes"">Your email address will not be published.</span> 
+                                <span class=""required-field-message"">Required fields are marked 
+                                    <span class=""required"">*</span>
+                                </span>
+                            </p>
+                            <div class=""comment-form-rating"">
+                                <label for=""rating"">Your rating&nbsp;
+                                    <span class=""required"">*</span>
+                                </label>
+                                <p class=""stars"">						
+                                    <span>							
+                                        <a class=""star-1"" href=""#"">1</a>							
+                                        <a class=""star-2"" href=""#"">2</a>							
+                                        <a class=""star-3"" href=""#"">3</a>							
+                                        <a class=""star-4"" href=""#"">4</a>							
+                                        <a class=""star-5"" href=""#"">5</a>						
+                                    </span>					
+                                </p>
+                                <select name=""rating"" id=""rating"" required="""" style=""display: none;"">
+                                    <option value="""">Rate…</option>
+                                    <option value=""5"">Perfect</option>
+                                    <option value=""4"">Good</option>
+                                    <option value=""3"">Average</option>
+                                    <option value=""2"">Not that bad</option>
+                                    <option value=""1"">Very poor</option>
+                                </select>
+                            </div>
+                            <p class=""comment-form-comment"">
+                                <label for=""comment"">Your review&nbsp;
+                                    <span class=""required"">*</span>
+                                </label>
+                                <textarea id=""comment"" name=""comment"" cols=""45"" rows=""8"" required=""""></textarea>
+                            </p>
+                            <p class=""comment-form-author"">
+                                <label for=""author"">Name&nbsp;
+                                    <span class=""required"">*</span>
+                                </label>
+                                <input id=""author"" name=""author"" type=""text"" value="""" size=""30"" required="""">
+                            </p>
+                            <p class=""comment-form-email"">
+                                <label for=""email"">Email&nbsp;
+                                    <span class=""required"">*</span>
+                                </label>
+                                <input id=""email"" name=""email"" type=""email"" value="""" size=""30"" required="""">
+                            </p>
+                            <p class=""comment-form-cookies-consent"">
+                                <input id=""wp-comment-cookies-consent"" name=""wp-comment-cookies-consent"" type=""checkbox"" value=""yes""> 
+                                <label for=""wp-comment-cookies-consent"">Save my name, email, and website in this browser for the next time I comment.</label>
+                            </p>
+                            <p class=""form-submit"">
+                                <input name=""submit"" type=""submit"" id=""submit"" class=""submit"" value=""Submit""> 
+                                <input type=""hidden"" name=""comment_post_ID"" value=""125945"" id=""comment_post_ID"">
+                                <input type=""hidden"" name=""comment_parent"" id=""comment_parent"" value=""0"">
+                            </p>
+                            <p style=""display: none;"">
+                                <input type=""hidden"" id=""akismet_comment_nonce"" name=""akismet_comment_nonce"" value=""00d6cbf22f"">
+                            </p>
+                            <p style=""display: none !important;"" class=""akismet-fields-container"" data-prefix=""ak_"">
+                                <label>Δ
+                                    <textarea name=""ak_hp_textarea"" cols=""45"" rows=""8"" maxlength=""100""></textarea>
+                                </label>
+                                <input type=""hidden"" id=""ak_js_1"" name=""ak_js"" value=""1712141724976"">
+                                <script>document.getElementById( ""ak_js_1"" ).setAttribute( ""value"", ( new Date() ).getTime() );</script>
+                            </p>
+                        </form>	
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>,gene=CDH2,gst_source=None,gst_source_after_minprice=None,host=Mouse,isotype=
+IgG1 / Kappa,is_featured=No,manufacturer_image=//i/m/img-1000-msm2-p0-1.jpg,manufacturer_name=Denim,manufacturer_url=http://staging.hoyeasy.com/,mp_exclude_sitemap=No,note=
+30 min at RT. Staining of formalin-fixed tissues requires heating tissue sections in 10mM Tris with 1mM EDTA, pH 9.0, for 45 min at 95�C followed by cooling at RT for 20 minutes ,product_properties_targets=<div class=""product-details"">
+
+                <h3>Product Properties & Targets</h3>
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Antibody Type
+                        </div>
+                        <div class=""details__data"">
+                        <a href=""https://neobiodev.wpenginepowered.com/antibody-type/primary-antibodies/monoclonals/mouse-monoclonals/"">Mouse Monoclonals,Recombinant Mouse Monoclonals</a>                        </div>
+                    </div>
+                
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Host
+                        </div>
+                        <div class=""details__data"">
+                            <span>Mouse</span>                        </div>
+                    </div>
+                
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Applications
+                        </div>
+                        <div class=""details__data"">
+                            <a href=""https://neobiodev.wpenginepowered.com/application/flow-cytometry/"" class="""">Immunohistochemistry</a>                       </div>
+                    </div>
+                
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Species Reactivity
+                        </div>
+                        <div class=""details__data"">
+                            <a href=""https://neobiodev.wpenginepowered.com/species-reactivity/human/"" class="""">Human</a>                      </div>
+                    </div>
+                
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Research Areas
+                        </div>
+                        <div class=""details__data"">
+                            <a href=""https://neobiodev.wpenginepowered.com/research-area/cardiovascular/"" class="""">Cardiovascular</a>, <a href=""https://neobiodev.wpenginepowered.com/research-area/developmental-biology/"" class="""">Developmental Biology</a>, <a href=""https://neobiodev.wpenginepowered.com/research-area/mesenchymal-stem-cell-differentiation/"" class="""">Mesenchymal Stem Cell Differentiation</a>                        </div>
+                    </div>
+                
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Isotype / Light Chain
+                        </div>
+                        <div class=""details__data"">
+                            <span>IgG1</span> / <span>Kappa</span>                        </div>
+                    </div>
+                
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Cellular Localization
+                        </div>
+                        <div class=""details__data"">
+                            <span>Cell junction</span>, <span>Cell membrane</span>, <span>Cell surface</span>, <span>Sarcolemma</span>                        </div>
+                    </div>
+                
+                                    <div class=""details__row"">
+                        <div class=""details__label"">
+                            Gene Name
+                        </div>
+                        <div class=""details__data"">
+                            <a href=""https://neobiodev.wpenginepowered.com/gene-name/cdh2/"" class="""">CDH2</a>                        </div>
+                    </div>
+                
+                
+                <div class=""details__row"">
+                    <div class=""details__label"">
+                        Positive Control
+                    </div>
+                    <div class=""details__data"">
+                        Human heart, pancreas or cerebral cortex (IHC).                   </div>
+                </div> <div class=""details__row"">
+                    <div class=""details__label"">
+                        Immunogen
+                    </div>
+                    <div class=""details__data"">
+                       Recombinant full-length human CDH2 protein                    </div>
+                </div>
+                                <div class=""details__row"">
+                    <div class=""details__label"">
+                        Alternate Names
+                    </div>
+                    <div class=""details__data"">
+                    Cadherin-2, CDw325, Neural cadherin, Cadherin-2 N cadherin neuronal; Cadherin-2 type 1; Cadherin-2; Calcium dependent adhesion protein neuronal; CD325; CDH2; CDHN; CDw325; N-Cadherin; NCAD                   </div>
+                </div>
+                            </div>,protocol= Immunohistochemistry Protocol,reactivity= Human, Mouse,sm_featured=No,tested_dillution=1-2ug/ml",0,0,1,0,0,1,1,1,10000,1,1,1,1,1,1,1,1,1,0,0,0,"HE-GP-001,HE-GP-002,HE-GP-003,HE-GP-004,HE-GP-005,HE-GP-006,HE-GP-007,HE-GF-11,HE-GF-12,HE-GF-13","1,2,3,4,5,6,7,8,9,10",,,,,"//i/m/img-1000-msm2-p0-1.jpg,//i/m/img-1000-msm2-p0-2.jpg,//i/m/img-1000-msm2-p0-3.jpg,//i/m/img-1000-msm2-p0-2-jpeg-ezgif.com-webp-to-jpg-converter.jpg",,,,,,,,,,,,,"sku=1000-MSM4-P1ABX,size=M|sku=1000-MSM4-P1,size=L|sku=1000-MSM4-P0,size=XL",size=Size,
+1000-MSM4-P0,,Default,simple,"Default Category/Clothing & Fashion/Pahadi Topi,Default Category/Clothing & Fashion,Default Category/Best Seller,Default Category/Best Seasonal",base,"Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM4-P0",,,,1,"Taxable Goods","Catalog, Search",229,,,,,"Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM4-P0","Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM4-P0","Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM4-P0",//i/m/img-1000-msm2-p0-1.jpg,,//i/m/img-1000-msm2-p0-1.jpg,,//i/m/img-1000-msm2-p0-1.jpg,,,,,,,,"Block after Info Column",,,,No,,,,,,,"Use config",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1000-MSM4-P1,,Default,simple,"Default Category/Clothing & Fashion/Pahadi Topi,Default Category/Clothing & Fashion,Default Category/Best Seller,Default Category/Best Seasonal",base,"Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM4-P1",,,,1,"Taxable Goods","Catalog, Search",519,,,,,"Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM4-P1","Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM4-P1","Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM4-P1",//i/m/img-1000-msm2-p0-1.jpg,,//i/m/img-1000-msm2-p0-1.jpg,,//i/m/img-1000-msm2-p0-1.jpg,,,,,,,,"Block after Info Column",,,,No,,,,,,,"Use config",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1000-MSM4-P1ABX,,Default,simple,"Default Category/Clothing & Fashion/Pahadi Topi,Default Category/Clothing & Fashion,Default Category/Best Seller,Default Category/Best Seasonal",base,"Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM4-P1ABX",,,,1,"Taxable Goods","Catalog, Search",519,,,,,"Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM4-P1ABX","Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM4-P1ABX","Recombinant N-Cadherin / Cadherin-2 / CD325 (NCAD) Antibody - 1000-MSM4-P1ABX",//i/m/img-1000-msm2-p0-1.jpg,,//i/m/img-1000-msm2-p0-1.jpg,,//i/m/img-1000-msm2-p0-1.jpg,,,,,,,,"Block after Info Column",,,,No,,,,,,,"Use config",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

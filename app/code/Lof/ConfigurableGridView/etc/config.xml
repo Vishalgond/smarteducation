@@ -1,0 +1,17 @@
+<?xml version="1.0" ?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <lofconfigurablegridview>
+            <general>
+                <enabled>1</enabled>
+                <enable_customer_group>32000</enable_customer_group>
+            </general>
+            <grid_table_settings>
+                <hide_column_on_desktop/>
+                <hide_column_on_tablet>1</hide_column_on_tablet>
+                <hide_column_on_Mobile>0,1</hide_column_on_Mobile>
+                <total_summary>1</total_summary>
+            </grid_table_settings>
+        </lofconfigurablegridview>
+    </default>
+</config>

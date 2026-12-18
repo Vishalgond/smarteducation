@@ -1,0 +1,46 @@
+<?xml version="1.0" ?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+	<system>
+		<section id="lofconfigurablegridview" showInDefault="1" showInStore="1" showInWebsite="1" sortOrder="10" translate="label">
+			<label>Configurable Product Grid Table View</label>
+			<tab>landofcoder</tab>
+			<resource>Lof_ConfigurableGridView::config_lof_configurablegridview</resource>
+			<group id="general" showInDefault="1" showInStore="1" showInWebsite="1" sortOrder="10" translate="label">
+				<label>General Settings</label>
+				<field id="enabled" showInDefault="1" showInStore="1" showInWebsite="1" sortOrder="10" translate="label" type="select" canRestore="1">
+					<label>Enabled</label>
+					<comment/>
+					<source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+				</field>
+                <field id="enable_customer_group" showInDefault="1" showInStore="1" showInWebsite="1" sortOrder="10" translate="label" type="multiselect">
+                    <label>Enable For Customer Group(s)</label>
+                    <comment/>
+                    <source_model>Lof\ConfigurableGridView\Model\Config\Source\EnableCustomerGroup</source_model>
+                </field>
+			</group>
+            <group id="grid_table_settings" showInDefault="1" showInStore="1" showInWebsite="1" sortOrder="10" translate="label">
+                <label>Grid Table Settings</label>
+                <field id="hide_column_on_desktop" showInDefault="1" showInStore="1" showInWebsite="1" sortOrder="10" translate="label" type="multiselect" canRestore="1">
+                    <label>Hide Columns On Desktop</label>
+                    <comment/>
+                    <source_model>Lof\ConfigurableGridView\Model\Config\Source\DisplayColumn</source_model>
+                </field>
+                <field id="hide_column_on_tablet" showInDefault="1" showInStore="1" showInWebsite="1" sortOrder="10" translate="label" type="multiselect" canRestore="1">
+                    <label>Hide Columns On Tablet</label>
+                    <comment/>
+                    <source_model>Lof\ConfigurableGridView\Model\Config\Source\DisplayColumn</source_model>
+                </field>
+                <field id="hide_column_on_Mobile" showInDefault="1" showInStore="1" showInWebsite="1" sortOrder="10" translate="label" type="multiselect" canRestore="1">
+                    <label>Hide Columns On Mobile</label>
+                    <comment/>
+                    <source_model>Lof\ConfigurableGridView\Model\Config\Source\DisplayColumn</source_model>
+                </field>
+                <field id="total_summary" showInDefault="1" showInStore="1" showInWebsite="1" sortOrder="10" translate="label" type="select" canRestore="1">
+                    <label>Show Total Summary</label>
+                    <comment/>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+            </group>
+		</section>
+	</system>
+</config>

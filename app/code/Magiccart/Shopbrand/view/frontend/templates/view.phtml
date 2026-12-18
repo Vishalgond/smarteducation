@@ -1,0 +1,29 @@
+<?php
+$brand = $block->getBrand();
+if(!$brand) return;
+$helper =  $this->_helper;
+$image = $brand->getImage();
+$description = $this->getDescription();
+?>
+<!-- <h1 class="title"><?php echo $brand->getTitle(); ?></h1> -->
+<?php if($image) : ?>
+<div class="brand-view" style="padding-bottom:6%;">
+    <div class="image" id="brand-page-image">
+        <img class="img-responsive" src="<?= $helper->getMediaUrl($image) ?>" alt="<?= $brand->getTitle(); ?>" style="height: 120px;"/>
+    </div>
+    <?php endif; ?>
+    <?php echo $description ? '<div class="brand-description" id="description-brand">' . $description . '</div>' : ''; ?>
+</div>
+<style>
+    @media (min-width:769px){
+        #brand-page-image{
+            display:none;
+        }
+    }
+
+#description-brand  img{
+    width:100%;
+    height:300px;
+    padding-bottom:25px;
+}
+</style>

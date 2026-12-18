@@ -1,0 +1,528 @@
+<?php
+/**
+ * Copyright © 2016 Magento. All rights reserved.
+ * See COPYING.txt for license details.
+ */
+
+// @codingStandardsIgnoreFile
+
+/**
+ * @var \Magento\Theme\Block\Html\Header $block
+ */
+
+$_config     = $this->helper('Sm\Venuse\Helper\Data');
+$_configCore = $this->helper('Sm\Themecore\Helper\Data');
+$mediaSrc    = $_config->getMediaUrl();
+$logoMobile  = $_configCore->getGeneral('mobile_layout/logo_mobile');
+$menuType    = $_configCore->getGeneral('navigation_group/menu_style');
+$breakPoint  = $_configCore->getGeneral('mobile_layout/mobile_break_point');
+$objectManager = \Magento\Framework\App\ObjectManager::getInstance();
+$customerSession = $objectManager->get('Magento\Customer\Model\Session');
+$customerSession1 = $objectManager->create("Magento\Customer\Model\Session");
+$context = $objectManager->get('Magento\Framework\App\Http\Context');
+$isLoggedIn = $context->getValue(\Magento\Customer\Model\Context::CONTEXT_AUTH);
+?>
+
+<div class="header-mobile" id="sm-header-mobile" data-menutype="<?php echo $menuType; ?>"
+     data-breakpoint="<?php echo $breakPoint; ?>">
+    <div class="mobile-top" style="height: 65px !important">
+        <div class="container">
+            <div class="mobile-header-content">
+           
+                <div class="mobile-menu">
+                    <a id="btn-nav-mobile" class="nav-icon" onclick="showHide()" href="javascript:void(0);" style="background: #a0eaf1;
+					    padding: 20px 17.5px;
+					    height: 65px; border-radius: 0px; ">
+                        <span class="s-top" id="top-mob-navbar"></span>
+                        <span class="s-middle" id="middle-mob-navbar"></span>
+                        <span class="s-bottom" id="bottom-mob-navbar"></span>
+                        <i class="fa fa-search" id="search-menu"></i>
+                        <img id="sidebar-cross" src="/pub/media/wysiwyg/icon/cross.svg" style=" height: 18px;width: 18px;display: none;position: absolute;top: 35%;left: 35%;">
+                    </a>
+                </div>
+                <div class="mobile-user-icon" style="top: 4px; <?php if($customerSession->isLoggedIn() || $isLoggedIn) { ?> max-width: 6.5%;<?php }?>">
+                    <a href="/customer/account/login/referer/aHR0cDovL3N0YWdpbmcuaG95ZWFzeS5jb20v/" class="icon-user"><img src="/pub/media/wysiwyg/icon/user.svg" /></a>
+
+                    <?php if($customerSession->isLoggedIn() || $isLoggedIn) { ?>
+                       <!-- <a title="logout" style="position: absolute; left: 34px; top: 14.5px; width: 25px;" class="icon-user" href="/customer/account/logout/" data-post="{&quot;action&quot;:&quot;http:\/\/staging.hoyeasy.com\/customer\/account\/logout\/&quot;,&quot;data&quot;:{&quot;uenc&quot;:&quot;aHR0cDovL3N0YWdpbmcuaG95ZWFzeS5jb20vY3VzdG9tZXIvYWNjb3VudC8,&quot;}}"><img src="/pub/media/wysiwyg/icon/logout.png" /></a> -->
+                        <!-- <p style="margin-top: 12px;font-size: 12px;font-weight: bold;"><?php echo ucfirst(explode(' ', $customerSession1->getCustomer()->getName())[0]); ?></p> -->
+                    <?php } ?>
+                    
+                </div>    
+
+                <div class="mobile-logo" style="padding-top: 1px;">
+                    <a href="<?php echo $this->getUrl('') ?>">
+                        <img src="<?php echo $mediaSrc . 'logomobile/' . $logoMobile; ?>"
+                             width="<?php echo $_configCore->getGeneral('mobile_layout/logomobile_width'); ?>"
+                             height="<?php echo $_configCore->getGeneral('mobile_layout/logomobile_height'); ?>"/>
+                    </a>
+                </div>
+                
+                <div class="mobile-cart" style="top:7px !important">
+                    <!-- <div class="mobile-wishlist">
+                        <a href="/wishlist"><img src="/pub/media/wysiwyg/icon/heart.svg" /></a>
+                    </div>-->                    
+                    <div id="minicart-mobile" class="minicart-mobile">
+                        <span class="hidden"><?php echo __('Cart Mobile'); ?></span>
+                    </div>
+                    <div class="mobile-search" style="    background: lightgrey;height:65px;width: 70px;position: relative;right: -15px;text-align: center;float: right;top:-7px;">
+                        <a href="#" onclick="showSearchBox()" id="openSearch" style="height:65px;width: 70px;margin-left:0px;position: relative; "><label for="search-mobile"><img style="position:absolute;top:0px;left:0px;right:0px;bottom: 0px;margin:auto;width:25px;" src="/pub/media/wysiwyg/icon/search.svg" id="mobile-searchbox-icon" /></label></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- <?php if($customerSession->isLoggedIn() || $isLoggedIn) { ?>
+        <button style="position: absolute;z-index: 10;right: 0;text-align: center;width: 75px;border: none;color: red;border-radius: 50px; background:white; margin-top:4px;"><a href="/customer/account/logout/" style="color: red;">Logout</a></button>
+    <?php }?> -->
+    <div class="mobile-bottom" style="display:none;position:absolute;z-index:900;left:0;right:0;" data-aria="show">
+        <div class="container" >
+            <?php echo $this->getChildHtml("topSearchMobile"); ?>
+        </div>
+    </div>
+
+    <div class="sidebar-nav-mobile" id="sidebar-nav-mobile" style="margin-top: 64px;padding-top:13%;z-index:199;">
+    	
+    	<!-- <div class="sidebar-logo" style="text-align: center; padding-bottom:15px; ">
+		    	<a href="<?php //echo $this->getUrl('') ?>">
+                        <img src="<?php //echo $mediaSrc . 'logomobile/' . $logoMobile; ?>"
+                             width="<?php //echo $_configCore->getGeneral('mobile_layout/logomobile_width'); ?>"
+                             height="<?php // echo $_configCore->getGeneral('mobile_layout/logomobile_height'); ?>"/>
+                    </a>
+                </div> -->
+        <!-- <nav>
+            <div class="nav nav-tabs" id="nav-tab" role="tablist">
+                <a class="nav-item nav-link active" id="menu-mobile-tab" data-toggle="tab" href="#menu-mobile"
+                   role="tab" aria-controls="menu-mobile" aria-selected="true"><?php echo __('Menu') ?></a>
+            </div>
+        </nav> -->
+        <div class="mobile-bottom" style="position:absolute;z-index:900;left:0;right:0;top:0" data-aria="show">
+            <div class="container" >
+                <?php echo $this->getChildHtml("topSearchMobileNav"); ?>
+            </div>
+        </div>
+        <div class="tab-content-mobile" id="nav-tabContent">
+        <?php if($customerSession->isLoggedIn() || $isLoggedIn) { ?>
+            <p style="margin-top: 12px;font-size: 16px;font-weight: bold;">Welcome, <?php echo ucfirst(explode(' ', $customerSession1->getCustomer()->getName())[0]); ?><i class="fa fa-user" style="font-size:30px;float:right;"></i></p>
+        <?php } ?>
+            <div class="tab-panel fade show active" id="menu-mobile" role="tabpanel"
+                 aria-labelledby="menu-mobile-tab">
+                <?php echo $this->getChildHtml("nav.mobile"); ?>
+                <div class="nav-mobile-container sidebar-type">
+                    <nav id="navigation-mobile" class="navigation-mobile">
+                        <ul class="vertical-type  sm_megamenu_menu sm_megamenu_menu_black" data-jsapi="on">
+                            <li class="other-toggle sm_megamenu_lv1 sm_megamenu_drop parent">
+                                <a class="sm_megamenu_head sm_megamenu_drop " href="/trackingorder" id="sm_megamenu_30">
+                                    <span class="sm_megamenu_icon sm_megamenu_nodesc">
+                                        <span class="sm_megamenu_title">Track Order</span>
+                                    </span>
+                                </a>
+                            </li>
+                            <li class="other-toggle sm_megamenu_lv1 sm_megamenu_drop parent">
+                                <a class="sm_megamenu_head sm_megamenu_drop " href="/about-us" id="sm_megamenu_30">
+                                    <span class="sm_megamenu_icon sm_megamenu_nodesc">
+                                        <span class="sm_megamenu_title">About Us</span>
+                                    </span>
+                                </a>
+                            </li>
+                            <li class="other-toggle sm_megamenu_lv1 sm_megamenu_drop parent">
+                                <a class="sm_megamenu_head sm_megamenu_drop " href="/customer-service" id="sm_megamenu_30">
+                                    <span class="sm_megamenu_icon sm_megamenu_nodesc">
+                                        <span class="sm_megamenu_title">Customer Service</span>
+                                    </span>
+                                </a>
+                            </li>
+                            <li class="other-toggle sm_megamenu_lv1 sm_megamenu_drop parent">
+                            <?php if($customerSession->isLoggedIn() || $isLoggedIn) { ?>
+                                <a class="sm_megamenu_head sm_megamenu_drop " href="/customer/account/logout/" id="sm_megamenu_30">
+                                    <span class="sm_megamenu_icon sm_megamenu_nodesc">
+                                        <span class="sm_megamenu_title">Logout</span>
+                                        <i class="fa fa-sign-out" style="float:right; padding-top: 2%;"></i>
+                                    </span>
+                                </a>
+                            <?php }else{ ?>
+                                <a class="sm_megamenu_head sm_megamenu_drop " href="/customer/account/login/referer/aHR0cDovL3N0YWdpbmcuaG95ZWFzeS5jb20v/" id="sm_megamenu_30">
+                                    <span class="sm_megamenu_icon sm_megamenu_nodesc">
+                                        <span class="sm_megamenu_title">Log In</span>
+                                        <i class="fa fa-user" style="float:right; padding-top: 2%;"></i>
+                                    </span>
+                                </a>
+                            <?php }?>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+
+            <div class="tab-panel fade" id="account-mobile" role="tabpanel" aria-labelledby="account-mobile-tab">
+                <div id="customer-mobile"><span class="hidden"><?php echo __('Mobile Customer'); ?></span></div>
+            </div>
+
+            <div class="tab-panel fade" id="setting-mobile" role="tabpanel" aria-labelledby="setting-mobile-tab">
+                <?php
+                echo $this->getChildHtml("store.settings.language");
+                echo $this->getChildHtml("store.settings.currency");
+                ?>
+            </div>
+        </div>
+
+    </div>
+</div>
+<!-- <div class="customer-links" data-move="customer-mobile" style="float:right;">
+    <?php //echo $this->getChildHtml("header.links"); ?>
+</div> -->
+<script>
+   function showSearchBox()
+   {
+        var setAction = document.getElementsByClassName("mobile-bottom")[0].getAttribute("data-aria")
+
+        if(setAction =="show")
+        {
+            document.getElementsByClassName("mobile-bottom")[0].style.display = 'block'
+            document.getElementById("mobile-searchbox-icon").src="/pub/media/wysiwyg/icon/cross.svg"
+            document.getElementsByClassName("mobile-bottom")[0].setAttribute("data-aria","hide")
+            var hide = document.getElementById('html-body')
+            hide.classList.remove("show-sidebar-nav");
+            document.getElementById("top-mob-navbar").style.display='block';
+            document.getElementById("middle-mob-navbar").style.display='block';
+            document.getElementById("bottom-mob-navbar").style.display='block';
+            document.getElementById("search-menu").style.display='block';
+            document.getElementById("sidebar-cross").style.display='none';
+            document.getElementById("overlay-minicart").style.display='none';
+        }
+        else
+        {
+            document.getElementsByClassName("mobile-bottom")[0].style.display = 'none'
+            document.getElementById("mobile-searchbox-icon").src="/pub/media/wysiwyg/icon/search.svg"
+            document.getElementsByClassName("mobile-bottom")[0].setAttribute("data-aria","show")
+        }
+   }
+   function hideSideBar(){
+   	var hide = document.getElementById('html-body')
+   	hide.classList.remove("show-sidebar-nav");
+   }
+</script>
+<script>
+window.onscroll = function() {
+    alert('hello');
+    myFunction()};
+
+var header = document.getElementById("sm-header-mobile");
+var sticky = header.offsetTop;
+
+function myFunction() {
+  if (window.pageYOffset > sticky) {
+    header.classList.add("sticky-fix");
+  } else {
+    header.classList.remove("sticky-fix");
+  }
+}
+
+</script>
+<style type="text/css">
+.sticky-fix-mobile {
+  position: fixed;
+  top: 0;
+  right:0;
+  left:0;
+  z-index: 910;
+}
+
+.s-top{
+   
+    width: 19px !important;;
+    height: 2px !important;;
+    margin:5px 0px !important;
+}
+.s-middle{
+    
+    width: 16px !important;;
+    height: 2px !important;;
+    margin:5px 0px !important;
+}
+
+.s-bottom{
+    
+    width: 24px !important;;
+    height: 2.5px !important;;
+    margin:1px 0px !important;
+}
+
+.fa-search{
+    position:absolute;
+    left:35px;
+    top:24px;
+    font-size:15px;
+
+}
+@media (max-width:1022px){
+    body .page-main {
+        /* margin-top: 55px !important; */
+        overflow:hidden !important;
+    }
+}
+
+.minicart-mobile .minicart-wrapper .action.showcart .counter.qty {
+    background: #ff5501;
+    color: #ffffff;
+    height: 17px;
+    line-height: 17px;
+    border-radius: 10px;
+    display: inline-block;
+    min-width: 18px;
+    overflow: hidden;
+    text-align: center;
+    white-space: normal;
+}
+.minicart-mobile .minicart-wrapper .action.showcart .counter.qty{
+    position: absolute;
+    top:6px;
+    left:18px;
+}
+
+
+span.sm_megamenu_title_lv-2{
+        font-size: 17px;
+        font-weight: normal;
+}
+
+
+.sm_megamenu_head_item{
+    margin-top: -23px;
+    padding-left: 12px;
+}
+@media (max-width:1023px){  
+    .sm_megamenu_head_item{
+        border-right: 1px solid #ebebeb;
+    }
+}
+
+.header-mobile .navigation-mobile .sm_megamenu_menu > li .btn-submobile{
+    background: #e7eaed;
+    top: -3px;
+}
+
+.header-mobile .mobile-bottom .block-search-mobile .form.minisearch .field.search .input-text{
+        margin-top: 10px;
+        font-size: 16px;
+        border: 1px solid black !important;
+        -webkit-border-radius: 10px;
+}
+
+.header-mobile .mobile-bottom .block-search-mobile .form.minisearch .actions button{
+    padding-top: 10px;
+}
+
+
+.home-item,#navigation-mobile .horizontal-type{
+    display: none;
+}
+#navigation-mobile .vertical-type{
+    margin-top:1rem;
+}
+
+@media (max-width: 480px){
+    .banner-2 .banner-image{
+        background-image: url('http://staging.hoyeasy.com/media/wysiwyg/banner/new-banner.jpg');
+    }
+}
+
+.minicart-items{
+    display:block !important
+}
+
+.opc-block-summary .items-in-cart > .title:after {
+    display: none;
+}
+
+.opc-estimated-wrapper {
+    display: none;
+}
+.message.success{
+    margin: 0px;
+}
+
+
+.cms-index-index .page.messages {
+    text-align: unset;
+}
+
+@media (max-width: 480px){
+    .changeMinicartBg {
+        left: 11px;
+        width: 50px;
+        border-radius: 100%;
+    }
+
+    
+}
+
+@media (max-width: 820px){
+    .changeMinicartBg {
+        left: 11px;
+        width: 50px;
+    }
+}
+
+.minicart-mobile .minicart-wrapper .action.showcart {
+    margin-left: 12px;
+}
+
+@media (max-width:1023px){
+    #login-menu{
+        display:block !important;
+    }
+    .header-mobile .navigation-mobile .sm_megamenu_menu > li > div{
+        border-top: 1px solid #ebebeb !important;
+    }
+
+    .header-mobile .navigation-mobile .sm_megamenu_menu > li > a {
+        text-transform: capitalize;
+        font-size: 22px;
+    }
+
+    .sm_megamenu_head_item > .sm_megamenu_title > a{
+        font-size: 28px;
+    }
+
+    .header-mobile .navigation-mobile .sm_megamenu_menu > li {
+        border-bottom: 1px solid #ebebeb;
+        border-color: #f2f2f2;
+    }
+
+    .header-mobile .navigation-mobile .sm_megamenu_menu > li .sm_megamenu_col_6.sm_megamenu_firstcolumn {
+        border-right: 1px solid #ebebeb;
+    }
+
+    .header-mobile .navigation-mobile .sm_megamenu_menu > li .btn-submobile:before {
+        content:'\002B';
+        font-size: 20px;
+        font-weight: bold;
+    }
+    .header-mobile .navigation-mobile .sm_megamenu_menu > li.parent-active .btn-submobile:before{
+        content:'\2212';
+        font-size: 20px;
+        font-weight: bold;
+    }
+    .header-mobile .navigation-mobile .sm_megamenu_menu > li .btn-submobile{
+        width: 29px;
+        height: 29px;
+        text-align: center;
+        line-height: 25px;
+    }
+
+    span.sm_megamenu_title_lv-2{
+        font-size: 22px;
+    }
+
+    .sm_megamenu_title {
+        font-size: 22px !important;
+    }
+}
+
+@media (max-width: 768px){
+    .fieldset > .field > .label {
+         display: initial !important; 
+    }
+
+    .account.page-layout-2columns-left .column.main {
+        padding-left: 0px;
+    }
+
+    
+    .clear-mobile {
+        top: 20px;
+        right: 40px;
+    }
+
+    .mobile-search a {
+        display: inherit;
+        /*height: 65px;*/
+    }
+
+    .mobile-search {
+        display: inline-table;
+    }
+}
+
+@media (max-width: 420px){
+    .mobile-user-icon{
+        left: 21%;
+    }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1022px){
+    .mobile-user-icon{
+        right: 87%;
+        left: unset !important;
+    }
+}
+
+@media only screen and (min-width: 769px) and (max-width: 816px){
+    .cart-summary > .title {
+      font-weight: 500;
+      font-size: larger;
+    }
+}
+
+.header-mobile .navigation-mobile .sm_megamenu_menu > li > a:hover{
+    color: black;
+
+}
+
+@media (max-width: 767px){
+    .title-style-1 {
+        padding: 10px 0 0 !important;
+    }
+}
+
+.header-mobile .mobile-logo img {
+    max-height: 35px !important;
+    margin-top:16px !important;
+}
+.btn-submobile.btnsub-active{
+    background:#a0eaf1 !important;
+}
+
+@media (max-width:1023px){
+    .page.messages{
+        position: absolute;
+        z-index: 999;
+        width:100%;
+        top: 0;
+        left: 0;
+        right: 0;
+    }
+}
+</style>
+<script type="text/javascript">
+    function showHide(){
+        const bodyHasClass = document.body.classList.contains('show-sidebar-nav');
+        if (bodyHasClass) {
+            document.getElementById("top-mob-navbar").style.display='block';
+            document.getElementById("middle-mob-navbar").style.display='block';
+            document.getElementById("bottom-mob-navbar").style.display='block';
+            document.getElementById("search-menu").style.display='block';
+            document.getElementById("sidebar-cross").style.display='none';
+        } else {
+            document.getElementById("top-mob-navbar").style.display='none';
+            document.getElementById("middle-mob-navbar").style.display='none';
+            document.getElementById("bottom-mob-navbar").style.display='none';
+            document.getElementById("search-menu").style.display='none';
+            document.getElementById("sidebar-cross").style.display='block';
+            document.getElementById("mobile-searchbox-icon").src="/pub/media/wysiwyg/icon/search.svg"
+            document.getElementsByClassName("mobile-bottom")[0].style.display = 'none'
+        }
+    }
+    
+</script>
+<!-- <script>
+    require(['jquery', 'jquery/ui'], function($){
+        $(document).ready( function() {
+            // setTimeout(function(){
+                $('.messages').show().delay(5000).fadeOut();
+            // }, 3000);
+        });
+    });
+</script> -->
+

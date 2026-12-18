@@ -1,0 +1,97 @@
+<?php
+/**
+ * Copyright © Magento, Inc. All rights reserved.
+ * See COPYING.txt for license details.
+ */
+
+// phpcs:disable Magento2.Templates.ThisInTemplate
+?>
+<div class="actions">
+    <?php $_order = $block->getOrder() ?>
+    <?php if ($this->helper(\Magento\Sales\Helper\Reorder::class)->canReorder($_order->getEntityId())) : ?>
+        <a href="#" data-post='<?=
+        /* @noEscape */ $this->helper(\Magento\Framework\Data\Helper\PostHelper::class)
+            ->getPostData($block->getReorderUrl($_order))
+        ?>' class="action order reorder" id="order-reorder">
+            <span><?= $block->escapeHtml(__('Reorder')) ?></span>
+        </a>
+        <a href="/trackingorder?id=<?php echo $block->escapeHtml($_order->getRealOrderId());?>" class="trackorder">Track Order</a>
+    <?php endif ?>
+    <?php if(($_order->getStatusLabel() == 'Processing' || $_order->getStatusLabel() == 'Pending') && $this->helper(\Ksolves\CancelOrder\Helper\Data::class)->getOrderRequest($_order->getEntityId()) == 'false') : ?>
+      <a  class="cancel" href="#" onclick='openPopup()' >
+        <span>
+          <?php if($this->helper(\Ksolves\CancelOrder\Helper\Data::class)->getGeneralConfig('button_text')!= '') : ?>
+              <?=
+                  $block->escapeHtml(__($this->helper(\Ksolves\CancelOrder\Helper\Data::class)->getGeneralConfig('button_text'))) ?>
+          <?php else: ?>
+              <?= $block->escapeHtml(__('Cancel Order')); ?>
+          <?php endif ; ?>
+       </span>
+      </a>
+      <div id="popup-modal-ordercancel" style="display:none;">
+            <p class="popup-lable"> Are you sure to cancel your order?</p>
+            <form action=""  method="post" id="cancel-request"  enctype="multipart/form-data" autocomplete="off"      data-mage-init='{ "validation":{}}' >
+
+                <textarea id='comment' maxlength="350" name = 'comment' required="true" class='comment' placeholder='Please specify the reason for order cancelling.' ></textarea>
+                <p class="message-lable" id='message'><?= $block->escapeHtml(__($this->helper(\Ksolves\CancelOrder\Helper\Data::class)->getGeneralConfig('popup_text'))) ?></p>
+
+            </form>
+
+      </div>
+
+  <?php elseif ($_order->getStatusLabel() == 'Processing' && $this->helper(\Ksolves\CancelOrder\Helper\Data::class)->getOrderRequest($_order->getEntityId()) == 'true') : ?>
+    Order Cancellation in progress...
+  <?php endif ?>
+    <a href="<?= $block->escapeUrl($block->getPrintUrl($_order)) ?>"
+       class="action print"
+       target="_blank"
+       rel="noopener" id="print-order">
+        <span><?= $block->escapeHtml(__('Print Order')) ?></span>
+    </a>
+    <?= $block->getChildHtml() ?>
+</div>
+<style type="text/css">
+    @media (max-width: 768px){
+        .order-actions-toolbar .actions .print{
+            top:0;
+        }
+
+        .order-status{
+            margin-top: 32px;
+            padding-top:10px;
+        }
+        /* #print-order{
+            margin-left: 8px;
+        } */
+    }
+
+    @media (min-width: 769px){
+       #order-reorder{
+         margin-left: 5px;
+       }
+    }
+    @media(max-width:464px){
+    #print-order{
+        white-space: nowrap;
+        top: 15px !important;
+      }
+    }
+    a.cancel, a.reorder,a.trackorder,#print-order,#order-reorder{
+        border: 1px solid #ddd;
+        border-radius: 50px;
+        padding: 5px 15px;
+        background: #f7f7f7;
+        color: black;
+        margin-right:10px;
+    }
+
+    @media (max-width:360px){
+        a.cancel, a.reorder,a.trackorder,#print-order,#order-reorder{
+            margin-right:3px;
+        } 
+    }
+
+    a.cancel:hover, a.reorder:hover,a.trackorder:hover{
+        background: #a0eaf1;
+    }
+</style>

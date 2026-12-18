@@ -1,0 +1,158 @@
+a:4:{s:4:"hash";s:0:"";s:5:"mtime";i:1726725833;s:6:"expire";i:1726812233;s:4:"tags";s:79:"a93_BLOCK_HTML,a93_MAGICCART_BRAND_WIDGET,a93_MAGICCART_BRAND_WIDGET_1,a93_MAGE";}
+<div class= "alo-content-66ebbec87d6b3 magicproduct autoplay" style="padding-top:50px; margin-bottom:-87px;">
+        <h3 style="text-align: center;font-weight: 600;padding-bottom: 5%;font-size: 171.428%;">Premium Brands</h3>
+    <div class="shopbrand-box">
+			<div class="carousel-wrap">
+				<div class="owl-carousel brand">
+					<div class="item activated loaded " data-type ="220"><a href="http://staging.magento.com/shopbrand/addidas.html" style="text-align:center;"><img class="brand img-responsive" id="shop-brand-image" src="http://staging.magento.com/media/magiccart/shopbrand/brand/p/n/png-transparent-adidas-originals-t-shirt-logo-brand-adidas-angle-text-retail-thumbnail.png" alt="Addidas" title="Addidas"  style="width:65%; margin:0px auto;"/><p>Addidas</p></a></div><div class="item " data-type ="222"><a href="http://staging.magento.com/shopbrand/denim.html" style="text-align:center;"><img class="brand img-responsive" id="shop-brand-image" src="http://staging.magento.com/media/magiccart/shopbrand/brand/d/e/denim-logo.png" alt="Denim" title="Denim"  style="width:65%; margin:0px auto;"/><p>Denim</p></a></div><div class="item " data-type ="221"><a href="http://staging.magento.com/shopbrand/parle-g.html" style="text-align:center;"><img class="brand img-responsive" id="shop-brand-image" src="http://staging.magento.com/media/magiccart/shopbrand/brand/i/m/images_1_.jpg" alt="Parle-G" title="Parle-G"  style="width:65%; margin:0px auto;"/><p>Parle-G</p></a></div><div class="item " data-type ="219"><a href="http://staging.magento.com/shopbrand/nike.html" style="text-align:center;"><img class="brand img-responsive" id="shop-brand-image" src="http://staging.magento.com/media/magiccart/shopbrand/brand/n/i/nike_png11.png" alt="Nike" title="Nike"  style="width:65%; margin:0px auto;"/><p>Nike</p></a></div><div class="item " data-type ="224"><a href="http://staging.magento.com/shopbrand/campus.html" style="text-align:center;"><img class="brand img-responsive" id="shop-brand-image" src="http://staging.magento.com/media/magiccart/shopbrand/brand/0/e/0e7d19a04dd482e56a436e69854943e2.jpg" alt="Campus" title="Campus"  style="width:65%; margin:0px auto;"/><p>Campus</p></a></div><div class="item " data-type ="223"><a href="http://staging.magento.com/shopbrand/haldirams.html" style="text-align:center;"><img class="brand img-responsive" id="shop-brand-image" src="http://staging.magento.com/media/magiccart/shopbrand/brand/h/a/haldiram-logo.png" alt="Haldirams" title="Haldirams"  style="width:65%; margin:0px auto;"/><p>Haldirams</p></a></div><div class="item " data-type ="225"><a href="http://staging.magento.com/shopbrand/calvin.html" style="text-align:center;"><img class="brand img-responsive" id="shop-brand-image" src="http://staging.magento.com/media/magiccart/shopbrand/brand/c/k/ck_calvin_klein_logo.svg.png" alt="Calvin" title="Calvin"  style="width:65%; margin:0px auto;"/><p>Calvin</p></a></div>				</div>
+			</div>
+		<div class="ajax_loading" style="display:none" data-url="http://staging.magento.com/shopbrand/index/product/"></div>
+		<div class="content-products" style="display:none;" 
+					data-padding='15'
+					data-responsive='[["1"],{"360":"1"},{"480":"2"},{"575":"3"},{"767":"4"},{"991":"5"},{"1199":"5"},{"1479":"5"},{"1919":"6"},{"1920":"6"}]'
+		        
+		>
+		<div class="mage-magictabs mc-220">
+    <div class="message info empty"><div>We can't find products matching the selection.</div></div>
+</div>
+		</div>
+	</div>
+</div>
+<script type="text/javascript">
+    require(['jquery', 'owlcarousel'], function($) {
+    $(document).ready(function() {
+        $('.owl-carousel.brand').owlCarousel({
+            autoPlay: true,
+            loop: true,
+            nav: true,
+            dots: true,
+            autoplayHoverPause: false,
+            margin: 10,
+            responsive: {
+                0: {
+                  items: 1
+                },
+                400:{
+                  items: 2
+                },
+                600: {
+                  items: 3
+                },
+                1000: {
+                  items: 5
+                }
+            }
+        });
+    });
+
+    // $('.owl-carousel.brand').on('changed.owl.carousel', function(e) {
+
+    // $('.owl-next').removeAttr('disabled');
+    // $('.owl-prev').removeAttr('disabled');
+
+    // if ( ( e.page.index + 1 ) >= e.page.count ){
+    //     $('.owl-next').attr('disabled', 'disabled');
+    // } else {
+    //     $('.owl-next').removeAttr('disabled');
+    // }
+
+    // if ( e.page.index == 0 ){
+    //     $('.owl-prev').attr('disabled', 'disabled');
+    // } else {
+    //     $('.owl-prev').removeAttr('disabled');
+    // }
+
+    // });
+});
+</script>
+<style>
+  .owl-carousel.brand .owl-nav .owl-prev, .owl-carousel.brand .owl-nav .owl-next{
+    position: absolute;
+    top: 21%;
+    font-size: 20px;
+    border-radius: 25px;
+    width: 50px;
+    height: 50px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    color: #222;
+    text-align: center;
+    line-height: 50px;
+  }
+
+  .owl-carousel.brand .owl-nav .owl-prev.disabled, .owl-carousel.brand .owl-nav .owl-next.disabled{
+    background:lightgray;
+  }
+  .owl-carousel.brand .owl-nav .owl-next{
+    right: 0;
+  }
+  
+
+  .owl-carousel.brand .owl-nav [class*="owl-"].owl-prev:before {
+    content: '\e92f';
+    display: inline-block;
+    font-family: 'icomoon' !important;
+    speak: none;
+    font-style: normal;
+    font-weight: normal;
+    font-variant: normal;
+    text-transform: none;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-align: center;
+    font-size: 20px;
+}
+
+.owl-carousel.brand .owl-nav [class*="owl-"].owl-next:before {
+    content: '\e930';
+    display: inline-block;
+    font-family: 'icomoon' !important;
+    speak: none;
+    font-style: normal;
+    font-weight: normal;
+    font-variant: normal;
+    text-transform: none;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-align: center;
+    font-size: 20px;
+}
+
+.owl-carousel.brand .owl-nav [class*="owl-"].owl-next:hover, .owl-carousel.brand .owl-nav [class*="owl-"].owl-prev:hover{
+    background:#a0eaf1;
+}
+
+.owl-carousel.brand .owl-nav [class*="owl-"] span {
+  display: none;
+}
+#shop-brand-image{
+  height:128px !important;
+}
+@media (max-width:399px){
+  #shop-brand-image{
+    width:53% !important;
+    height:140px !important;
+  }
+}
+@media (min-width:400px) and (max-width:520px){
+  #shop-brand-image{
+    width:58% !important;
+    height:105px !important;
+  }
+}
+@media (min-width:520px) and (max-width:600px){
+  #shop-brand-image{
+    width:60% !important;
+    height:115px !important;
+  }
+}
+
+@media (min-width:600px) and (max-width:767px){
+  #shop-brand-image{
+    width:65% !important;
+    height:110px !important;
+  }
+}
+</style>
+
+

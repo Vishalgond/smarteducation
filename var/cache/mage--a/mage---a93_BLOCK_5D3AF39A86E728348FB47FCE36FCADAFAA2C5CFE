@@ -1,0 +1,191 @@
+a:4:{s:4:"hash";s:0:"";s:5:"mtime";i:1726725834;s:6:"expire";i:1726812234;s:4:"tags";s:46:"a93_SM_FILTER_PRODUCTS,a93_BLOCK_HTML,a93_MAGE";}
+    <div class="message info empty">
+        <div>We can't find products matching the selection.</div>
+    </div>
+<script type="text/javascript">
+    function bestDeal() {
+        document.getElementById('best-deal').style.background='#a0eaf1';
+        document.getElementById('best-seller').style.background='#f7f7f7';
+        document.getElementById('bestseller').style.display='none';
+        document.getElementById('bestdeal').style.display='block';
+        document.getElementById('loader-bestdeal').style.display='block';
+        document.getElementById('loader-bestseller').style.display='none';
+        var styleElem = document.head.appendChild(document.createElement("style"));
+        styleElem.innerHTML = "#best-title:before {left: unset; right:0; width:127px !important;}";
+         setTimeout(function(){
+            document.getElementById('loader-bestdeal').style.display='none';
+        }, 1500);
+    }
+
+    function bestSeller() {
+        document.getElementById('best-seller').style.background='#a0eaf1';
+        document.getElementById('best-deal').style.background='#f7f7f7';
+        document.getElementById('bestseller').style.display='block';
+        document.getElementById('bestdeal').style.display='none';
+        document.getElementById('loader-bestdeal').style.display='none';
+        document.getElementById('loader-bestseller').style.display='block';
+        var styleElem = document.head.appendChild(document.createElement("style"));
+        styleElem.innerHTML = "#best-title:before {left: 0; right:unset; width:153px !important;}";
+        setTimeout(function(){
+            document.getElementById('loader-bestseller').style.display='none';
+        }, 1500);
+    }
+   
+</script>
+<script type="text/javascript">
+	require(['jquery'], function($){
+        $(window).on('load', function(){
+			// $( ".loading-mask-shopby" ).show();
+			setTimeout(removeLoader, 2000);
+		});
+		function removeLoader(){
+			$( "#loader-bestseller" ).fadeOut(500, function() {
+				$( "#loader-bestseller" ).hide();
+			});
+		}
+    });
+</script>        
+<style type="text/css">
+    
+    .star:before{
+            position: relative;
+            z-index: 2;
+            -webkit-font-smoothing: antialiased;
+            color: lightgray;
+            font-family: 'icomoon' !important;
+            /*font-size: 28px;*/
+            font-size: 18px;
+            height: 28px;
+            letter-spacing: 2px;
+            line-height: 23px;
+            /*content: '\e605' '\e605' '\e605' '\e605' '\e605';*/
+            display: block;
+            font-style: normal;
+            font-weight: normal;
+            speak: none;
+            content: '\2605' '\2605' '\2605' '\2605' '\2605';
+    }
+
+#best-title:before{
+    width: 153px;
+}
+
+#best-seasonal-title:before{
+    width: 180px;
+}
+
+ #loader-bestseller{
+    height: 480px;
+    width: 100%;
+    left: 0;
+    right: 0;
+    text-align: center;
+    line-height: 350px;
+    position: absolute;
+    z-index: 60;
+    backdrop-filter: blur(7px);
+    /* display: none; */
+}
+#loader-bestdeal{
+    height: 480px;
+    width: 100%;
+    left: 0;
+    right: 0;
+    text-align: center;
+    line-height: 350px;
+    position: absolute;
+    z-index: 60;
+    backdrop-filter: blur(7px);
+    display: none;
+}
+
+@media (min-width: 1200px){
+    .home_page_before_footer_section .container {
+        width: 1170px;
+    }
+}
+
+
+@media (min-width: 992px){
+    .home_page_before_footer_section .container {
+        width: 970px;
+    }
+}
+
+@media (min-width: 811px){
+   .home_page_before_footer_section .container {
+        width: 750px;
+        margin-right: auto;
+        margin-left: auto;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+}
+
+.home_page_before_footer_section .img_sec .Image {
+    padding-bottom: 0!important;
+    display: block;
+    height: auto;
+}
+
+.home_page_before_footer_section .img_sec .Image img.Image-Image {
+    width: 100%!important;
+    position: static;
+    height: 400px!important;
+    left: 0;
+    top: 0;
+    object-fit: cover;
+    object-position: top left;
+    display: block;
+}
+
+.Image-Image:after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--secondary-base-color);
+    background: var(--image-default-background);
+}
+
+.home_page_before_footer_section .content-wrapper {
+    position: absolute;
+    top: 0;
+    right: 11%;
+    z-index: 2;
+    max-width: 360px;
+    margin-top: 15px;
+    color: #303030;
+}
+
+@media (max-width: 490px){
+   .home_page_before_footer_section .content-wrapper {
+        right: 0;
+    } 
+}
+
+.home_page_before_footer_section .content-wrapper h3 {
+    font-size: 18px;
+    /*font-family: regular-bold;*/
+    text-shadow: 0 0 5px #ebebeb;
+    text-transform: uppercase;
+}
+
+.home_page_before_footer_section .content-wrapper h4 {
+    /*font-family: Intro;*/
+    text-shadow: 0 0 17px #ebebeb;
+    font-size: 35px;
+    margin: 12px 0;
+    line-height: 1.1;
+    font-weight: bolder;
+
+}
+
+.home_page_before_footer_section .content-wrapper p {
+    /*font-family: regular-book;*/
+    font-size: 16px;
+}
+    
+</style>

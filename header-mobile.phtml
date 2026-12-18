@@ -1,0 +1,210 @@
+<?php
+/**
+ * Copyright © 2016 Magento. All rights reserved.
+ * See COPYING.txt for license details.
+ */
+
+// @codingStandardsIgnoreFile
+
+/**
+ * @var \Magento\Theme\Block\Html\Header $block
+ */
+
+$_config     = $this->helper('Sm\Venuse\Helper\Data');
+$_configCore = $this->helper('Sm\Themecore\Helper\Data');
+$mediaSrc    = $_config->getMediaUrl();
+$logoMobile  = $_configCore->getGeneral('mobile_layout/logo_mobile');
+$menuType    = $_configCore->getGeneral('navigation_group/menu_style');
+$breakPoint  = $_configCore->getGeneral('mobile_layout/mobile_break_point');
+?>
+
+<div class="header-mobile" id="sm-header-mobile" data-menutype="<?php echo $menuType; ?>"
+     data-breakpoint="<?php echo $breakPoint; ?>">
+    <div class="mobile-top" style="height: 65px !important">
+        <!-- <div id="mobile-top-strip">
+                <p style="margin-bottom:0px"> Delivery might be delayed due to COVID 19</p>
+        </div> -->
+        <div class="container">
+            <div class="mobile-header-content">
+           
+                <div class="mobile-menu">
+                    <a id="btn-nav-mobile" href="javascript:void(0);" style="background: #a0eaf1;
+					    padding: 14px 25.5px;
+					    height: 65px; border-radius: 0px; ">
+                        <span class="s-top"></span>
+                        <span class="s-middle"></span>
+                        <span class="s-bottom"></span>
+                    </a>
+                </div>
+                <div class="mobile-user-icon" style="top: 6px;">
+                    <a href="/customer/account/login/" class="icon-user"><img src="/pub/media/wysiwyg/icon/user.svg" /></a>
+                </div>    
+
+                <div class="mobile-logo" style="padding-top: 1px;">
+                    <a href="<?php echo $this->getUrl('') ?>">
+                        <img src="<?php echo $mediaSrc . 'logomobile/' . $logoMobile; ?>"
+                             width="<?php echo $_configCore->getGeneral('mobile_layout/logomobile_width'); ?>"
+                             height="<?php echo $_configCore->getGeneral('mobile_layout/logomobile_height'); ?>"/>
+                    </a>
+                </div>
+                
+                <div class="mobile-cart" style="top:7px !important">
+                    <!-- <div class="mobile-wishlist">
+                        <a href="/wishlist"><img src="/pub/media/wysiwyg/icon/heart.svg" /></a>
+                    </div>
+ -->                    <div id="minicart-mobile" class="minicart-mobile"><span
+                                class="hidden"><?php echo __('Cart Mobile'); ?></span>
+                    </div>
+                    <div class="mobile-search" style="    background: lightgrey;height: 79px;width: 70px;position: relative;top: -21px;right: -15px;text-align: center;">
+                        <a href="#" onclick="showSearchBox()" style="margin-left:0px; "><img style="padding-top: 35px;" src="/pub/media/wysiwyg/icon/search.svg" id="mobile-searchbox-icon" /></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="mobile-bottom" style="display:none" data-aria="show">
+        <div class="container" >
+            <?php echo $this->getChildHtml("topSearchMobile"); ?>
+        </div>
+    </div>
+
+    <div class="sidebar-nav-mobile" id="sidebar-nav-mobile" style="background: #a0eaf1;">
+    	<img id="sidebar-cross" onclick="hideSideBar()" src="/pub/media/wysiwyg/icon/cross.svg" style="    height: 20px;width: 20px;position: absolute;top: 11px;left: 11px;">
+    	<div class="sidebar-logo" style="text-align: center; padding-bottom:15px; ">
+		    	<a href="<?php echo $this->getUrl('') ?>">
+                        <img src="<?php echo $mediaSrc . 'logomobile/' . $logoMobile; ?>"
+                             width="<?php echo $_configCore->getGeneral('mobile_layout/logomobile_width'); ?>"
+                             height="<?php echo $_configCore->getGeneral('mobile_layout/logomobile_height'); ?>"/>
+                    </a>
+                </div>
+        <!-- <nav>
+            <div class="nav nav-tabs" id="nav-tab" role="tablist">
+                <a class="nav-item nav-link active" id="menu-mobile-tab" data-toggle="tab" href="#menu-mobile"
+                   role="tab" aria-controls="menu-mobile" aria-selected="true"><?php echo __('Menu') ?></a>
+            </div>
+        </nav> -->
+
+        <div class="tab-content-mobile" id="nav-tabContent">
+            <div class="tab-panel fade show active" id="menu-mobile" role="tabpanel"
+                 aria-labelledby="menu-mobile-tab">
+                <?php echo $this->getChildHtml("nav.mobile"); ?>
+            </div>
+
+            <div class="tab-panel fade" id="account-mobile" role="tabpanel" aria-labelledby="account-mobile-tab">
+                <div id="customer-mobile"><span class="hidden"><?php echo __('Mobile Customer'); ?></span></div>
+            </div>
+
+            <div class="tab-panel fade" id="setting-mobile" role="tabpanel" aria-labelledby="setting-mobile-tab">
+                <?php
+                echo $this->getChildHtml("store.settings.language");
+                echo $this->getChildHtml("store.settings.currency");
+                ?>
+            </div>
+        </div>
+
+    </div>
+</div>
+<script>
+   function showSearchBox()
+   {
+        var setAction = document.getElementsByClassName("mobile-bottom")[0].getAttribute("data-aria")
+
+        if(setAction =="show")
+        {
+        
+            document.getElementsByClassName("mobile-bottom")[0].style.display = 'block'
+            document.getElementById("mobile-searchbox-icon").src="/pub/media/wysiwyg/icon/cross.svg"
+            document.getElementsByClassName("mobile-bottom")[0].setAttribute("data-aria","hide")
+        }
+        else
+        {
+            document.getElementsByClassName("mobile-bottom")[0].style.display = 'none'
+            document.getElementById("mobile-searchbox-icon").src="/pub/media/wysiwyg/icon/search.svg"
+            document.getElementsByClassName("mobile-bottom")[0].setAttribute("data-aria","show")
+        }
+   }
+   function hideSideBar(){
+   	var hide = document.getElementById('html-body')
+   	hide.classList.remove("show-sidebar-nav");
+   }
+</script>
+<script>
+window.onscroll = function() {myFunction()};
+
+var header = document.getElementById("sm-header-mobile");
+var sticky = header.offsetTop;
+
+function myFunction() {
+  if (window.pageYOffset > sticky) {
+    header.classList.add("sticky");
+  } else {
+    header.classList.remove("sticky");
+  }
+}
+
+</script>
+<style type="text/css">
+    .sticky {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 500;
+}
+.minicart-mobile .minicart-wrapper .action.showcart .counter.qty {
+    background: #ff5501;
+    color: #ffffff;
+    height: 17px;
+    line-height: 17px;
+    border-radius: 10px;
+    display: inline-block;
+    min-width: 18px;
+    overflow: hidden;
+    text-align: center;
+    white-space: normal;
+}
+.minicart-mobile .minicart-wrapper .action.showcart .counter.qty{
+    position: absolute;
+    top:6px;
+    left:12px;
+}
+
+.header-mobile .navigation-mobile .sm_megamenu_menu > li > div{
+    background: #a0eaf1;
+}
+
+span.sm_megamenu_title_lv-2{
+        font-size: 17px;
+        font-weight: normal;
+}
+
+/*.sm_megamenu_description{
+        margin-top: -27px;
+}*/
+
+.sm_megamenu_head_item{
+    margin-top: -23px;
+    padding-left: 12px;
+}
+
+.header-mobile .navigation-mobile .sm_megamenu_menu > li .btn-submobile{
+    background: #e7eaed;
+}
+
+.header-mobile .mobile-bottom .block-search-mobile .form.minisearch .field.search .input-text{
+        margin-top: 10px;
+        font-size: 16px;
+        border: 2px solid #ddd !important;
+        -webkit-border-radius: 10px;
+}
+
+.header-mobile .mobile-bottom .block-search-mobile .form.minisearch .actions button{
+    padding-top: 10px;
+}
+
+
+.home-item .other-toggle .sm_megamenu_lv1 .sm_megamenu_drop{
+    display: none;
+}
+
+</style>

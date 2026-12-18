@@ -1,0 +1,87 @@
+<?php
+/**
+ * configurable
+ *
+ * @copyright Copyright © 2020 Landofcoder. All rights reserved.
+ * @author    landofcoder@gmail.com
+ * @var \Lof\ConfigurableGridView\Block\Product\Renderer\Configurable $block
+ */
+
+$_product    = $block->getProduct();
+$_attributes = $block->decorateArray($block->getAllowAttributes());
+$helperData = $this->helper('Lof\ConfigurableGridView\Helper\Data');
+$dropdownData = $block->getDropDownData();
+?>
+
+<div id="lofcgv-product-attribute-inactive"></div>
+
+<div class="swatch-opt" data-role="swatch-options">
+    <table id="lofcgv-product-attribute-table">
+        <thead>
+        <tr>
+            <?php if ( count($block->getAllowAttributes()) ) : ?>
+                <?php foreach ( $block->getAllowAttributes() as $the_attribute): ?>
+                    <th data-index="1"><?= $block->escapeHtml($the_attribute->getLabel()) ?></th>
+                <?php endforeach; ?>
+            <?php endif; ?>
+            <th data-index="1"><?= $block->escapeHtml(__('SKU')) ?></th>
+            <th  data-index="3"><?= $block->escapeHtml(__('PRICE')) ?></th>
+            <th  data-index="0"><?= $block->escapeHtml(__('STOCK QTY')) ?></th>
+            <th><?= $block->escapeHtml(__('Qty')) ?></th>
+            <th  data-index="2"><?= $block->escapeHtml(__('SUBTOTAL')) ?></th>
+        </tr>
+        </thead>
+        <tbody>
+        </tbody>
+    </table>
+</div>
+
+<hr>
+
+<div id="lofcgv-summary" style="display: none">
+    <div id="lofcgv-summary-title">
+        <span class="lofcgv-label"><?= $block->escapeHtml(__('Total Summary')) ?></span>
+        <div type="reset" class="lofcgv-icon-refresh"></div>
+    </div>
+    <div id="lofcgv-detail-product">
+        <table id="lofcgv-product-detail-table" style="overflow-x:auto">
+            <thead>
+            <tr>
+                <th><?= $block->escapeHtml(__('SKU')) ?></th>
+                <th><?= $block->escapeHtml(__('Attribute')) ?></th>
+                <th><?= $block->escapeHtml(__('Qty')) ?></th>
+                <th><?= $block->escapeHtml(__('Action')) ?></th>
+            </tr>
+            </thead>
+            <tbody></tbody>
+            <tfoot>
+            <tr>
+                <td colspan="3" class="lofcgv-label"><?= $block->escapeHtml(__('Total Qty')) ?></td>
+                <td colspan="1" class="lofcgv-summary-qty"></td>
+            </tr>
+            <tr>
+                <td colspan="3" class="lofcgv-label"><?= $block->escapeHtml(__('Total')) ?></td>
+                <td colspan="1" class="lofcgv-summary-sum"></td>
+            </tr>
+            </tfoot>
+        </table>
+    </div>
+</div>
+
+<script type="text/x-magento-init">
+    {
+        "[data-role=swatch-options]": {
+            "Lof_ConfigurableGridView/js/lof-swatch-renderer": {
+                "jsonConfig": <?= /* @noEscape */ $block->getJsonConfig() ?>,
+                "mediaCallback": "<?= $block->escapeJs($block->escapeUrl($block->getMediaCallback())) ?>",
+                "gallerySwitchStrategy": "<?= $block->escapeJs($block->getVar('gallery_switch_strategy', 'Magento_ConfigurableProduct')) ?: 'replace'; ?>",
+                "jsonSwatchImageSizeConfig": <?= /* @noEscape */ $block->getJsonSwatchSizeConfig() ?>,
+                "childData": <?= /* @noEscape */ $dropdownData ?>
+            }
+        },
+        "*" : {
+            "Magento_Swatches/js/catalog-add-to-cart": {}
+        }
+    }
+
+</script>

@@ -1,0 +1,163 @@
+<?php
+/**
+ * Copyright © Magento, Inc. All rights reserved.
+ * See COPYING.txt for license details.
+ */
+
+// @codingStandardsIgnoreFile
+
+/** @var $block \Magento\Checkout\Block\Cart\Sidebar */
+$objectManager = \Magento\Framework\App\ObjectManager::getInstance();
+$priceHelper   = $objectManager->create('Magento\Framework\Pricing\Helper\Data');
+$value         = 0;
+$priceEmpty    = $priceHelper->currency($value, true, false);
+?>
+
+<div data-block="minicart" class="minicart-wrapper">
+    <a class="action showcart" href="<?= /* @escapeNotVerified */
+    $block->getShoppingCartUrl() ?>"
+       data-bind="scope: 'minicart_content'">
+        <span class="text">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512">
+                <path d="M96 0C107.5 0 117.4 8.19 119.6 19.51L121.1 32H541.8C562.1 32 578.3 52.25 572.6 72.66L518.6 264.7C514.7 278.5 502.1 288 487.8 288H170.7L179.9 336H488C501.3 336 512 346.7 512 360C512 373.3 501.3 384 488 384H159.1C148.5 384 138.6 375.8 136.4 364.5L76.14 48H24C10.75 48 0 37.25 0 24C0 10.75 10.75 0 24 0H96zM128 464C128 437.5 149.5 416 176 416C202.5 416 224 437.5 224 464C224 490.5 202.5 512 176 512C149.5 512 128 490.5 128 464zM512 464C512 490.5 490.5 512 464 512C437.5 512 416 490.5 416 464C416 437.5 437.5 416 464 416C490.5 416 512 437.5 512 464z"></path>
+            </svg>
+        </span>
+        <span class="counter qty empty"
+              data-bind="css: { empty: !!getCartParam('summary_count') == false }, blockLoader: isLoading">
+			  
+			<!-- ko if: getCartParam('summary_count') -->
+            <span class="counter-number"><!-- ko text: getCartParam('summary_count') --><!-- /ko --></span>
+            <!-- /ko -->
+
+            <!-- ko ifnot: getCartParam('summary_count') -->
+				<span class="counter-number">0</span>
+            <!-- /ko -->
+			
+            <span class="counter-label">
+            <!-- ko if: getCartParam('summary_count') -->
+                <!-- ko text: getCartParam('summary_count') --><!-- /ko -->
+                <!-- ko i18n: 'items' --><!-- /ko -->
+                <!-- /ko -->
+            </span>
+        </span>
+
+        <!-- ko if: getCartParam('summary_count') -->
+        <!-- <span class="price-minicart"> -->
+			<!-- ko foreach: getRegion('subtotalContainer') -->
+            <!-- ko template: getTemplate() --><!-- /ko -->
+            <!-- /ko -->
+		<!-- </span> -->
+        <!-- /ko -->
+
+        <!-- ko ifnot: getCartParam('summary_count') -->
+        <!-- <span class="price-minicart">
+            <div class="subtotal">
+                <div class="amount price-container">
+                    <span class="price-wrapper">
+                        <span class="price"><?php //echo $priceEmpty; ?></span>
+                    </span>
+                </div>
+            </div>
+		</span> -->
+        <!-- /ko -->
+    </a>
+    <?php if ($block->getIsNeedToDisplaySideBar()): ?>
+        <div id="overlay-minicart" style="position: fixed; width: 100%; height: 100%; left: 0; display:none;"></div>
+        <div class="block block-minicart"
+             data-role="dropdownDialog"
+             data-mage-init='{"dropdownDialog":{
+                "appendTo":"[data-block=minicart]",
+                "triggerTarget":".showcart",
+                "timeout": "2000",
+                "closeOnMouseLeave": false,
+                "closeOnEscape": true,
+                "triggerClass":"active",
+                "parentClass":"active",
+                "buttons":[]}}'>
+            <div id="minicart-content-wrapper" data-bind="scope: 'minicart_content'">
+                <!-- ko template: getTemplate() --><!-- /ko -->
+            </div>
+            <?= $block->getChildHtml('minicart.addons') ?>
+        </div>
+        
+    <?php else: ?>
+        <script>
+            require(['jquery'], function ($) {
+                $('a.action.showcart').click(function () {
+                    $(document.body).trigger('processStart');
+                });
+            });
+        </script>
+    <?php endif ?>
+    <script>
+        window.checkout = <?= /* @escapeNotVerified */ $block->getSerializedConfig() ?>;
+    </script>
+    <script type="text/x-magento-init">
+    {
+        "[data-block='minicart']": {
+            "Magento_Ui/js/core/app": <?= /* @escapeNotVerified */
+        $block->getJsLayout() ?>
+        },
+        "*": {
+            "Magento_Ui/js/block-loader": "<?= /* @escapeNotVerified */
+        $block->getViewFileUrl('images/loader-1.gif') ?>"
+        }
+    }
+    </script>
+</div>
+<script>
+    require(['jquery'], function ($) {
+        // $('.action.tocart.primary').click(function() {
+        //     if($('a.action.showcart').hasClass('active')){
+        //         $("#overlay-minicart").css('display','none');
+        //     }else{
+        //         $("#overlay-minicart").css('display','block');
+        //     }
+        // });
+        $('a.action.showcart').click(function () {
+            if($(this).hasClass('active')){
+                $("#overlay-minicart").css('display','none');
+            }else{
+                $("#overlay-minicart").css('display','block');
+                document.getElementsByClassName("mobile-bottom")[0].style.display = 'none'
+                document.getElementById("mobile-searchbox-icon").src="/pub/media/wysiwyg/icon/search.svg"
+                document.getElementsByClassName("mobile-bottom")[0].setAttribute("data-aria","show")
+            }
+            // $('#openSearch').click();
+        });
+        $('#overlay-minicart').click(function () {
+            if($('a.action.showcart').hasClass('active')){
+                $("#overlay-minicart").css('display','none');
+            }else{
+                $("#overlay-minicart").css('display','block');
+            }
+        });
+    });
+</script>
+
+<script type="text/javascript">
+require(["jquery"],function($){
+$(document).on("click",".more, .less",function(){
+    var obj = $(this);
+    var currentQty = obj.siblings('.cart-item-qty').val();
+    var iid = obj.siblings('.update-cart-item').attr('data-cart-item');
+
+    if(obj.hasClass('more')){
+        var newAdd = parseInt(currentQty)+parseInt(1);
+        obj.siblings('.cart-item-qty').val(newAdd);
+        obj.siblings('.cart-item-qty').attr('data-item-qty',newAdd);
+        //$('#update-cart-item-'+iid).click();
+        obj.parent('.hole').siblings('.update-cart-item').show();
+    } else {
+        if(parseInt(currentQty) > 1){
+            var newAdd = parseInt(currentQty)-parseInt(1);
+            obj.siblings('.cart-item-qty').val(newAdd); 
+            obj.siblings('.cart-item-qty').attr('data-item-qty',newAdd);
+            //$('#update-cart-item-'+iid).click();
+            obj.parent('.hole').siblings('.update-cart-item').show();
+        }
+    }
+});
+});
+</script>
+

@@ -1,0 +1,45 @@
+{{template config_path="design/email/header_template"}}
+<div class="cancel-order-title" style="text-align:right;">
+    <h2 class="title" style="font-weight: 600; margin-bottom: 0">Order Cancelation</h2>
+    <p class="order-id" style="margin:0;">
+        <label class="label" style="font-weight: 600; margin-bottom:0">Order: </label>
+        <span>#</span>
+        <a href="{{store url='sales/order/view'}}order_id/{{var entity_id }}" title="" style="text-decoration: none;">{{var orderid}}</a>
+    </p>
+</div>
+<div class="cancel-order-content">
+    <div class="content-item" style="padding-bottom: 20px;">
+        <h2 class="title" style="font-weight: 600; margin-bottom: 0; color:#fc7f02;">Hello {{var customer_lastname}}</h2>
+        <p class="text" style="margin-bottom:0;">We're writing to let you know that your order has been successfully canceled. In most cases, you pay for items when we ship them to you, so you won't be charged for items that are canceled.*</p>
+    </div>
+    <div class="content-item" style="padding-bottom: 20px;margin-bottom:20px;border-bottom:1px solid #dfdfdf">
+        <h2 class="title" style="font-weight: 600; margin-bottom: 0; border-bottom:1px solid #dfdfdf;padding-bottom:5px;color:#fc7f02;">Order Detail</h2>
+        <p class="order-id" style="margin-bottom: 0">
+            <label class="label" style="font-weight: 600; margin-bottom:0">Order: </label>
+            <span>#</span> 
+            <a href="{{store url='sales/order/view'}}order_id/{{var entity_id }}" title="" style="text-decoration: none;">{{var orderid}}</a>
+    </p>
+        <p class="text" style="margin-bottom: 0">
+            <label class="label" style="font-weight: 600; margin-bottom:0">Placed on:</label> 
+            {{var created_at}}
+        </p>
+        <div class="order-items" style="margin-top:20px;">
+
+            {{layout handle="email_product_list" products=$collectionProduct area="frontend"}}
+
+            <div class="total" style="margin-top:20px;margin-bottom:10px;">
+                <label class="label" style="font-weight: 600; margin-bottom:0">Total:</label>
+                <span class="text">{{var base_grand_total}}</span>
+            </div>
+            <div class="sold-by" style="margin-bottom:10px;">
+                <label class="label" style="font-weight: 600; margin-bottom:0;">Sold by:</label>
+                <a href="{{store url=''}}" class="text" style="text-decoration: none;">{{var site_name}}.com</a>
+            </div>
+            <div class="reason">
+                <label class="label" style="font-weight: 600; margin-bottom:0">Cancel Reason:</label>
+                <span class="text">Customer Cancelled</span>
+            </div>
+        </div>
+    </div>
+</div>
+{{template config_path="design/email/footer_template"}}

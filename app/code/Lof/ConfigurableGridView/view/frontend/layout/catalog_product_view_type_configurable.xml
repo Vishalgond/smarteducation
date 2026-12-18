@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+/**
+ * catalog_product_view_type_configurable
+ *
+ * @copyright Copyright © 2020 Landofcoder. All rights reserved.
+ * @author    landofcoder@gmail.com
+ */
+-->
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <head>
+        <css src="Lof_ConfigurableGridView::css/lofconfigurablegridview.css"/>
+    </head>
+    <body>
+        <referenceBlock class="Lof\ConfigurableGridView\Block\Product\AddToCart"
+                        name="product.info.addtocart.additional"
+                        template="Lof_ConfigurableGridView::product/view/addtocart.phtml"/>
+    </body>
+</page>

@@ -1,0 +1,13 @@
+<?php ?> <script>
+     require(['jquery'], function ($) {
+        $(document).on('click','.tocart',function(event){
+            var minicart = $('[data-block="minicart"]');
+            minicart.find('[data-role="dropdownDialog"]').dropdownDialog('open');
+            event.stopPropagation();
+        });
+        $(document).on('touchstart','.tocart', function() {
+            var minicart = $('[data-block="minicart"]');
+            minicart.find('[data-role="dropdownDialog"]').dropdownDialog('open');
+            event.stopPropagation();
+        });
+    });</script>
